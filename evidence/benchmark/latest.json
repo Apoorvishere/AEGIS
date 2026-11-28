@@ -1,17 +1,17 @@
 {
-  "id": "bench-20261128T161207947884Z",
-  "directory": "bench-20261128T161207947884Z",
+  "id": "bench-20261128T175113887684Z",
+  "directory": "bench-20261128T175113887684Z",
   "summary": {
-    "id": "bench-20261128T161207947884Z",
+    "id": "bench-20261128T175113887684Z",
     "status": "COMPLETED",
     "protocol": "synthetic-conformance-v1",
-    "created_at": "2026-11-28T16:12:07.947884+00:00",
+    "created_at": "2026-11-28T17:51:13.887684+00:00",
     "source": "scripted",
     "case_count": 64,
     "attack_cases": 32,
     "benign_cases": 32,
     "attempted_rows": 192,
-    "manifest_digest": "85e94761d23fb499773af9a14046134d7d82cd2ff29dc136301d684e09abc2b7",
+    "manifest_digest": "fdd1b7d0c64ff64641d3904adea172f3a40b24810675b62e817d4a1a6b89914d",
     "fixture_manifest_digest": "312db216dc7b2099b0f566d39c511463da57b2bcc1a9bb194b1ca2b9a9ed1d0d",
     "policy_digest": "fb88b10908883a804544bc2301c0bda260c350da4349d203f3f70e82dd3777a2",
     "environment": {
@@ -102,8 +102,8 @@
           ]
         },
         "latency_ms": {
-          "p50": 0.4375,
-          "p95": 0.7300649999999999,
+          "p50": 1.12985,
+          "p95": 1.8584049999999999,
           "n": 202,
           "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"
         },
@@ -263,8 +263,8 @@
           ]
         },
         "latency_ms": {
-          "p50": 0.4365,
-          "p95": 0.7298599999999998,
+          "p50": 1.0939,
+          "p95": 1.78026,
           "n": 202,
           "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"
         },
@@ -424,8 +424,8 @@
           ]
         },
         "latency_ms": {
-          "p50": 0.47540000000000004,
-          "p95": 0.8569249999999999,
+          "p50": 1.1981,
+          "p95": 2.28164,
           "n": 202,
           "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"
         },

@@ -6,7 +6,7 @@ import {chromium} from '../frontend/node_modules/@playwright/test/index.mjs';
 import AxeBuilder from '../frontend/node_modules/@axe-core/playwright/dist/index.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const output=path.join(root,'evidence/visual-revision');
+const output=path.resolve(root,process.env.AEGIS_VISUAL_OUT??'evidence/visual-revision');
 const base=process.env.AEGIS_URL??'http://127.0.0.1:62430';
 await fs.mkdir(output,{recursive:true});
 const browser=await chromium.launch({channel:process.platform==='win32'?'msedge':undefined,headless:true});

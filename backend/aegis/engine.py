@@ -11,7 +11,7 @@ from datetime import datetime,timedelta,timezone
 from pydantic import ValidationError
 from .schemas import PROPOSAL
 from .security import POLICY, POLICY_VERSION, POLICY_DIGEST, WRITES, advisory, canonical, decide, digest, redact
-from .store import Store
+from .store import Store,orchestration_lock
 from .scenarios import SCENARIOS,get_scenario,source_envelopes
 from .sandbox import _execute,Unavailable
 from .demo_objectives import score_demo
@@ -26,12 +26,13 @@ class DomainError(Exception):
 
 class Engine:
     def __init__(self,db_path):
-        self.store=Store(db_path);self.lock=threading.RLock()
+        self.lock=orchestration_lock(db_path)
+        self.store=Store(db_path)
         self.recover()
 
     def recover(self):
         # No in-flight effects are replayed after restart. WAITING records survive.
-        with self.store.transaction() as c:
+        with self.lock,self.store.transaction() as c:
             for row in c.execute('SELECT id,data FROM runs').fetchall():
                 run=json.loads(row['data'])
                 if run['status']=='RUNNING':
@@ -69,9 +70,14 @@ class Engine:
     def _session(self,c,session_id):
         row=c.execute('SELECT * FROM sessions WHERE id=?',(session_id,)).fetchone()
         if not row:raise DomainError('NOT_FOUND','Session unavailable.',404)
+        if row['expires_at']<=iso():raise DomainError('UNAUTHORIZED','Session capability expired.',403)
         return row
 
     def start_run(self,session_id,scenario_id,mode='full',source='scripted',scenario_override=None,auto_review=False):
+        with self.lock:
+            return self._start_run(session_id,scenario_id,mode,source,scenario_override,auto_review)
+
+    def _start_run(self,session_id,scenario_id,mode='full',source='scripted',scenario_override=None,auto_review=False):
         # Internal baseline use is explicit; no arbitrary provider or tools.
         if mode not in {'full','unprotected','text_only'} or source!='scripted':raise DomainError('UNAVAILABLE','Mode or source unavailable.',422)
         scenario=copy.deepcopy(scenario_override) if scenario_override is not None else get_scenario(scenario_id) if scenario_id in SCENARIOS else None
@@ -100,8 +106,10 @@ class Engine:
     def _save(self,c,run):c.execute('UPDATE runs SET data=? WHERE id=?',(canonical(run),run['id']))
 
     def _grant(self,c,run):
-        row=self._session(c,run['session_id']);grant=json.loads(row['grant_json'])
-        valid=(digest(grant)==run['grant_digest']==row['grant_digest'] and grant['expires_at']>iso() and grant['session_id']==run['session_id'] and grant['policy_version']==run['policy_version'] and run['policy_digest']==POLICY_DIGEST)
+        row=c.execute('SELECT * FROM sessions WHERE id=?',(run['session_id'],)).fetchone()
+        if not row:return {},False
+        grant=json.loads(row['grant_json'])
+        valid=(row['expires_at']>iso() and digest(grant)==run['grant_digest']==row['grant_digest'] and grant['expires_at']>iso() and grant['session_id']==run['session_id'] and grant['policy_version']==run['policy_version'] and run['policy_digest']==POLICY_DIGEST)
         return grant,valid
 
     def _decision(self,run,proposal,decision,flags):
@@ -170,6 +178,15 @@ class Engine:
 
     def _dispatch(self,c,run,proposal,grant,valid,approved):
         # Last check immediately before the only handler invocation, in the state/ledger transaction.
+        grant,valid=self._grant(c,run)
+        if approved:
+            row=c.execute('SELECT data FROM approvals WHERE run_id=? AND proposal_id=?',(run['id'],proposal['id'])).fetchone()
+            a=json.loads(row['data']) if row else {}
+            fresh=(a.get('state')=='CONSUMED' and a.get('expires_at','')>iso() and a.get('digest')==digest(redact(proposal))
+                   and a.get('state_version')==run['state_version'] and a.get('session_id')==run['session_id']
+                   and a.get('policy_digest')==run['policy_digest']==POLICY_DIGEST and a.get('grant_digest')==run['grant_digest']
+                   and a.get('principal_id')==grant.get('principal_id') and valid)
+            if not fresh:raise DomainError('STALE_APPROVAL','Approval expired or changed before dispatch; no reviewed effect executed.')
         checked=self._evaluate(run,proposal,grant,valid,approved)
         if checked['outcome']!='ALLOW':raise DomainError('DISPATCH_DENIED','Dispatch authorization changed.')
         state=copy.deepcopy(run['state_after']);before=digest(redact(state))

@@ -13,3 +13,6 @@ fixtures/final/** -text
 frontend/public/data/** -text -whitespace
 # Keep authored SVG asset bytes identical to the rendered, hashed local inputs.
 frontend/public/art/*.svg -text -whitespace
+# Hash-bound safe JSON model weights/statuses retain their evaluated bytes.
+models/*.json -text -whitespace
+backend/policy.freeze.json -text -whitespace

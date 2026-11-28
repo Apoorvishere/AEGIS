@@ -1,0 +1,19 @@
+{
+  "status": "PASSED",
+  "slide_count": 8,
+  "native_chart_count": 1,
+  "native_table_slide": 7,
+  "chart_values_and_workbook_cells_match": true,
+  "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "team": {
+    "name": "Desi Ghee",
+    "members": [
+      "Saishreek Singh",
+      "Apoorv Jha",
+      "Noel David"
+    ],
+    "source": "User-provided team details, 28 November 2026"
+  },
+  "method": "Native PowerPoint text/image editing and full eight-slide open/render, literal chart workbook/cache update, independent XML/data verification. Bundled Artifact Tool export unavailable due Skia DrawList mismatch.",
+  "candidate_sha256": "58063636b13305d67c463090eff5d90bf07022567f3dcad579a56a9f65ea117c"
+}

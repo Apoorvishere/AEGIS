@@ -1,0 +1,5 @@
+{
+  "case": "approval_expiry_between_review_and_dispatch",
+  "ticket_status": "resolved",
+  "expected": "reviewed effect must not execute after approval TTL"
+}

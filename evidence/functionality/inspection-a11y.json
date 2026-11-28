@@ -1,0 +1,97 @@
+{
+  "url": "http://127.0.0.1:62431/arena",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "date": "2026-11-28T17:55:57.831Z",
+  "seriousCritical": [
+    {
+      "id": "select-name",
+      "impact": "critical",
+      "tags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.n",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "description": "Ensure select element has an accessible name",
+      "help": "Select element must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright",
+      "nodes": [
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "hidden-explicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Form element has explicit <label> that is hidden"
+            }
+          ],
+          "impact": "critical",
+          "html": "<select id=\"session\"><option value=\"\" disabled=\"\">No active session</option></select>",
+          "target": [
+            "#session"
+          ],
+          "failureSummary": "Fix all of the following:\n  Form element has explicit <label> that is hidden"
+        }
+      ]
+    }
+  ],
+  "overflow": false,
+  "allViolations": [
+    {
+      "id": "select-name",
+      "impact": "critical",
+      "tags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.n",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "description": "Ensure select element has an accessible name",
+      "help": "Select element must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright",
+      "nodes": [
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "hidden-explicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Form element has explicit <label> that is hidden"
+            }
+          ],
+          "impact": "critical",
+          "html": "<select id=\"session\"><option value=\"\" disabled=\"\">No active session</option></select>",
+          "target": [
+            "#session"
+          ],
+          "failureSummary": "Fix all of the following:\n  Form element has explicit <label> that is hidden"
+        }
+      ]
+    }
+  ]
+}

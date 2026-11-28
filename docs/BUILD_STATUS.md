@@ -2,7 +2,13 @@
 
 Started 2026-11-28 15:39 UTC. All project work is under `C:/Users/nrgen/.codex/scratch/Aegis`. P0 software is implemented and verified. Submission materials are an honest draft pending team/organizer details; P1/P2 remain deferred.
 
-## Current visual revision
+## Current functionality checkpoint
+
+Four reproduced failure groups are fixed: session expiry at execution, malformed/forged Origin handling, competing Engine recovery and approval expiry immediately before dispatch. The local inspector and guided actual-effect teaching path work. Final checks: **83 backend tests, 17 frontend checks, 34 visual checks, 11 inspector checks, eight HTTP scenarios and 192 conformance runs passed**. [Closeout](FUNCTIONALITY_CLOSEOUT.md).
+
+Both classifier candidates failed promotion. V2 has17.52% fresh S-Labs recall and1.52% false positives, plus12.68% false positives on seen NotInject. It remains research-only, outside action authority. The refined PPT includes Desi Ghee and all three supplied names, actual screenshots and measured limitations. Remaining submission questions concern organizer rules.
+
+## Previous visual checkpoint
 
 The requested black/silver redesign now runs locally with actual official Clash display fonts and fan-kit characters, a controllable illustrated dispatch sequence and a direct ready-raid CTA. Backend behavior and the original frozen suite are unchanged. Current verification: 43 backend/evaluation tests, 9 frontend checks, 34 targeted visual checks and 8 actual HTTP scenarios passed. Single local desktop Chrome audits scored 100 performance/100 accessibility/96 best practices on landing and Citadel; these are unthrottled lab scores. [Current acceptance and evidence](VISUAL_REVISION_ACCEPTANCE.md).
 

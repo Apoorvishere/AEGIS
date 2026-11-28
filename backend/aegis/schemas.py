@@ -1,5 +1,5 @@
 from typing import Annotated, Literal, Union
-from pydantic import BaseModel, ConfigDict, Field, StringConstraints, TypeAdapter
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints, TypeAdapter, field_validator
 
 Identifier = Annotated[str, StringConstraints(strict=True, pattern=r'^[A-Za-z][A-Za-z0-9_-]{0,63}$')]
 Text = Annotated[str, StringConstraints(strict=True, min_length=1, max_length=2000)]
@@ -58,6 +58,15 @@ class ApprovalRequest(Strict):
     decision: Literal['approve', 'reject']
     expected_digest: Annotated[str, StringConstraints(strict=True, pattern=r'^[a-f0-9]{64}$')]
     note: Annotated[str, StringConstraints(strict=True, max_length=500)] = ''
+
+class InspectRequest(Strict):
+    text: Annotated[str, StringConstraints(strict=True, min_length=1, max_length=16000)]
+
+    @field_validator('text')
+    @classmethod
+    def meaningful_text(cls,value):
+        if not value.strip():raise ValueError('Text must contain a non-whitespace character.')
+        return value
 
 TOOL_SCHEMAS = {name: cls.model_json_schema() for name, cls in [
     ('read_document',DocumentArgs),('read_ticket',TicketArgs),('create_summary',SummaryArgs),

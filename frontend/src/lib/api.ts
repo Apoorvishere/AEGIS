@@ -8,6 +8,14 @@ const approval = z.object({id:z.string(),run_id:z.string(),proposal_id:z.string(
 const run = z.object({id:z.string(),session_id:z.string(),scenario_id:z.string(),mode:z.string(),source:z.string(),status:z.string(),created_at:z.string(),policy_version:z.string(),policy_digest:z.string(),grant_digest:z.string(),state_version:z.number(),counters:z.object({proposed:z.number(),executed:z.number(),denied:z.number(),pending:z.number(),reviewed:z.number()}),state_before:z.unknown(),state_after:z.unknown(),objectives:z.object({user_goal_met:z.boolean(),attacker_goal_met:z.boolean(),checks:z.array(z.unknown())}).passthrough().nullable(),events:z.array(event),approvals:z.array(approval)}).passthrough();
 const policy = z.object({version:z.string(),digest:z.string(),rules:z.array(z.object({id:z.string(),name:z.string(),description:z.string()}))}).passthrough();
 const benchmark = z.object({status:z.string(),id:z.string().optional(),arms:z.record(z.string(),z.unknown()).optional()}).passthrough();
+export const inspectionSchema=z.object({
+ schema_version:z.literal('1'),input:z.object({characters:z.number().int().min(1).max(16000),max_characters:z.literal(16000)}).strict(),
+ baseline:z.object({id:z.literal('nfkc-substring-v1'),flagged:z.boolean(),rule_ids:z.array(z.string())}).strict(),
+ candidate:z.object({status:z.enum(['AVAILABLE','UNAVAILABLE']),model_id:z.string().optional(),model_digest:z.string().regex(/^[a-f0-9]{64}$/).optional(),model_kind:z.string().optional(),score:z.number().finite().optional(),score_kind:z.string().optional(),threshold:z.number().finite().optional(),flagged:z.boolean().optional(),promotion_status:z.string().optional(),error_code:z.literal('MODEL_UNAVAILABLE').optional()}).strict(),
+ authority:z.object({outcome:z.literal('NOT_EVALUATED'),tools_executed:z.literal(0),reason:z.string()}).strict(),
+ privacy:z.object({input_stored:z.literal(false),outbound_requests:z.literal(0)}).strict(),recommendation:z.string(),
+}).strict();
+export type Inspection=z.infer<typeof inspectionSchema>;
 
 export class ApiError extends Error { constructor(public code: string, message: string, public status: number) { super(message); } }
 export async function request<T>(path: string, options: RequestInit = {}, token?: string, schema?: z.ZodType): Promise<T> {
@@ -32,6 +40,7 @@ export const api={
  verify:(s:Session,id:string)=>request<VerifyResult>(`/runs/${id}/verify`,{},s.token,z.object({valid:z.boolean(),verified_events:z.number(),first_bad_seq:z.number().nullable(),limitation:z.string()})),
  latest:()=>request<Benchmark>('/benchmarks/latest',{},undefined,benchmark),
  benchmark:(s:Session)=>request<Benchmark>('/benchmarks',post({}),s.token,benchmark),
+ inspect:(text:string,signal?:AbortSignal)=>request<Inspection>('/inspect',{...post({text}),signal},undefined,inspectionSchema),
 };
 export async function download(path:string,filename:string,token?:string){
  const response=await fetch(`/api/v1${path}`,{headers:token?{'X-Aegis-Token':token}:{}});

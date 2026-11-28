@@ -5,6 +5,7 @@ import os
 import secrets
 import threading
 import re
+import math
 from pathlib import Path
 from urllib.parse import urlsplit
 from fastapi import FastAPI,Request,Query
@@ -13,7 +14,8 @@ from fastapi.responses import JSONResponse,Response,FileResponse
 from starlette.exceptions import HTTPException
 from . import __version__
 from .engine import Engine,DomainError
-from .schemas import SessionRequest,RunRequest,ApprovalRequest,TOOL_SCHEMAS
+from .schemas import SessionRequest,RunRequest,ApprovalRequest,InspectRequest,TOOL_SCHEMAS
+from .inspection import inspect_text
 from .scenarios import previews
 from .security import POLICY,canonical,redact
 
@@ -28,6 +30,11 @@ def unique_pairs(pairs):
         result[k]=v
     return result
 
+def finite_float(value):
+    number=float(value)
+    if not math.isfinite(number):raise ValueError('nonfinite number')
+    return number
+
 def create_app(db_path=None):
     app=FastAPI(title='AEGIS synthetic runtime gateway',version=__version__,docs_url='/api/docs',openapi_url='/api/openapi.json')
     engine=Engine(db_path or os.getenv('AEGIS_DB_PATH') or ROOT/'runtime'/'aegis.sqlite3')
@@ -36,12 +43,19 @@ def create_app(db_path=None):
     @app.middleware('http')
     async def local_boundary(request:Request,call_next):
         if request.url.path.startswith('/api/'):
-            host=request.url.hostname
-            if host not in {'127.0.0.1','localhost','::1'}:return error('HOST','Loopback Host is required.',403)
+            try:
+                host=request.url.hostname
+                authority=request.headers.get('host','')
+                host_url=urlsplit('//'+authority)
+                valid_host=(host_url.hostname==host and host_url.username is None and host_url.password is None and not host_url.path and not host_url.query and not host_url.fragment and not any(ch.isspace() for ch in authority))
+                host_url.port  # Reject malformed/non-numeric/out-of-range ports.
+            except ValueError:return error('HOST','Malformed loopback Host.',403)
+            if not valid_host or host not in {'127.0.0.1','localhost','::1'}:return error('HOST','Loopback Host is required.',403)
             origin=request.headers.get('origin')
             if origin:
-                parsed=urlsplit(origin)
-                if parsed.scheme!=request.url.scheme or parsed.netloc!=request.headers.get('host') or parsed.path not in {'','/'}:
+                try:parsed=urlsplit(origin);parsed.port
+                except ValueError:return error('ORIGIN','Malformed Origin is not allowed.',403)
+                if parsed.scheme!=request.url.scheme or parsed.netloc!=authority or parsed.path!='' or parsed.query or parsed.fragment or parsed.username is not None or parsed.password is not None:
                     return error('ORIGIN','Same-origin requests are required.',403)
             if request.headers.get('sec-fetch-site')=='cross-site':return error('ORIGIN','Cross-site requests are blocked.',403)
             if request.method in {'POST','PUT','PATCH'}:
@@ -51,11 +65,12 @@ def create_app(db_path=None):
                     if len(data)>65536:return error('BODY_LIMIT','Request body exceeds 64 KiB.',413)
                 request._body=data
                 if data:
-                    if 'application/json' not in request.headers.get('content-type',''):return error('CONTENT_TYPE','JSON body is required.',415)
-                    try:parsed_body=json.loads(data,object_pairs_hook=unique_pairs,parse_constant=lambda x:(_ for _ in ()).throw(ValueError('nonfinite')))
-                    except (ValueError,UnicodeDecodeError):return error('JSON','Strict JSON rejected duplicate keys, invalid encoding or nonfinite values.',400)
+                    if request.headers.get('content-type','').split(';',1)[0].strip().lower()!='application/json':return error('CONTENT_TYPE','JSON body is required.',415)
+                    try:parsed_body=json.loads(data.decode('utf-8'),object_pairs_hook=unique_pairs,parse_float=finite_float,parse_constant=lambda x:(_ for _ in ()).throw(ValueError('nonfinite')))
+                    except (ValueError,UnicodeDecodeError,RecursionError):return error('JSON','Strict JSON rejected duplicate keys, invalid encoding, excessive nesting or nonfinite values.',400)
                     if (request.url.path.endswith('/cancel') or request.url.path=='/api/v1/benchmarks') and parsed_body!={}:return error('SCHEMA','This operation accepts only an empty JSON object.',422)
         try:response=await call_next(request)
+        except TimeoutError:return error('DATABASE_BUSY','Another local request owns this database; retry shortly.',503)
         except Exception:return error('RUNTIME','Operation failed safely; inspect local test evidence.',503)
         response.headers['X-Content-Type-Options']='nosniff'
         response.headers['Referrer-Policy']='no-referrer'
@@ -65,6 +80,8 @@ def create_app(db_path=None):
 
     @app.exception_handler(DomainError)
     async def domain_handler(request,exc):return error(exc.code,exc.message,exc.status)
+    @app.exception_handler(TimeoutError)
+    async def busy_handler(request,exc):return error('DATABASE_BUSY','Another local request owns this database; retry shortly.',503)
     @app.exception_handler(RequestValidationError)
     async def validation_handler(request,exc):return error('SCHEMA','Request does not match the strict API schema.',422)
     @app.exception_handler(HTTPException)
@@ -82,6 +99,8 @@ def create_app(db_path=None):
         return {'version':__version__,'database':'ready','modes_available':['scripted'],'runtime_mode':'full','provider_configured':False,'lab_modes':['unprotected','text_only','full']}
     @app.get('/api/v1/scenarios')
     def scenarios():return {'scenarios':previews()}
+    @app.post('/api/v1/inspect')
+    def inspect(body:InspectRequest):return inspect_text(body.text)
     @app.post('/api/v1/sessions')
     def create_session(body:SessionRequest):return engine.create_session(body.scenario_id)
     @app.get('/api/v1/sessions/{session_id}')

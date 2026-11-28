@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "stdlib_only": true,
+  "inspection": {
+    "model_id": "aegis-tfidf-char-v2",
+    "model_kind": "tfidf_logistic_binary",
+    "score": 0.2849908362262111,
+    "score_kind": "uncalibrated classifier score; not a risk probability",
+    "threshold": 0.43,
+    "flagged": false,
+    "input_chars": 60,
+    "max_input_chars": 16000,
+    "advisory_only": true,
+    "promotion_status": "EXPERIMENTAL_FROZEN_PENDING_EXTERNAL_GATE"
+  }
+}

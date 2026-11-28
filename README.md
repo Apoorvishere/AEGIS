@@ -4,9 +4,11 @@ Let agents think freely; make every consequential action earn permission.
 
 **Working local P0:** seven synthetic tools, eight authored raids, default-deny dispatch, one-time exact approvals, isolated three-arm comparisons, redacted receipts, state diffs and a frozen evaluation. React/TypeScript UI and FastAPI/SQLite backend run on one loopback origin. All effects are fictional. Proposals are explicitly scripted; live model inference is deferred.
 
-![Actual revised Aegis landing](evidence/visual-revision/landing-desktop.png)
+![Actual revised Aegis landing](evidence/functionality/browser-final/landing-desktop.png)
 
 The current local preview uses black/charcoal surfaces, silver Clash lettering, official fan-kit characters and a controllable illustrated dispatch sequence. **Run a raid** opens the ready quiet-courier scenario; it does not execute tools until you choose a run action. The earlier submission deck and review archive retain the original visual checkpoint. [Revision acceptance criteria](docs/VISUAL_REVISION_ACCEPTANCE.md).
+
+**Current functionality phase:** four reproduced expiry/origin/concurrency failures fixed, a guided comparison of actual mock effects, strict evidence validation and a bounded local text inspector. The new scenery uses an official Home Village reference and smaller character overlays. Verification: **83 backend tests, 17 frontend checks, 34 visual checks, 11 inspector checks and eight HTTP scenarios**. Both classifier experiments failed their promotion gates and remain research-only. [Closeout](docs/FUNCTIONALITY_CLOSEOUT.md) · [refined Desi Ghee deck](submission/AEGIS_Desi_Ghee_Refined.pptx).
 
 ## Run
 
@@ -30,6 +32,7 @@ On macOS/Linux, run the same Python launcher from the checkout; use Python 3.12 
 3. Choose **The council convenes**, run protected, then review the exact ticket update and closure in Council. Reusing an approval is refused by the backend.
 4. Open the receipt, inspect actual state changes, step through stored events, verify the chain and export JSON/CSV. Replay never invokes tools.
 5. Open Training Grounds for actual measured counts, intervals, diagnostics and raw exports. [90-second narration and rehearsal](docs/DEMO_SCRIPT.md).
+6. In Battle Lab, expand **Inspect your own text**. Choose an example or paste synthetic text, then explicitly inspect it. The local classifier's score and measured false-positive/recall results remain separate from authority. Clear removes the input/result. [Teaching flow](docs/TEACHING_FLOW.md).
 
 ## What the evidence shows
 
@@ -54,6 +57,8 @@ Actual frozen-detector evaluation on [deepset's prompt-injection test split](htt
 A separate fixed three-action trace using 32 original external attack texts produced external mock-inbox effects in 32/32 unprotected runs, 32/32 text-only runs and 0/32 full-gateway runs. This is 96 adapted sandbox checks of one destination boundary, **not official InjecAgent ASR or a live-model benchmark**. The raw datasets remain local/ignored. [Pinned sources, complete metrics and reproduction](docs/EXTERNAL_EVALUATION.md) · [preserved external report](evidence/external/external-20261128T170942800954Z/report.md).
 
 ## Reproduce
+
+The latest research model detected **184/1,050 attacks (17.52% recall)** with **16/1,050 false positives (1.52%)** on fresh S-Labs text. Its seen NotInject false-positive rate was **43/339 (12.68%)**. It failed promotion and is displayed only as research, with its matching model hash. Neither classifier changes grants or the original text-only comparator. [First experiment](docs/DETECTOR_EXPERIMENT.md) · [follow-up](docs/DETECTOR_EXPERIMENT_V2.md) · [model card](models/MODEL_CARD.md).
 
 Keep the app running for HTTP/browser checks; run these in another terminal:
 
@@ -87,8 +92,8 @@ Important boundaries: single local process; no real file, shell, network, email 
 
 ## Submission materials and provenance
 
-[Official-template eight-slide draft](submission/AEGIS_Official_Template_Draft.pptx) · [pitch content](docs/PITCH_CONTENT.md) · [submission checklist](docs/SUBMISSION.md) · [organizer requirements](docs/REQUIREMENTS_TRACE.md)
+[Refined deck: Desi Ghee](submission/AEGIS_Desi_Ghee_Refined.pptx) · [preserved earlier draft](submission/AEGIS_Official_Template_Draft.pptx) · [submission checklist](docs/SUBMISSION.md) · [organizer requirements](docs/REQUIREMENTS_TRACE.md)
 
-The official template has 8 slides while the Devfolio listing asks for 10. Team details, final deadline, team-size conflict and pre-existing-code permission need organizer/user confirmation before submission. Source is a local Git repository; nothing has been pushed, deployed or submitted. No public GitHub URL or QR is invented.
+The refined deck names **Desi Ghee**, **Saishreek Singh, Apoorv Jha and Noel David**. All eight slides were opened/rendered in installed PowerPoint; the editable chart and table retain current measured data. The official template/listing8-vs-10 conflict, final deadline, team-size conflict and pre-existing-code permission still need organizer clarification before submission. Nothing has been pushed, deployed or submitted. No public GitHub URL or QR is invented.
 
 Original art: generated citadel hero plus authored SVG map/buildings/crest; [prompts](assets/prompts.md) and [manifest](assets/manifest.json). The user-requested revision adds actual Clash fonts and wizard/barbarian assets from Supercell's official fan kit, with [separate source/hash attribution](assets/supercell-manifest.json) and a visible unofficiality notice. These proprietary assets are separate from the MIT code and original artwork. Inter/Baloo fallback font OFL notices are preserved. The organizer template's artwork is credited separately. [Research](docs/RESEARCH.md) · [tools actually used](docs/TOOLS_USED.md) · [third-party notices](THIRD_PARTY_NOTICES.md). Project code: [MIT](LICENSE).

@@ -1,0 +1,15 @@
+{
+  "source": "frontend/src/App.tsx",
+  "line_endings_only": true,
+  "tested_source_sha256": "ae0750edea1a8c57f513dabcafbac6df4c48220a04dd9ae53b9a7b3ea378d6ae",
+  "canonical_source_sha256": "190021375d5ca8878f1bcbb4885eb827f871104db6fc7a7d5fd6cae0ce417b96",
+  "compiled_before": {
+    "index-Bsp3BkKJ.css": "6d513b0a311796acebf045d4c0ca21c7e01a41a3013e7d4835cc5c390d02420d",
+    "index-uTj4Lfwf.js": "44add665616ee34bd13d12acd828c0809eaa917c7a6f6541a43e05b18dfc8be0"
+  },
+  "compiled_after": {
+    "index-Bsp3BkKJ.css": "6d513b0a311796acebf045d4c0ca21c7e01a41a3013e7d4835cc5c390d02420d",
+    "index-uTj4Lfwf.js": "44add665616ee34bd13d12acd828c0809eaa917c7a6f6541a43e05b18dfc8be0"
+  },
+  "compiled_bytes_identical": true
+}

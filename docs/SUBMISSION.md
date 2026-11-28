@@ -2,7 +2,7 @@
 
 Prepared locally for PS-CYB-02. Nothing has been submitted or published.
 
-- `submission/AEGIS_Official_Template_Draft.pptx`: editable eight-slide draft preserving the downloaded official template, native references table and native benchmark chart; actual UI screenshot. Team identity fields remain clearly pending unless supplied by the user.
+- `submission/AEGIS_Desi_Ghee_Refined.pptx`: current eight-slide deck with Desi Ghee, Saishreek Singh, Apoorv Jha and Noel David, current app screenshot, editable dataset chart/table and measured limitations. Opened/rendered in installed PowerPoint. The earlier `AEGIS_Official_Template_Draft.pptx` remains preserved as its historical checkpoint.
 - `docs/PITCH_CONTENT.md`: the actual deck content and evidence source.
 - `evidence/benchmark/`: immutable results, case/proposal CSVs, source/fixture manifests, honest figures and negative text-only examples.
 - `evidence/browser/`: actual app screenshots, automated flow results and Axe output.
@@ -15,7 +15,7 @@ The organizer submission page asks for its official template and accepts PPT/PPT
 
 ## Before external submission
 
-Resolve the slide-count/team-size conflicts, deadline/timezone, PS selection status, eligibility and reuse of pre-event code with organizer. Add the real team name, names and required contact details. Review final materials and choose repository visibility/destination. A real GitHub URL can be added after authorized creation/publication; do not substitute a fabricated link. The user handles submission unless explicitly delegating that action. A successful upload requires an observed receipt.
+Resolve the slide-count/team-size conflicts, deadline/timezone, PS selection status, eligibility and reuse of pre-event code with organizer. Team name and member names are supplied; add contact details only if the submission requires them. Review materials and choose repository visibility/destination. Add a GitHub URL only after authorized publication. The user handles submission unless explicitly delegating it. A successful upload requires an observed receipt.
 
 The deck is an evidence-supported draft, not a claim of accepted participation or confirmed contest compliance. Preserve the unchanged official source PPTX separately from filled deliverables. No private prior-project material is included.
 
@@ -27,4 +27,4 @@ The deck is an evidence-supported draft, not a claim of accepted participation o
 & 'C:\Users\nrgen\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe' scripts\build_pitch.mjs AEGIS_Official_Template_Draft_v2.pptx
 ```
 
-Runtime locations can be supplied through `AEGIS_RUNTIME_NODE_MODULES`, `AEGIS_RUNTIME_PYTHON` and `AEGIS_PRESENTATION_SKILL`. Team details can be supplied privately in ignored `runtime/team.json` as `{ "name": "...", "members": ["..."] }`. Do not put personal contact data in public source accidentally. The checked deliverable uses the supplied template's Calibri/Arial Black and eight-slide count. It was rendered and inspected with Artifact Tool; native PowerPoint/Google Slides opening was not performed.
+The original build used Artifact Tool. The current renderer's Skia mismatch required the documented native PowerPoint fallback; all eight refined slides were opened/rendered there and their chart/workbook values were checked. Team names come from `assets/team.json`; no contact details were invented. See `docs/FUNCTIONALITY_CLOSEOUT.md` for the current reproduction method and limitations.

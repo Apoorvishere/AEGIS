@@ -1,0 +1,8 @@
+{
+  "declared_at": "2026-11-28T17:50:03.634066+00:00",
+  "protocol_sha256": "9df0565d8033e699b01c2d21632e72579610df6a0492134876eb50cb18462426",
+  "new_s_labs_examples_read": false,
+  "new_s_labs_predictions_run": false,
+  "allowed_training": "deepset official train + jackhhao official balanced train only",
+  "seed": 20261128
+}

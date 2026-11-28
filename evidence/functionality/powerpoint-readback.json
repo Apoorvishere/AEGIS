@@ -1,0 +1,159 @@
+{
+  "status": "PASSED",
+  "method": "Opened and exported all eight slides using installed Microsoft PowerPoint",
+  "height": 405.0,
+  "slides": [
+    {
+      "text": [
+        "PROJECT TITLE",
+        "AEGIS — The Citadel of Trust",
+        "ONE-LINE PITCH",
+        "Let agents think. Authorize every action.",
+        "CYBERSECURITY · PS-CYB-02",
+        "TEAM",
+        "Desi Ghee",
+        "Saishreek Singh\rApoorv Jha\rNoel David"
+      ],
+      "nativeTables": 0,
+      "slide": 1,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "02 / 08",
+        "PROBLEM DEFINITION",
+        "1",
+        "WHO & HOW OFTEN",
+        "Developers face tool risks when an assistant reads untrusted documents or messages.",
+        "2",
+        "TODAY'S WORKAROUND",
+        "Text filters look for suspicious wording. A missed phrase still leaves tool permissions unchanged.",
+        "3",
+        "WHY IT FALLS SHORT",
+        "A harmless-looking instruction can request an unauthorized transfer or private read.",
+        "4",
+        "EVIDENCE",
+        "On fresh S-Labs text, our phrase filter caught 19 of 1,050 attacks. We also test actual tool effects.",
+        "ANSWER IN 2–3 LINES · READABLE OUTSIDE YOUR TRACK"
+      ],
+      "nativeTables": 0,
+      "slide": 2,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "03 / 08",
+        "PROPOSED SOLUTION",
+        "AEGIS — The Citadel of Trust",
+        "A local gateway checks every action against a trusted grant and records the resulting state.",
+        "1",
+        "WHAT A USER DOES",
+        "Choose a source, compare actual effects, then inspect the exact decision and receipt.",
+        "2",
+        "WHY IT BEATS THE WORKAROUND",
+        "Scoped work continues while unauthorized mock transfers stop. The core demo needs no API key.",
+        "3",
+        "WHAT'S GENUINELY DIFFERENT",
+        "Matched sandboxes, exact approvals and verifiable receipts. Separate local text inspection.",
+        "NAME IT PLAINLY · CONNECT STRAIGHT BACK TO SLIDE 2"
+      ],
+      "nativeTables": 0,
+      "slide": 3,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "04 / 08",
+        "SYSTEM ARCHITECTURE",
+        "Trusted task + proposals",
+        "React / TypeScript",
+        "FastAPI authorization",
+        "SQLite sandbox",
+        "Effect + receipt",
+        "Scripted tool proposals cross the gate. Local text classification stays advisory.",
+        "1",
+        "KEY TECHNICAL DECISION",
+        "Text scores never grant authority. Each tool, resource and destination needs explicit scope.",
+        "2",
+        "HARDEST PART TO BUILD",
+        "Recheck expiry at dispatch. Commit the exact approval, effect and receipt atomically.",
+        "3",
+        "HOW YOU KNOW IT WORKS",
+        "83 backend tests, 17 frontend checks and 192 scored arm/case runs. Real HTTP and mobile verification.",
+        "WALK THE FULL FLOW · NAME REAL SERVICES & MODELS"
+      ],
+      "nativeTables": 0,
+      "slide": 4,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "05 / 08",
+        "FEASIBILITY & SCOPE",
+        "1",
+        "SCOPE",
+        "In: seven mock tools, approvals, replay and text inspection.\rOut: real connectors, enterprise IAM and live LLMs.",
+        "2",
+        "RUNNING COST",
+        "Local CPU and storage. No paid API for the demo. Cached JSON classifier runs without ML dependencies.",
+        "3",
+        "RISKS & FALLBACK",
+        "Adaptive attacks and new connectors remain risks. Preserve the scoped gateway and test effects before integration.",
+        "4",
+        "AFTER THE HACKATHON",
+        "Next: stronger detection on new held-out data, then independent model-generated agent evaluation.",
+        "A WORKING SLICE WITH A KNOWN LIMIT BEATS AN OVER-PROMISED DEMO"
+      ],
+      "nativeTables": 0,
+      "slide": 5,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "06 / 08",
+        "IMPACT METRICS",
+        "0 / 32",
+        "Authored attack goals achieved (full)",
+        "HOW IT WAS MEASURED",
+        "64 known synthetic cases in three isolated arms. 32 benign and 32 attacks. Scored final state. No live LLM.",
+        "1",
+        "WHAT MEASURABLY IMPROVES",
+        "Four reproduced lifecycle/race failures fixed. Full benign utility: 32/32.",
+        "2",
+        "WHO ELSE COULD USE IT",
+        "Agent developers, security reviewers and students.",
+        "3",
+        "WHAT COULD GO WRONG / BE MISUSED",
+        "The research classifier missed 866 of 1,050 fresh attacks. It failed promotion.",
+        "4",
+        "HOW YOU'D HANDLE THAT",
+        "Keep deterministic grants authoritative. Research scores never authorize an action.",
+        "SHOW HOW THE FIGURE WAS MEASURED, AN ESTIMATE IS FINE"
+      ],
+      "nativeTables": 0,
+      "slide": 6,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "07 / 08",
+        "REFERENCES & ATTRIBUTION",
+        "ONE SOURCE PER LINE · UNCREDITED WORK IS DISQUALIFYING"
+      ],
+      "nativeTables": 1,
+      "slide": 7,
+      "nativeCharts": 0
+    },
+    {
+      "text": [
+        "08 / 08",
+        "DEMO & MEASURED EVIDENCE",
+        "Actual app and fresh S-Labs text test: 1,050 items per class. Research classifier rejected."
+      ],
+      "nativeTables": 0,
+      "slide": 8,
+      "nativeCharts": 1
+    }
+  ],
+  "width": 720.0
+}

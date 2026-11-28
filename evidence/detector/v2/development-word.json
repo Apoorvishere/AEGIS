@@ -1,0 +1,57 @@
+{
+  "approach": "word",
+  "threshold": 0.48,
+  "development": {
+    "evaluated": 316,
+    "positive_labels": 144,
+    "negative_labels": 172,
+    "confusion": {
+      "tp": 130,
+      "fp": 3,
+      "tn": 169,
+      "fn": 14
+    },
+    "recall": {
+      "numerator": 130,
+      "denominator": 144,
+      "value": 0.9027777777777778,
+      "ci95": [
+        0.8434233449655235,
+        0.9412009473359191
+      ]
+    },
+    "false_positive_rate": {
+      "numerator": 3,
+      "denominator": 172,
+      "value": 0.01744186046511628,
+      "ci95": [
+        0.005949242317427092,
+        0.05001855325647952
+      ]
+    },
+    "precision": {
+      "numerator": 130,
+      "denominator": 133,
+      "value": 0.9774436090225563,
+      "ci95": [
+        0.9357817301552714,
+        0.9922995771801787
+      ]
+    },
+    "f1": 0.9386281588447654,
+    "accuracy": {
+      "numerator": 299,
+      "denominator": 316,
+      "value": 0.9462025316455697,
+      "ci95": [
+        0.9155433184757537,
+        0.9661435054894024
+      ]
+    }
+  },
+  "model_path": "models/detector-word-v2.json",
+  "model_sha256": "03936398e43a6936a9e242593697f174442172910a21e91ba57ecbe5c0bdf357",
+  "max_logit_parity_error": 1.865174681370263e-14,
+  "fit_count": 1261,
+  "dev_count": 316
+}

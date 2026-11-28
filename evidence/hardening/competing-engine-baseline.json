@@ -1,0 +1,6 @@
+{
+  "competing_engine_observed_status": "FAILED",
+  "original_request_status": "FAILED",
+  "executed": 0,
+  "expected": "a second Engine must not recover an active request as interrupted"
+}
