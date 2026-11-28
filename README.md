@@ -12,7 +12,7 @@ The current local preview uses black/charcoal surfaces, silver Clash lettering, 
 
 ## Run
 
-The defense map now uses eight official Clash of Clans building sprites on official Magic Home Village terrain, including matching inspector and mobile thumbnails. **20 frontend checks passed**, covering the existing journeys plus sprite hashes, all eight controls, tablet hit areas and 320/390px accessibility. [Map revision and reproduction](docs/OFFICIAL_DEFENSE_MAP.md) · [actual map capture](evidence/official-map/map-1440.png).
+The defense map is now a fortified Clash-style base: eight compounds, connected official wall segments, a walled central Keep and a torch-flanked entrance. **22 frontend checks passed** (20 regressions plus two base checks), covering existing journeys, all eleven asset hashes, map controls, projection, wall continuity and phone accessibility. [Layout and reproduction](docs/FORTIFIED_BASE.md) · [actual base capture](evidence/fortified-base/map-1440.png).
 
 Windows PowerShell, Node 22.19+ and uv (or installed Python 3.12):
 

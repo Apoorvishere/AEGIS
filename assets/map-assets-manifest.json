@@ -3,7 +3,7 @@
   "source": "Official Supercell fan kit and its published image variants",
   "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/game-assets",
   "ownership": "Supercell; unofficial local AEGIS control visualization",
-  "total_bytes": 1050129,
+  "total_bytes": 1106324,
   "assets": [
     {
       "control": "keep",
@@ -222,6 +222,50 @@
       "source_url": "https://media.ffycdn.net/eu/supercell/r4ehxq7ugtSScf9cSWFw.png?width=1400",
       "bytes": 404073,
       "sha256": "9e0266daebdea6cc3c54466d2b77e498f8b696f8183024a308647296a6619d29",
+      "local_content_edits": false
+    },
+    {
+      "control": "wall",
+      "id": 65201,
+      "official_title": "Building_HV_Wall_level_09_1",
+      "path": "frontend/public/art/supercell/map/wall-piece.png",
+      "public_url": "/art/supercell/map/wall-piece.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/J4uVBZty2JngjuEZiRVj.png?width=75",
+      "source_metadata": "assets/base-layout-discovery.json",
+      "dimensions": [
+        75,
+        71
+      ],
+      "alpha_bbox": [
+        14,
+        5,
+        61,
+        65
+      ],
+      "bytes": 6561,
+      "sha256": "99b8ec95e3bf42049fff7dee0e9304615c2590dca72328167a6a5a8c7a852208",
+      "local_content_edits": false
+    },
+    {
+      "control": "entrance-wall",
+      "id": 65202,
+      "official_title": "Building_HV_Wall_level_09_2",
+      "path": "frontend/public/art/supercell/map/wall-torch.png",
+      "public_url": "/art/supercell/map/wall-torch.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/Ld2wUm1redTAT23tcHan.png?width=290",
+      "source_metadata": "assets/base-layout-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_bbox": [
+        91,
+        46,
+        199,
+        244
+      ],
+      "bytes": 49634,
+      "sha256": "64af5f56c2e193d1018c5dc206878299e47f6b279df0c752ea0ff64e7af1c13a",
       "local_content_edits": false
     }
   ]

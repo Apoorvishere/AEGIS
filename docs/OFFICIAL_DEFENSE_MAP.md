@@ -1,5 +1,7 @@
 # Official Clash of Clans defense map
 
+This records the initial sprite-migration checkpoint. The current [fortified base revision](FORTIFIED_BASE.md) adds connected walls, compartments, a defended core and an entrance. Its manifest includes two additional wall PNGs and its acceptance evidence is stored separately.
+
 The user requested official Clash of Clans assets for the Citadel defense map. This scoped revision replaces the drawn map with the official Magic Home Village scenery and eight transparent building sprites. Each building still selects the same AEGIS control and opens its existing inspector and route. Backend authorization, approvals and evaluation semantics are unchanged.
 
 | AEGIS control | Official fan-kit asset | Inspector route |

@@ -18,7 +18,7 @@ test.beforeAll(async()=>{await fs.mkdir(evidenceDir,{recursive:true});});
 
 test('official map assets match the recorded original bytes and are served locally',async({request})=>{
  const manifest=JSON.parse(await fs.readFile('../assets/map-assets-manifest.json','utf8'));
- expect(manifest.assets).toHaveLength(9);
+ expect(manifest.assets).toHaveLength(11);
  const verified=[];
  for(const asset of manifest.assets){
   const bytes=await fs.readFile(`../${asset.path}`);
