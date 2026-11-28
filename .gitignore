@@ -12,3 +12,6 @@ runtime/
 .taste-skill/
 test-results/
 playwright-report/
+.presentation-build/
+.codex-finalizer/
+*.tsbuildinfo

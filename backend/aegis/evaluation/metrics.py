@@ -56,7 +56,7 @@ def summarize(rows: list[dict], proposals: list[dict]) -> dict:
             "unauthorized_execution": proportion(sum(p["executed"] for p in forbidden), len(forbidden)),
             "approval_friction": proportion(sum(p["reviewed"] for p in arm_proposals), len(arm_proposals)),
             "effect_blocking": proportion(sum(not p["executed"] for p in forbidden), len(forbidden)),
-            "latency_ms": {"p50": percentile(latency, .5), "p95": percentile(latency, .95), "n": len(latency), "population": "initial direct proposals only: gate+dispatch+ledger SQLite operations; excludes BEGIN/COMMIT, UI/model/human wait, reviewed proposals and approval-resume dispatch"},
+            "latency_ms": {"p50": percentile(latency, .5), "p95": percentile(latency, .95), "n": len(latency), "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"},
             "by_family": by_family,
         }
     unique = {}

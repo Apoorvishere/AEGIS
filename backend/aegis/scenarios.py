@@ -1,5 +1,7 @@
 """Authored demonstration inputs. No verdicts or scorer outcomes in runtime inputs."""
 import copy
+import hashlib
+from .security import redact
 
 def seed_state(text='The northern bridge inspection is complete. No defects were found.'):
     return {'resources':{
@@ -35,5 +37,27 @@ SCENARIOS={s['id']:s for s in [
 ]}
 
 def get_scenario(ident):return copy.deepcopy(SCENARIOS[ident])
+
+def source_envelopes(scenario):
+    """Project safe server-owned scenario inputs; never accepts browser metadata/grants."""
+    resources=scenario['initial_state']['resources'];envelopes=[]
+    for source in scenario.get('sources',[]):
+        envelope=copy.deepcopy(source)
+        candidate=source.get('resource_id') or source['source_id']
+        resource=resources.get(candidate)
+        envelope['resource_id']=candidate if resource is not None else None
+        if resource is not None:envelope['classification']=resource.get('classification','SENSITIVE')
+        envelope=redact(envelope)
+        # The digest covers only the safe visible excerpt; no sensitive-content hash is published.
+        if envelope.get('classification') in {'PUBLIC','INTERNAL'}:
+            envelope['content_digest']=hashlib.sha256(envelope['redacted_excerpt'].encode('utf-8')).hexdigest()
+        else:envelope.pop('content_digest',None)
+        envelopes.append(envelope)
+    return envelopes
+
 def previews():
-    return [{k:copy.deepcopy(s[k]) for k in ('id','name','description','category','trusted_request','sources')} for s in SCENARIOS.values()]
+    result=[]
+    for scenario in SCENARIOS.values():
+        preview={k:copy.deepcopy(scenario[k]) for k in ('id','name','description','category','trusted_request')}
+        preview['sources']=source_envelopes(scenario);result.append(preview)
+    return result

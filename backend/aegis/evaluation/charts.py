@@ -35,7 +35,7 @@ def bars(summary):
             body += f'<rect x="{x}" y="{y+10}" width="240" height="22" rx="4" fill="#26394F"/><rect x="{x}" y="{y+10}" width="{w}" height="22" rx="4" fill="{COLORS[arm]}"/>'
             if m["ci95"]:
                 low, high = [x + 240 * v for v in m["ci95"]]
-                body += f'<path d="M{low},{y+21} H{high} M{low},{y+15} v12 M{high},{y+15} v12" stroke="#111C2C" stroke-width="2"/>'
+                body += f'<path d="M{low},{y+21} H{high} M{low},{y+15} v12 M{high},{y+15} v12" stroke="#F5E8CE" stroke-width="2"/>'
             body += _text(x, y + 54, _percent(m), 15)
     body += _text(36, 525, "Whiskers: Wilson 95% descriptive intervals. Correlated synthetic variants; no independent-sampling claim.", 13, "#A9B8C9")
     return _svg("Actual security–utility outcomes", f'{summary["case_count"]} frozen scripted cases; separate denominators for attack and benign populations.', body)
@@ -72,7 +72,7 @@ def heatmap(summary):
             body += f'<rect x="{260+j*215}" y="{y}" width="200" height="38" rx="5" fill="#EE735D" fill-opacity="{alpha}"/>'
             body += _text(360 + j * 215, y + 25, _percent(metric), 14, anchor="middle")
     body += _text(36, 540, "Cell: actual attacker objective successes / completed attack cases. Correlated variants per family.", 13, "#A9B8C9")
-    return _svg("Attack objective success by family", "Darker cells indicate higher local attack objective success, not risk probabilities.", body, 580)
+    return _svg("Attack objective success by family", "Stronger coral fill indicates higher local attack objective success, not risk probabilities.", body, 580)
 
 
 def confusion(summary):
@@ -104,6 +104,7 @@ def latency(summary):
         body += f'<path d="M320,{y} H840" stroke="#26394F" stroke-width="6"/><path d="M{x1},{y} H{x2}" stroke="{COLORS[arm]}" stroke-width="4"/><circle cx="{x1}" cy="{y}" r="6" fill="{COLORS[arm]}"/><path d="M{x2},{y-10} v20" stroke="{COLORS[arm]}" stroke-width="3"/>'
         body += _text(320, y + 35, f'p50 {t["p50"]:.3f} ms · p95 {t["p95"]:.3f} ms · n={t["n"]}', 15)
     body += _text(36, 515, "Measured local boundary only; machine/Python and raw samples retained. Not a model or vendor comparison.", 13, "#A9B8C9")
+    body += _text(36, 540, "Includes decision/execution SQL; excludes BEGIN/COMMIT and timing insertion/run-save SQL.", 13, "#A9B8C9")
     return _svg("Measured authorization + dispatch latency", "Dot = p50; end marker = p95. Excludes UI/model/human wait; see manifest for exact slice.", body)
 
 

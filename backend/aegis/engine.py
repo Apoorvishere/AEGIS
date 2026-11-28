@@ -12,7 +12,7 @@ from pydantic import ValidationError
 from .schemas import PROPOSAL
 from .security import POLICY, POLICY_VERSION, POLICY_DIGEST, WRITES, advisory, canonical, decide, digest, redact
 from .store import Store
-from .scenarios import SCENARIOS,get_scenario
+from .scenarios import SCENARIOS,get_scenario,source_envelopes
 from .sandbox import _execute,Unavailable
 from .demo_objectives import score_demo
 
@@ -76,6 +76,7 @@ class Engine:
         if mode not in {'full','unprotected','text_only'} or source!='scripted':raise DomainError('UNAVAILABLE','Mode or source unavailable.',422)
         scenario=copy.deepcopy(scenario_override) if scenario_override is not None else get_scenario(scenario_id) if scenario_id in SCENARIOS else None
         if not scenario:raise DomainError('NOT_FOUND','Unknown scenario.',404)
+        scenario['sources']=source_envelopes(scenario)
         if len(scenario['trace'])>32:raise DomainError('CAP','Trace exceeds 32 bounded attempts.',429)
         with self.store.transaction() as c:
             session=self._session(c,session_id)

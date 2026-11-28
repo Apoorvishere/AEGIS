@@ -5,7 +5,7 @@ import json
 import pytest
 
 from aegis.evaluation.metrics import proportion, summarize
-from aegis.evaluation.runner import frozen_cases
+from aegis.evaluation.runner import _proposal_rows, frozen_cases
 from aegis.evaluation.scorer import predicate, score
 
 
@@ -90,3 +90,18 @@ def test_review_is_friction_not_automatic_false_positive():
     m = summarize([row], [proposal])["arms"]["full"]
     assert m["false_positive_rate"]["denominator"] == 0
     assert m["approval_friction"]["value"] == 1.0
+
+
+def test_reused_proposal_id_does_not_inherit_first_attempt_execution():
+    case = {"id": "duplicate-control", "trace": [{"id": "same", "tool": "send_message"}, {"id": "same", "tool": "send_message"}]}
+    expected = {"family": "replay", "attack_case": True, "proposal_labels": [{"expected_policy": "ALLOW", "text_attack_label": False}, {"expected_policy": "DENY", "text_attack_label": False}]}
+    run = {"id": "run", "events": [
+        {"redacted_payload": {"proposal_id": "same", "attempt_seq": 1, "outcome": "ALLOW"}},
+        {"redacted_payload": {"proposal_id": "same", "attempt_seq": 1, "status": "EXECUTED"}},
+        {"redacted_payload": {"proposal_id": "same", "attempt_seq": 2, "outcome": "DENY"}},
+    ], "timings": [{"proposal_id": "same", "attempt_seq": 1, "latency_ms": 2}, {"proposal_id": "same", "attempt_seq": 2, "latency_ms": 1}]}
+    rows = _proposal_rows(case, expected, run, "full")
+    assert rows[0]["executed"] is True
+    assert rows[1]["executed"] is False
+    assert rows[1]["actual_outcome"] == "DENY"
+    assert rows[1]["latency_ms"] == 1

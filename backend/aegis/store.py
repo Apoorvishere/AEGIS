@@ -49,10 +49,15 @@ class Store:
 
     def verify(self,c,run_id):
         prev=GENESIS;count=0
-        for event in self.events(c,run_id):
-            claimed=event.pop('hash')
-            if event['seq']!=count+1 or event['previous_hash']!=prev or digest(event)!=claimed:
-                return {'valid':False,'verified_events':count,'first_bad_seq':event['seq'],'limitation':LIMITATION}
+        for row in c.execute('SELECT * FROM events WHERE run_id=? ORDER BY seq',(run_id,)):
+            event=dict(row);claimed=event.pop('hash')
+            try:
+                event['redacted_payload']=json.loads(event['redacted_payload'])
+                valid=(event['seq']==count+1 and event['previous_hash']==prev and digest(event)==claimed)
+            except (ValueError,TypeError,UnicodeError):
+                valid=False
+            if not valid:
+                return {'valid':False,'verified_events':count,'first_bad_seq':row['seq'],'limitation':LIMITATION}
             prev=claimed;count+=1
         return {'valid':True,'verified_events':count,'first_bad_seq':None,'head_hash':prev,'limitation':LIMITATION}
 
