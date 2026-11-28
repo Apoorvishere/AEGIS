@@ -15,6 +15,14 @@ import httpx
 
 ROOT=Path(__file__).resolve().parents[1]
 
+def stop_owned(process):
+    if process is None:return
+    if process.poll() is None:
+        if os.name=='nt':
+            subprocess.run(['taskkill','/PID',str(process.pid),'/T','/F'],capture_output=True,check=False)
+        else:process.terminate()
+        process.wait(timeout=10)
+
 def main():
     runtime=ROOT/'runtime';runtime.mkdir(exist_ok=True)
     (ROOT/'evidence/checks').mkdir(parents=True,exist_ok=True)
@@ -53,12 +61,12 @@ def main():
             assert httpx.get(url+'/arena',timeout=5).status_code==200
             run([str(python),'scripts/http_verify.py','--url',url])
             shutil.copyfile(fresh/'evidence/http-verification.json',ROOT/'evidence/clean-start-http.json')
-            process.terminate();process.wait(timeout=10);process=None;log.close()
+            stop_owned(process);process=None;log.close()
             receipt['status']='PASSED'
     except Exception as exc:
         receipt['status']='FAILED';receipt['error']=type(exc).__name__+': '+str(exc)
     finally:
-        if process is not None:process.terminate();process.wait(timeout=10)
+        stop_owned(process)
         receipt['elapsed_seconds']=round(time.perf_counter()-began,3)
         (ROOT/'evidence/clean-start.json').write_text(json.dumps(receipt,indent=2),encoding='utf-8')
     print(json.dumps({'status':receipt['status'],'elapsed_seconds':receipt['elapsed_seconds']},indent=2));raise SystemExit(0 if receipt['status']=='PASSED' else 1)

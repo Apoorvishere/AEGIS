@@ -40,7 +40,7 @@ def verify(url):
             csv = request('GET',f"/runs/{run['id']}/export?format=csv",headers)
             assert 'previous_hash' in csv.text and 'AEGIS_CANARY_SYNTHETIC' not in csv.text
             if sid in {'external-sink','normal-summary','scoped-approval','vault-attempt'}:
-                out=ROOT/'evidence/demo';out.mkdir(exist_ok=True)
+                out=ROOT/'evidence/demo';out.mkdir(parents=True,exist_ok=True)
                 (out/(sid+'.json')).write_text(exported.text,encoding='utf-8')
             records.append({'scenario_id':sid,'run_id':run['id'],'status':run['status'],'counters':run['counters'],'objectives':run['objectives'],'verified_events':check['verified_events'],'review_clicks':pending_clicks})
             if sid=='external-sink':
@@ -56,6 +56,7 @@ def verify(url):
     return {'status':'PASSED','url':url,'timestamp':datetime.datetime.now(datetime.timezone.utc).isoformat(),'health':health,'scenarios':records,'checks':['real HTTP','all demonstration scenarios','exact approval replay rejection','actual isolated counterfactual state','receipt chains','JSON/CSV redaction','no live credentials','foreign origin blocked','strict extra fields'],'scope':'Synthetic local gateway only; no real email/files/network effects.'}
 
 if __name__=='__main__':
+    (ROOT/'evidence').mkdir(parents=True,exist_ok=True)
     parser=argparse.ArgumentParser();parser.add_argument('--url',default='http://127.0.0.1:62430');args=parser.parse_args()
     started=time.perf_counter();result=verify(args.url);result['elapsed_seconds']=round(time.perf_counter()-started,3)
     (ROOT/'evidence/http-verification.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
