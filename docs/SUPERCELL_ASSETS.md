@@ -18,6 +18,8 @@ Official sources: [font page](https://fankit.supercell.com/d/vkEdmkUCngKw/font#/
 
 ## Terms and attribution
 
+The subsequent alignment correction adds the original official level-10 Cannon PNG, asset 65007. The current preserved map library contains twelve PNGs totaling 1,140,674 bytes; current placement does not use the retained torch-wall PNG. The real-base scout/wall references are separately attributed to BaseForCoC and retained only for research. [Sources and correction](REFERENCE_BASE_ALIGNMENT.md).
+
 The fortified-base revision adds official level-9 single and torch-bearing wall assets (65201 and 65202). The current map manifest contains eleven PNGs totaling 1,106,324 bytes, including the previously acquired nine map assets. Source image bytes remain unchanged; CSS handles framing and placement. [Layout and acceptance evidence](FORTIFIED_BASE.md).
 
 The subsequent defense-map revision adds eight official Home Village building sprites and the official Magic scenery. These nine provider-sized PNGs are recorded separately in [map-assets-manifest.json](../assets/map-assets-manifest.json), including source URLs and original-byte hashes. Their combined size is 1,050,129 bytes. [Building-to-control mapping and verification](OFFICIAL_DEFENSE_MAP.md).

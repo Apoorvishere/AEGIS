@@ -54,3 +54,11 @@
 @media(hover:hover) and (pointer:fine){.fortified-base .building:hover{z-index:1000!important}.fortified-base .building:hover>.official-building-art{transform:none;filter:drop-shadow(2px 4px 2px #16230e80) brightness(1.1)}}
 @media(max-width:1100px){.base-label{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.fortified-base .building>.official-building-art{transition:none}}
+
+/* The source render's ground center, rather than its alpha-box bottom, is the anchor. */
+.reference-base .base-wall{width:2.5067%;transform:translate(-48.9362%,-78.3333%)}
+.reference-base .base-scenery{display:block;position:absolute;pointer-events:none;user-select:none;filter:drop-shadow(2px 3px 2px #16230e60)}
+.reference-base .base-scenery>.official-building-art{width:100%}
+.reference-base .building-foundation{fill:#655e3540;stroke:#b2a76f66;stroke-width:.8}
+.reference-base .base-courtyard{fill:#7b883b0a;stroke:#b2a65b0f}
+.reference-base .core-courtyard{fill:#a0905d18;stroke:#e2cd8e33}

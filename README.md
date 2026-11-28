@@ -12,7 +12,7 @@ The current local preview uses black/charcoal surfaces, silver Clash lettering, 
 
 ## Run
 
-The defense map is now a fortified Clash-style base: eight compounds, connected official wall segments, a walled central Keep and a torch-flanked entrance. **22 frontend checks passed** (20 regressions plus two base checks), covering existing journeys, all eleven asset hashes, map controls, projection, wall continuity and phone accessibility. [Layout and reproduction](docs/FORTIFIED_BASE.md) · [actual base capture](evidence/fortified-base/map-1440.png).
+The defense map now follows a real TH10 wall-plan reference, with the Clan Castle and Town Hall together inside the core. Calibrated ground anchors and tile-sized footprints replace arbitrary PNG placement. **22 frontend checks passed**, including complete footprint-to-wall clearance, all twelve local asset hashes, map controls and phone accessibility. [Reference, diagnosis and reproduction](docs/REFERENCE_BASE_ALIGNMENT.md) · [actual base capture](evidence/reference-base/map-1440.png).
 
 Windows PowerShell, Node 22.19+ and uv (or installed Python 3.12):
 

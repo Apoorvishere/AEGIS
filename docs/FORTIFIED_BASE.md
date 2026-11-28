@@ -1,5 +1,7 @@
 # Fortified Citadel layout
 
+Historical checkpoint: the user found the Clan Castle's alignment incorrect. The current [reference-based alignment correction](REFERENCE_BASE_ALIGNMENT.md) replaces the invented eight-compound grid with a real TH10 wall-plan adaptation and calibrates image ground anchors. The evidence below records this earlier version.
+
 The user found the first official-sprite map too scattered. This revision arranges the same eight controls into a connected Clash-style base: a walled Keep at the center, adjoining compounds, a single entrance into the Gatehouse approach, official wall pieces and torch-bearing entrance walls. The map and inspector retain their existing actions and role descriptions.
 
 ## Layout and rendering

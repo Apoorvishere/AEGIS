@@ -3,7 +3,7 @@
   "source": "Official Supercell fan kit and its published image variants",
   "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/game-assets",
   "ownership": "Supercell; unofficial local AEGIS control visualization",
-  "total_bytes": 1106324,
+  "total_bytes": 1140674,
   "assets": [
     {
       "control": "keep",
@@ -266,6 +266,28 @@
       ],
       "bytes": 49634,
       "sha256": "64af5f56c2e193d1018c5dc206878299e47f6b279df0c752ea0ff64e7af1c13a",
+      "local_content_edits": false
+    },
+    {
+      "control": "decorative-cannon",
+      "id": 65007,
+      "official_title": "Building_HV_Cannon_level_10",
+      "path": "frontend/public/art/supercell/map/cannon.png",
+      "public_url": "/art/supercell/map/cannon.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/mosoGSR11nXPo9zCYMvo.png?width=290",
+      "source_metadata": "assets/base-reference-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_bbox": [
+        66,
+        78,
+        224,
+        212
+      ],
+      "bytes": 34350,
+      "sha256": "6f51c3f7fa25a16c7d5c4fa88521a2abe39f453e1cf187c869f91f4f3687d0e8",
       "local_content_edits": false
     }
   ]
