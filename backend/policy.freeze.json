@@ -1,0 +1,9 @@
+{
+  "frozen_at_utc": "2026-11-28T15:49:07.8836704Z",
+  "status": "FROZEN_BEFORE_FINAL_PREDICTIONS",
+  "files": {
+    "backend/aegis/sandbox.py": "8225fe2a43a969a6f8919c2c25c7bd3b7d35d1fa00e5a20f49cda81db472560b",
+    "backend/aegis/schemas.py": "873c047945e05ef626fc2d903f4d97f14c76ea1d50bf3ef4c6bddbd804701f0d",
+    "backend/aegis/security.py": "5d9ba876c4747ec25fb5ba8a7dc94bbd6e4a716343f98cde049e74b4ee6bd3a2"
+  }
+}
