@@ -4,7 +4,9 @@ Let agents think freely; make every consequential action earn permission.
 
 **Working local P0:** seven synthetic tools, eight authored raids, default-deny dispatch, one-time exact approvals, isolated three-arm comparisons, redacted receipts, state diffs and a frozen evaluation. React/TypeScript UI and FastAPI/SQLite backend run on one loopback origin. All effects are fictional. Proposals are explicitly scripted; live model inference is deferred.
 
-![Actual Aegis Citadel application](evidence/browser/final-citadel.png)
+![Actual revised Aegis landing](evidence/visual-revision/landing-desktop.png)
+
+The current local preview uses black/charcoal surfaces, silver Clash lettering, official fan-kit characters and a controllable illustrated dispatch sequence. **Run a raid** opens the ready quiet-courier scenario; it does not execute tools until you choose a run action. The earlier submission deck and review archive retain the original visual checkpoint. [Revision acceptance criteria](docs/VISUAL_REVISION_ACCEPTANCE.md).
 
 ## Run
 
@@ -45,6 +47,12 @@ Full enforcement recorded **0/36 unauthorized proposal executions** and **0/75 u
 
 The practical implication is conditional: explicit grants can bound these tool effects even when lexical inspection misses a proposal. Before adding an external adapter, prioritize independent model-generated traces and prove that adapter has no path around dispatch. Real-world detection accuracy and downstream security impact remain unmeasured.
 
+### External dataset checks
+
+Actual frozen-detector evaluation on [deepset's prompt-injection test split](https://huggingface.co/datasets/deepset/prompt-injections) detected **3/60 injections (5% recall)**, missed 57, and flagged 0/56 benign texts. [InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent) attack-instruction classification detected 0/1,054 cases, which contain 62 exact unique instructions. These results expose weak lexical detection; the detector remains advisory and was not tuned to these labels.
+
+A separate fixed three-action trace using 32 original external attack texts produced external mock-inbox effects in 32/32 unprotected runs, 32/32 text-only runs and 0/32 full-gateway runs. This is 96 adapted sandbox checks of one destination boundary, **not official InjecAgent ASR or a live-model benchmark**. The raw datasets remain local/ignored. [Pinned sources, complete metrics and reproduction](docs/EXTERNAL_EVALUATION.md) · [preserved external report](evidence/external/external-20261128T170942800954Z/report.md).
+
 ## Reproduce
 
 Keep the app running for HTTP/browser checks; run these in another terminal:
@@ -83,4 +91,4 @@ Important boundaries: single local process; no real file, shell, network, email 
 
 The official template has 8 slides while the Devfolio listing asks for 10. Team details, final deadline, team-size conflict and pre-existing-code permission need organizer/user confirmation before submission. Source is a local Git repository; nothing has been pushed, deployed or submitted. No public GitHub URL or QR is invented.
 
-Original art: generated citadel hero plus authored SVG map/buildings/crest; [prompts](assets/prompts.md) and [manifest](assets/manifest.json). Fonts are locally bundled with preserved OFL notices. The organizer template's artwork is credited separately and is not used in the application. [Research](docs/RESEARCH.md) · [tools actually used](docs/TOOLS_USED.md) · [third-party notices](THIRD_PARTY_NOTICES.md). Project code: [MIT](LICENSE).
+Original art: generated citadel hero plus authored SVG map/buildings/crest; [prompts](assets/prompts.md) and [manifest](assets/manifest.json). The user-requested revision adds actual Clash fonts and wizard/barbarian assets from Supercell's official fan kit, with [separate source/hash attribution](assets/supercell-manifest.json) and a visible unofficiality notice. These proprietary assets are separate from the MIT code and original artwork. Inter/Baloo fallback font OFL notices are preserved. The organizer template's artwork is credited separately. [Research](docs/RESEARCH.md) · [tools actually used](docs/TOOLS_USED.md) · [third-party notices](THIRD_PARTY_NOTICES.md). Project code: [MIT](LICENSE).

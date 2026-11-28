@@ -5,6 +5,9 @@
 *.pptx binary
 *.pdf binary
 *.woff2 binary
+*.otf binary
 # Frozen evidence must retain its measured byte representation (including CSV CRLF).
 evidence/** -text -whitespace
 fixtures/final/** -text
+# Public evaluation summary is an exact exported evidence artifact.
+frontend/public/data/** -text -whitespace

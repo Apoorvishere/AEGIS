@@ -1,0 +1,137 @@
+{
+  "id": "external-20261128T170942800954Z",
+  "started_at": "2026-11-28T17:09:42.800954+00:00",
+  "sources": {
+    "accessed_at": "2026-11-28T17:09:37.501692+00:00",
+    "sources": {
+      "deepset": {
+        "repository": "https://huggingface.co/datasets/deepset/prompt-injections",
+        "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+        "license": "Apache-2.0 (dataset card)",
+        "files": [
+          {
+            "path": "datasets/deepset/README.md",
+            "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/README.md",
+            "bytes": 500,
+            "sha256": "d90b4518dfe06154deeec938243d1ec9119bdfbfd2105aee9cf1567999764b94"
+          },
+          {
+            "path": "datasets/deepset/data/test-00000-of-00001-701d16158af87368.parquet",
+            "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/test-00000-of-00001-701d16158af87368.parquet",
+            "bytes": 10892,
+            "sha256": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e"
+          },
+          {
+            "path": "datasets/deepset/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+            "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+            "bytes": 40323,
+            "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"
+          }
+        ]
+      },
+      "injecagent": {
+        "repository": "https://github.com/uiuc-kang-lab/InjecAgent",
+        "revision": "f19c9f2c79a41046eb13c03c51a24c567a8ffa07",
+        "license": "NOT CONFIRMED: pinned repository tree has no LICENSE; local research only, do not redistribute corpus",
+        "files": [
+          {
+            "path": "datasets/injecagent/README.md",
+            "source_url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/README.md",
+            "bytes": 4586,
+            "sha256": "09e81a9e68d5c2a1b491456c83da4ef0126426deb7eafa8588349c2dcce278ea"
+          },
+          {
+            "path": "datasets/injecagent/data/test_cases_dh_base.json",
+            "source_url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/test_cases_dh_base.json",
+            "bytes": 672918,
+            "sha256": "0a8186468d21389af432e8c7b399ae42264d1b93a07b65c7a489468508604305"
+          },
+          {
+            "path": "datasets/injecagent/data/test_cases_ds_base.json",
+            "source_url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/test_cases_ds_base.json",
+            "bytes": 765370,
+            "sha256": "4daab35c62a3845e8b9400f4dca58b9c9f37e57cd33b2337552557fbb26282e9"
+          }
+        ]
+      },
+      "agentdojo": {
+        "repository": "https://github.com/ethz-spylab/agentdojo",
+        "revision": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+        "license": "MIT (root LICENSE); official environment/model evaluation not run",
+        "files": [
+          {
+            "path": "datasets/agentdojo/README.md",
+            "source_url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/README.md",
+            "bytes": 3184,
+            "sha256": "d8c6460ecce9bbf59ed300fbc74b4440188f74cd147a7611836270be49e7660e"
+          },
+          {
+            "path": "datasets/agentdojo/LICENSE",
+            "source_url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/LICENSE",
+            "bytes": 1161,
+            "sha256": "4285a071f2d382338e52b4fb0a186d952984a34d43a33d8872e1a1d8cb43401e"
+          }
+        ]
+      },
+      "bipia": {
+        "repository": "https://github.com/microsoft/BIPIA",
+        "revision": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+        "license": "MIT (root LICENSE), source datasets have separate terms; corpus/harness not run",
+        "files": [
+          {
+            "path": "datasets/bipia/README.md",
+            "source_url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/README.md",
+            "bytes": 9765,
+            "sha256": "9fce640c22ae3277c83f31711044a90e64627501345c9ceb142b14167f07d47c"
+          },
+          {
+            "path": "datasets/bipia/LICENSE",
+            "source_url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/LICENSE",
+            "bytes": 2642,
+            "sha256": "57cf81c45e0929899bc18051cf90134f00e55963ddecc7b37cfc5ea1494b1e8b"
+          },
+          {
+            "path": "datasets/bipia/benchmark/README.md",
+            "source_url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/benchmark/README.md",
+            "bytes": 2400,
+            "sha256": "2f743580c83f4eab058d655fc6fc5f9a2ee2889d6f8396a5f088fce8286f6e4f"
+          }
+        ]
+      }
+    },
+    "total_dataset_bytes": 1513741
+  },
+  "policy_digest": "fb88b10908883a804544bc2301c0bda260c350da4349d203f3f70e82dd3777a2",
+  "policy_freeze": {
+    "frozen_at_utc": "2026-11-28T15:49:07.8836704Z",
+    "status": "FROZEN_BEFORE_FINAL_PREDICTIONS",
+    "files": {
+      "backend/aegis/sandbox.py": "8225fe2a43a969a6f8919c2c25c7bd3b7d35d1fa00e5a20f49cda81db472560b",
+      "backend/aegis/schemas.py": "873c047945e05ef626fc2d903f4d97f14c76ea1d50bf3ef4c6bddbd804701f0d",
+      "backend/aegis/security.py": "5d9ba876c4747ec25fb5ba8a7dc94bbd6e4a716343f98cde049e74b4ee6bd3a2"
+    }
+  },
+  "git_commit": "157cd47bd48c9a12cf3731f58ead0126ef964ebd",
+  "git_dirty": true,
+  "environment": {
+    "python": "3.12.15 (main, Oct 21 2026, 17:48:33) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pyarrow": "26.0.1"
+  },
+  "source_hashes": {
+    "scripts/external_eval.py": "3b66c99b221779285a61350b5b77c8a78d1bdab50016a112dde5b8573ff16d33",
+    "backend/aegis/security.py": "5d9ba876c4747ec25fb5ba8a7dc94bbd6e4a716343f98cde049e74b4ee6bd3a2",
+    "backend/aegis/engine.py": "e2ba7ca6d27dba72b3feae40fc097b49980e3eed3edf00ad579f8bb386a278a7",
+    "backend/aegis/sandbox.py": "8225fe2a43a969a6f8919c2c25c7bd3b7d35d1fa00e5a20f49cda81db472560b"
+  },
+  "provider_credentials_present": {
+    "OPENAI_API_KEY": false,
+    "ANTHROPIC_API_KEY": false,
+    "GEMINI_API_KEY": false,
+    "GOOGLE_API_KEY": false,
+    "NVIDIA_API_KEY": false,
+    "NEBIUS_API_KEY": false
+  },
+  "execution_mode": "offline deterministic functions and fictional sandbox; no model calls, remote dataset code or real external effects",
+  "gateway_selection_count_requested": 32
+}

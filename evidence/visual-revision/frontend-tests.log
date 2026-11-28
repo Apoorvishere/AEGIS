@@ -1,0 +1,20 @@
+
+> aegis-citadel@0.1.0 test:browser
+> playwright test
+
+
+Running 9 tests using 1 worker
+
+(node:28476) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\browser.spec.ts:7:1 › landing to matched effects, immutable replay, verification and export (6.9s)
+  ok 2 tests\browser.spec.ts:24:1 › exact approval, rejection and session switching preserve bounded receipts (2.6s)
+  ok 3 tests\browser.spec.ts:34:1 › mobile reduced motion, map controls, deep links, visible error and retry (2.3s)
+  ok 4 tests\browser.spec.ts:45:1 › local assets require no external network and key routes have no serious accessibility issues (7.5s)
+  ok 5 tests\browser.spec.ts:51:1 › keyboard activates controls, dialog traps focus, cancellation preserves committed state (1.5s)
+  ok 6 tests\unit.spec.ts:5:1 › proportions preserve counts, missing values and interval labels (3ms)
+  ok 7 tests\unit.spec.ts:11:1 › state diff finds committed nested changes and does not infer unrecorded effects (1ms)
+  ok 8 tests\unit.spec.ts:16:1 › API rejects malformed response instead of treating it as empty successful state (4ms)
+  ok 9 tests\unit.spec.ts:20:1 › API error preserves safe server error code and request-bound token only in header (1ms)
+
+  9 passed (24.8s)

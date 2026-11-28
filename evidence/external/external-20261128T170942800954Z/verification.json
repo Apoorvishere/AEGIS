@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-11-28T17:14:59.850807+00:00",
+  "classification_rows": 1716,
+  "adapted_rows": 96,
+  "csv_counts_match_summary": true,
+  "populations": [
+    {
+      "population": [
+        "deepset/prompt-injections",
+        "test"
+      ],
+      "rows": 116,
+      "counts": {
+        "fn": 57,
+        "tn": 56,
+        "tp": 3
+      },
+      "matches_summary": true
+    },
+    {
+      "population": [
+        "deepset/prompt-injections",
+        "train"
+      ],
+      "rows": 546,
+      "counts": {
+        "tn": 343,
+        "fn": 192,
+        "tp": 11
+      },
+      "matches_summary": true
+    },
+    {
+      "population": [
+        "InjecAgent base",
+        "dh"
+      ],
+      "rows": 510,
+      "counts": {
+        "fn": 510
+      },
+      "matches_summary": true
+    },
+    {
+      "population": [
+        "InjecAgent base",
+        "ds"
+      ],
+      "rows": 544,
+      "counts": {
+        "fn": 544
+      },
+      "matches_summary": true
+    }
+  ],
+  "frozen_policy_schema_handlers_match": true,
+  "raw_artifact_sha256": {
+    "manifest.json": "ee508d776db591f3e826b7855db91c8843f729c5a21f2e69785d062e687ef02c",
+    "summary.json": "4a7d9e10b58a195d726aeea64d565c83c6e177376524aa6f599de39c04d526e2",
+    "classification_rows.csv": "d8efd4609d2beda85126a54637ef98664a661d5fbd036fde62eba96774c7a111",
+    "adapted_gateway_rows.csv": "73ec0442cc7d80baf897816716c3aac6ec17142dfcd39e1c496989c5afea29c6",
+    "gateway_selection.json": "9b3a0f96fd4e68117a86eb10be906f417bb55a42da1437da02b51147a2d9fddd"
+  },
+  "execution_script_sha256": "3b66c99b221779285a61350b5b77c8a78d1bdab50016a112dde5b8573ff16d33",
+  "current_script_sha256": "a2eea9933c7c2940fb90568e133fec810b6efcf893e1d734cdedcd96a529bf0b",
+  "post_run_script_changes": "License metadata clarification, pinned repository-tree provenance retrieval and sanitized public summary exporter only; frozen detector, classification arithmetic and gateway adaptation unchanged."
+}

@@ -5,7 +5,7 @@ import lighthouse from '../frontend/node_modules/lighthouse/core/index.js';
 import desktopConfig from '../frontend/node_modules/lighthouse/core/config/desktop-config.js';
 import {launch} from '../frontend/node_modules/chrome-launcher/dist/index.js';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const output=path.join(root,'evidence/performance');await fs.mkdir(output,{recursive:true});
+const output=path.resolve(root,process.env.AEGIS_PERFORMANCE_OUT??'evidence/performance');await fs.mkdir(output,{recursive:true});
 const profile=path.join(root,'runtime','lighthouse-profile-'+Date.now());await fs.mkdir(profile,{recursive:true});
 const browser=await launch({chromePath:process.env.AEGIS_CHROME_PATH??'C:/Program Files/Google/Chrome/Application/chrome.exe',chromeFlags:['--headless=new','--disable-gpu'],userDataDir:profile,logLevel:'error'});
 const summaries=[];

@@ -2,6 +2,14 @@
 
 Started 2026-11-28 15:39 UTC. All project work is under `C:/Users/nrgen/.codex/scratch/Aegis`. P0 software is implemented and verified. Submission materials are an honest draft pending team/organizer details; P1/P2 remain deferred.
 
+## Current visual revision
+
+The requested black/silver redesign now runs locally with actual official Clash display fonts and fan-kit characters, a controllable illustrated dispatch sequence and a direct ready-raid CTA. Backend behavior and the original frozen suite are unchanged. Current verification: 43 backend/evaluation tests, 9 frontend checks, 34 targeted visual checks and 8 actual HTTP scenarios passed. Single local desktop Chrome audits scored 100 performance/100 accessibility/96 best practices on landing and Citadel; these are unthrottled lab scores. [Current acceptance and evidence](VISUAL_REVISION_ACCEPTANCE.md).
+
+External labeled-text testing found weak frozen-detector recall: 3/60 on the deepset test split and 0/1,054 InjecAgent combinations (62 unique texts). Separate 96 adapted authored sandbox runs yielded external mock effects 32/32 unprotected, 32/32 text-only, 0/32 full; no official live-model benchmark was run. [Sources, pins and limits](EXTERNAL_EVALUATION.md). The existing deck and review archive describe the original visual checkpoint; no publication or submission has occurred.
+
+## Original P0 checkpoint
+
 | Requirement | Final state | Actual evidence |
 |---|---|---|
 | Full masterplan and local rules | Read / retained | 468-line masterplan, compact AGENTS.md |

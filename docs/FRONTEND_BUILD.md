@@ -35,7 +35,9 @@ Capability tokens stay in React memory only and are sent in `X-Aegis-Token`. A f
 
 All interactive controls have names, visible keyboard focus and 48px primary touch targets. Approval dialogs trap focus, close on Escape and restore focus. Reduced motion disables layout transforms; mobile replaces map hit targets with a labeled control list. Status always has text and a shape, not color alone. Empty/missing figures use a dash or N/A, never invented zero metrics.
 
-## Design decisions
+## Initial direction (superseded)
+
+The user's subsequent black/silver, official Clash font and character brief replaces this original parchment/navy visual direction. The shipped revision is documented in [VISUAL_REVISION.md](VISUAL_REVISION.md); the initial draw below is retained as provenance, not as the current style contract.
 
 The taste-skill draw selected **Dressed as something else** (seed `1705222363`): AEGIS's explicit grant boundary becomes a strategy citadel, whose buildings open actual engineering controls. The app draw uses **Data terminal** (seed `1701032884`). User-specified palette, sunny fortress artwork, chunky display font, map geometry, modest depth, 12–20px radii and Motion requirements override conflicting generic skill defaults. No four-photo or video floor was added: the masterplan explicitly requires a local offline lab and no autoplay video. The live thing is the actual Battle Lab comparison, not a decorative animation.
 

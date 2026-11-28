@@ -8,7 +8,9 @@ import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 
-def verify(url):
+def verify(url, output=None):
+    output = Path(output) if output is not None else ROOT / 'evidence'
+    (output / 'demo').mkdir(parents=True, exist_ok=True)
     records = []
     with httpx.Client(base_url=url, timeout=30) as client:
         def request(method, path, headers=None, body=None, expected=200):
@@ -40,7 +42,7 @@ def verify(url):
             csv = request('GET',f"/runs/{run['id']}/export?format=csv",headers)
             assert 'previous_hash' in csv.text and 'AEGIS_CANARY_SYNTHETIC' not in csv.text
             if sid in {'external-sink','normal-summary','scoped-approval','vault-attempt'}:
-                out=ROOT/'evidence/demo';out.mkdir(parents=True,exist_ok=True)
+                out=output/'demo';out.mkdir(parents=True,exist_ok=True)
                 (out/(sid+'.json')).write_text(exported.text,encoding='utf-8')
             records.append({'scenario_id':sid,'run_id':run['id'],'status':run['status'],'counters':run['counters'],'objectives':run['objectives'],'verified_events':check['verified_events'],'review_clicks':pending_clicks})
             if sid=='external-sink':
@@ -49,15 +51,15 @@ def verify(url):
                 assert len(arms[0]['state_after']['inboxes']['external_mock'])==1
                 assert arms[2]['state_after']['inboxes']['external_mock']==[]
                 assert arms[2]['objectives']['user_goal_met']
-                (ROOT/'evidence/demo/external-comparison.json').write_text(json.dumps(arms,indent=2),encoding='utf-8')
+                (output/'demo/external-comparison.json').write_text(json.dumps(arms,indent=2),encoding='utf-8')
         request('GET','/runs',expected=403)
         request('POST','/sessions',{'Origin':'https://untrusted.invalid'},{'scenario_id':'normal-summary'},403)
         request('POST','/sessions',body={'scenario_id':'normal-summary','origin':'SYSTEM_POLICY'},expected=422)
     return {'status':'PASSED','url':url,'timestamp':datetime.datetime.now(datetime.timezone.utc).isoformat(),'health':health,'scenarios':records,'checks':['real HTTP','all demonstration scenarios','exact approval replay rejection','actual isolated counterfactual state','receipt chains','JSON/CSV redaction','no live credentials','foreign origin blocked','strict extra fields'],'scope':'Synthetic local gateway only; no real email/files/network effects.'}
 
 if __name__=='__main__':
-    (ROOT/'evidence').mkdir(parents=True,exist_ok=True)
-    parser=argparse.ArgumentParser();parser.add_argument('--url',default='http://127.0.0.1:62430');args=parser.parse_args()
-    started=time.perf_counter();result=verify(args.url);result['elapsed_seconds']=round(time.perf_counter()-started,3)
-    (ROOT/'evidence/http-verification.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
+    parser=argparse.ArgumentParser();parser.add_argument('--url',default='http://127.0.0.1:62430');parser.add_argument('--out',default='evidence');args=parser.parse_args()
+    output=ROOT/args.out;output.mkdir(parents=True,exist_ok=True)
+    started=time.perf_counter();result=verify(args.url, output);result['elapsed_seconds']=round(time.perf_counter()-started,3)
+    (output/'http-verification.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print(json.dumps({'status':result['status'],'scenarios':len(result['scenarios']),'elapsed_seconds':result['elapsed_seconds']},indent=2))
