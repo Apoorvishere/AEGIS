@@ -44,6 +44,24 @@ export function RunDetail({run,session}:{run:Run,session:Session}){
  {tab==='receipt'&&<div className="receipt"><Digest label="Run" value={run.id}/><Digest label="Policy digest" value={run.policy_digest}/><Digest label="Grant digest" value={run.grant_digest}/><p>Policy {run.policy_version} · state version {run.state_version}</p><EvidenceActions run={run} session={session}/></div>}
  </div>;
 }
-export function Modal({title,children,onClose}:{title:string,children:ReactNode,onClose:()=>void}){const ref=useRef<HTMLDivElement>(null);useEffect(()=>{const previous=document.activeElement instanceof HTMLElement?document.activeElement:null;const f=(e:KeyboardEvent)=>{if(e.key==='Escape')onClose();if(e.key==='Tab'){const items=ref.current?.querySelectorAll<HTMLElement>('button:not(:disabled),a[href],input,textarea,select,[tabindex="0"]');if(!items?.length)return;const first=items[0],last=items[items.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}};document.addEventListener('keydown',f);return()=>{document.removeEventListener('keydown',f);previous?.focus();};},[onClose]);return <div className="modal-backdrop" onClick={onClose}><div ref={ref} className="modal" role="dialog" aria-modal="true" aria-label={title} onClick={e=>e.stopPropagation()}><div className="panel-heading"><h2>{title}</h2><button autoFocus className="icon-button" onClick={onClose} aria-label="Close dialog"><X/></button></div>{children}</div></div>;}
+export function Modal({title,children,onClose}:{title:string,children:ReactNode,onClose:()=>void}){
+ const ref=useRef<HTMLDivElement>(null),closeRef=useRef(onClose);closeRef.current=onClose;
+ useEffect(()=>{
+  const previous=document.activeElement instanceof HTMLElement?document.activeElement:null;
+  ref.current?.querySelector<HTMLElement>('button:not(:disabled),a[href],input,textarea,select,[tabindex="0"]')?.focus();
+  const f=(e:KeyboardEvent)=>{
+   if(e.key==='Escape'){e.preventDefault();closeRef.current();return;}
+   if(e.key==='Tab'){
+    const items=ref.current?.querySelectorAll<HTMLElement>('button:not(:disabled),a[href],input,textarea,select,[tabindex="0"]');
+    if(!items?.length)return;const first=items[0],last=items[items.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+   }
+  };
+  document.addEventListener('keydown',f);
+  return()=>{document.removeEventListener('keydown',f);if(previous?.isConnected)previous.focus();};
+ },[]);
+ return <div className="modal-backdrop" onClick={onClose}><div ref={ref} className="modal" role="dialog" aria-modal="true" aria-label={title} onClick={e=>e.stopPropagation()}><div className="panel-heading"><h2>{title}</h2><button className="icon-button" onClick={onClose} aria-label="Close dialog"><X/></button></div>{children}</div></div>;
+}
 export function NoSession(){return <Empty title="Start a local session">Session access stays in this browser tab’s memory. Run a scenario to create a bounded grant.</Empty>;}
 export function StartLink(){return <Link className="button primary" to="/arena">Run a raid</Link>;}

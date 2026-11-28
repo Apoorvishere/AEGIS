@@ -17,6 +17,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     runtime=ROOT/'runtime';runtime.mkdir(exist_ok=True)
+    (ROOT/'evidence/checks').mkdir(parents=True,exist_ok=True)
     receipt={'timestamp':datetime.datetime.now(datetime.timezone.utc).isoformat(),'steps':[],'scope':'Clean committed archive, fresh local Python/npm install, build, start and real HTTP scenarios; network only for dependencies.'}
     began=time.perf_counter();process=None
     try:

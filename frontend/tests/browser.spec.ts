@@ -45,3 +45,21 @@ test('local assets require no external network and key routes have no serious ac
  const results:Record<string,unknown>={};for(const path of ['/','/citadel','/arena','/policies','/approvals','/archive','/benchmarks']){await page.goto(path);await expect(page.locator('h1')).toBeVisible();const audit=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();results[path]=audit.violations;expect(audit.violations.filter(v=>['serious','critical'].includes(v.impact??''))).toEqual([]);}
  expect(externals).toEqual([]);await fs.writeFile('../evidence/browser/qa-axe.json',JSON.stringify({url:page.url(),date:new Date().toISOString(),viewport:{width:1440,height:900},violations:results,externalRequests:externals},null,2));
 });
+
+test('keyboard activates controls, dialog traps focus, cancellation preserves committed state',async({page,context})=>{
+ await page.goto('/');
+ await page.getByRole('link',{name:'Enter Citadel',exact:true}).first().focus();await page.keyboard.press('Enter');
+ await expect(page.getByRole('heading',{name:'Your Citadel',exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Vault: Data protection',exact:true}).focus();await page.keyboard.press('Enter');
+ await expect(page.locator('.control-inspector').getByRole('heading',{name:'Vault',exact:true})).toBeVisible();
+ await page.getByRole('link',{name:'Battle Lab Run synthetic raids',exact:false}).click();
+ await page.getByLabel('Synthetic scenario',{exact:true}).selectOption('scoped-approval');await page.getByRole('button',{name:'Run protected raid',exact:true}).click();
+ await page.getByRole('link',{name:'Review in Council',exact:true}).click();
+ const approve=page.getByRole('button',{name:'Approve exact request',exact:true});await approve.focus();await page.keyboard.press('Enter');
+ const dialog=page.getByRole('dialog');await expect(dialog).toBeVisible();
+ await dialog.getByRole('button',{name:'Go back',exact:true}).focus();await page.keyboard.press('Tab');await expect(dialog.getByRole('button',{name:'Close dialog',exact:true})).toBeFocused();
+ await page.keyboard.press('Escape');await expect(dialog).toHaveCount(0);await expect(approve).toBeFocused();
+ await page.getByRole('link',{name:'Battle Lab Run synthetic raids',exact:false}).click();
+ await page.getByRole('button',{name:'Cancel future proposals',exact:true}).click();await expect(page.locator('.run-header .badge')).toContainText('cancelled');
+ await page.getByRole('tab',{name:'State changes',exact:true}).click();await expect(page.locator('.state-diff')).not.toContainText('resolved');
+});
