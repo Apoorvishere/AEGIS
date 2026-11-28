@@ -1,7 +1,7 @@
 {
   "status": "PASSED",
-  "timestamp": "2026-11-28T16:18:52.583642+00:00",
-  "git_commit": "fca9c4fba2b1f70ae24ff0a15192c406e9311fe5",
+  "timestamp": "2026-11-28T16:29:53.677137+00:00",
+  "git_commit": "aac387b3452ae515b532e5a719c9e4435935ac41",
   "git_dirty": true,
   "environment": {
     "python": "3.12.15 (main, Oct 21 2026, 17:48:33) [MSC v.1944 64 bit (AMD64)]",
@@ -19,7 +19,7 @@
       ],
       "cwd": ".",
       "exit_code": 0,
-      "elapsed_seconds": 2.203,
+      "elapsed_seconds": 2.159,
       "log": "evidence/checks/backend-tests.log",
       "passed_count": 36
     },
@@ -32,7 +32,7 @@
       ],
       "cwd": "frontend",
       "exit_code": 0,
-      "elapsed_seconds": 3.677,
+      "elapsed_seconds": 3.732,
       "log": "evidence/checks/frontend-typecheck.log",
       "passed_count": null
     },
@@ -45,7 +45,7 @@
       ],
       "cwd": "frontend",
       "exit_code": 0,
-      "elapsed_seconds": 8.043,
+      "elapsed_seconds": 7.892,
       "log": "evidence/checks/frontend-build.log",
       "passed_count": null
     },
@@ -57,7 +57,7 @@
       ],
       "cwd": "frontend",
       "exit_code": 0,
-      "elapsed_seconds": 3.205,
+      "elapsed_seconds": 3.258,
       "log": "evidence/checks/frontend-unit.log",
       "passed_count": 4
     },
@@ -71,7 +71,7 @@
       ],
       "cwd": ".",
       "exit_code": 0,
-      "elapsed_seconds": 0.829,
+      "elapsed_seconds": 0.839,
       "log": "evidence/checks/http.log",
       "passed_count": null
     },
@@ -84,7 +84,7 @@
       ],
       "cwd": "frontend",
       "exit_code": 0,
-      "elapsed_seconds": 12.702,
+      "elapsed_seconds": 13.079,
       "log": "evidence/checks/browser.log",
       "passed_count": 9
     }
@@ -106,7 +106,7 @@
     "backend/aegis/evaluation/runner.py": "16d0b367361e77f47331417d15bfd4f986b7472d2e6ffc33c6a0adc2a7aab44e",
     "backend/aegis/evaluation/scorer.py": "1e9f494cc5d594d47b5297c32cdfde02d5bb9c3af882a54065d83d32196fce66",
     "backend/aegis/evaluation/__init__.py": "eddd5414e006636f4dce98b9ec594be5390ba33d727bcb27103f42220c96dd98",
-    "frontend/src/App.tsx": "d79cfc333bc12712ca7d46be49de6648c5ad188db270f5d056c996e91a1d5ce8",
+    "frontend/src/App.tsx": "7f2bf27f3f8f31562bb77403df4ea314879d8609b87e9528db4e28b4580664ca",
     "frontend/src/main.tsx": "539e94c62a61ef222553750f4f529ae4580031830b0cb68578dbcdd794f88891",
     "frontend/src/styles.css": "b45e4c32ba9c71e892168f551161fcf5b96727b6cc66d4413de5a1d6fbde92dc",
     "frontend/src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
@@ -116,6 +116,6 @@
     "frontend/src/lib/store.tsx": "9e5a1db271ed5c118ec4e5320bc7bdb33adfcd4bac1fcff6d5d029428f2e132e",
     "frontend/src/lib/types.ts": "7732b5ab8ff5bf2ce67cf68b362937a499fd99e95384f066120ba5d2eb2cb90e"
   },
-  "elapsed_seconds": 30.903,
+  "elapsed_seconds": 31.171,
   "scope": "Actual local synthetic application. No live models, real connectors, physical durability or exhaustive security audit."
 }

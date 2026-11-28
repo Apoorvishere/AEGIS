@@ -15,7 +15,7 @@ for name in sorted(set(paths)):
     content=p.read_text(encoding='utf-8',errors='replace');checked+=1
     for rule,pattern in PATTERNS.items():
         if re.search(pattern,content):findings.append({'file':name,'rule':rule})
-for base in [ROOT/'evidence/demo',ROOT/'evidence/benchmark']:
+for base in [ROOT/'evidence/demo',ROOT/'evidence/benchmark',ROOT/'evidence/clean-reproduction']:
     if not base.exists():continue
     for p in base.rglob('*'):
         if p.is_file() and p.suffix in {'.json','.csv','.md','.svg'}:

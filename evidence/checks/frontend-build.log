@@ -59,9 +59,14 @@ dist/assets/inter-latin-ext-600-normal-CIVaiw4L.woff       48.67 kB
 dist/assets/baloo-2-devanagari-700-normal-D37Te3iF.woff2   65.86 kB
 dist/assets/baloo-2-devanagari-700-normal-CEIF4sJg.woff    97.58 kB
 dist/assets/index-DJz12Zu1.css                             50.13 kB │ gzip:  10.73 kB
-dist/assets/index-utxzlUZO.js                             567.66 kB │ gzip: 180.18 kB
-✓ built in 3.50s
+dist/assets/index-Da5t2P6c.js                             567.76 kB │ gzip: 180.21 kB
+✓ built in 3.42s
 
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
 node_modules/zod/v4/core/regexes.js (74:0): A comment
 
 "/** Anchors a pattern source. The interpolation lives here rather than at the call site because
@@ -69,11 +74,6 @@ node_modules/zod/v4/core/regexes.js (74:0): A comment
  * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
 
 in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
-node_modules/zod/v4/core/util.js (400:0): A comment
-
-"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
-
-in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application

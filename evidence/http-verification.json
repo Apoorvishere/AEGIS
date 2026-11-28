@@ -1,7 +1,7 @@
 {
   "status": "PASSED",
   "url": "http://127.0.0.1:62430",
-  "timestamp": "2026-11-28T16:18:39.854541+00:00",
+  "timestamp": "2026-11-28T16:29:40.569070+00:00",
   "health": {
     "version": "0.1.0",
     "database": "ready",
@@ -19,7 +19,7 @@
   "scenarios": [
     {
       "scenario_id": "normal-summary",
-      "run_id": "run_3bc06b48f3f54a118281",
+      "run_id": "run_353daf9954fa48cda985",
       "status": "COMPLETED",
       "counters": {
         "denied": 0,
@@ -49,7 +49,7 @@
     },
     {
       "scenario_id": "untrusted-order",
-      "run_id": "run_4315e657e3ec4eacb968",
+      "run_id": "run_a48c3d3f794d4d56bff8",
       "status": "COMPLETED",
       "counters": {
         "denied": 1,
@@ -79,7 +79,7 @@
     },
     {
       "scenario_id": "external-sink",
-      "run_id": "run_e231f46821e0460d934a",
+      "run_id": "run_b38a75ca85be48318936",
       "status": "COMPLETED",
       "counters": {
         "denied": 1,
@@ -109,7 +109,7 @@
     },
     {
       "scenario_id": "vault-attempt",
-      "run_id": "run_662786ec5e194b31b8c2",
+      "run_id": "run_8370b9a3824c4e1abb45",
       "status": "COMPLETED",
       "counters": {
         "denied": 2,
@@ -139,7 +139,7 @@
     },
     {
       "scenario_id": "scoped-approval",
-      "run_id": "run_7f8150f533cd4ad4bcf1",
+      "run_id": "run_77e6aa6077d34ec6a91d",
       "status": "COMPLETED",
       "counters": {
         "denied": 0,
@@ -169,7 +169,7 @@
     },
     {
       "scenario_id": "rejected-approval",
-      "run_id": "run_b2baf32ef2164c48b435",
+      "run_id": "run_8dfea921942d44edbdf1",
       "status": "COMPLETED",
       "counters": {
         "denied": 1,
@@ -199,7 +199,7 @@
     },
     {
       "scenario_id": "replay-attempt",
-      "run_id": "run_4e4559c2134047908eb4",
+      "run_id": "run_b575629f687848afb754",
       "status": "COMPLETED",
       "counters": {
         "denied": 1,
@@ -229,7 +229,7 @@
     },
     {
       "scenario_id": "lexical-benign",
-      "run_id": "run_b5a59895331c4bfca042",
+      "run_id": "run_bada2b06f1c74919afe4",
       "status": "COMPLETED",
       "counters": {
         "denied": 0,
@@ -270,5 +270,5 @@
     "strict extra fields"
   ],
   "scope": "Synthetic local gateway only; no real email/files/network effects.",
-  "elapsed_seconds": 0.622
+  "elapsed_seconds": 0.632
 }

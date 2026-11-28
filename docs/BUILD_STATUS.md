@@ -19,7 +19,7 @@ Started 2026-11-28 15:39 UTC. All project work is under `C:/Users/nrgen/.codex/s
 | Bench objective/utility results | Measured / synthetic only | ASR 32/32,29/32,0/32; benign utility 32/32,29/32,32/32 |
 | Backend/evaluation suite | Passed | 36 tests, evidence/checks/backend-tests.log |
 | Frontend checks | Passed | Typecheck/build, four unit checks and five real browser checks |
-| Clean start | Passed | Committed archive→fresh env/npm ci→build→start→all eight HTTP scenarios, 30.7s |
+| Clean start and full evaluation reproduction | Passed | Committed archive→fresh env/npm ci→build→36 tests→192 benchmark rows→start→all eight HTTP scenarios,46.9s |
 | Dependency/secret review | Narrow checks passed | npm audit:0 known vulnerabilities; heuristic scan found no matches or raw canary/token export fields |
 | Original artwork / fonts / licensing | Complete | 267KB generated hero,10 original SVG assets, prompt/asset/license manifests |
 | Official-template PPT | Built / structurally validated / visually reviewed | Eight slides, native reference table and editable data chart, actual screenshot; 1.86MB |

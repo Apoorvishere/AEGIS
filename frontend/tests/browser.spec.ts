@@ -36,6 +36,8 @@ test('mobile reduced motion, map controls, deep links, visible error and retry',
  await expect(page.locator('.map-mobile-list')).toBeVisible();await page.locator('.map-mobile-list').getByRole('button',{name:'Vault Data protection',exact:false}).click();await expect(page.locator('.control-inspector').getByRole('heading',{name:'Vault',exact:true})).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
  await page.getByRole('button',{name:'Open navigation',exact:true}).click();await page.getByRole('link',{name:'Policies Rules & tool registry',exact:false}).click();await expect(page.getByRole('heading',{name:'Rules of the Citadel',exact:true})).toBeVisible();await page.screenshot({path:'../evidence/browser/qa-policies-mobile-reduced.png',fullPage:true});
+ await page.getByText('Complete policy JSON',{exact:true}).click();await expect(page.getByRole('link',{name:'Open strict tool schemas (JSON)',exact:true})).toHaveAttribute('href','/api/v1/policies');
+ const schemaResponse=await page.request.get('/api/v1/policies');expect((await schemaResponse.json()).tool_schemas.read_document.additionalProperties).toBe(false);
  await page.goto('/archive/run_unknown');await expect(page.getByText('This deep link needs its original session token.',{exact:false})).toBeVisible();
  await page.goto('/benchmarks');await expect(page.getByRole('heading',{name:'Training Grounds',exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
 });

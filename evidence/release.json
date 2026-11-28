@@ -1,7 +1,7 @@
 {
   "status": "VERIFIED_SOFTWARE_DRAFT_SUBMISSION",
-  "timestamp": "2026-11-28T16:26:00.195057+00:00",
-  "verified_code_checkpoint": "fca9c4fba2b1f70ae24ff0a15192c406e9311fe5",
+  "timestamp": "2026-11-28T16:30:41.826838+00:00",
+  "verified_code_checkpoint": "aac387b3452ae515b532e5a719c9e4435935ac41",
   "application_source_matches_verification": true,
   "source_differences": [],
   "backend_tests": 36,
@@ -18,5 +18,29 @@
     "Organizer8vs10slides/team size/deadline/eligibility/pre-existing-code clarification",
     "No independent live-model/external-adapter validation"
   ],
-  "scope": "Local synthetic P0. Every effect fictional; no model calls or production guarantees."
+  "scope": "Local synthetic P0. Every effect fictional; no model calls or production guarantees.",
+  "clean_reproduction": {
+    "id": "bench-20261128T162827665015Z",
+    "path": "evidence\\clean-reproduction\\bench-20261128T162827665015Z",
+    "rows": 192,
+    "errors": 0,
+    "full_asr": {
+      "numerator": 0,
+      "denominator": 32,
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.1071791982550706
+      ]
+    },
+    "full_utility": {
+      "numerator": 32,
+      "denominator": 32,
+      "value": 1.0,
+      "ci95": [
+        0.8928208017449293,
+        1.0
+      ]
+    }
+  }
 }

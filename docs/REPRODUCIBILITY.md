@@ -8,6 +8,8 @@ Integration repeat: `bench-20261128T161207947884Z`, source checkpoint `e7e3a7d73
 
 The repeat overlapped a clean-install check, so timing includes background setup load. Full active-boundary p50/p95 were approximately 0.475/0.857 ms (n=202), versus 0.354/0.697 ms in the first run. These are different local samples, not an improvement claim or controlled performance comparison. Every sample/exclusion is retained in its own manifest. No timing result is described as network roundtrip, model latency or a production SLA.
 
+An additional clean committed-archive reproduction is retained under `evidence/clean-reproduction/`; its exact ID, source archive revision and outcome are recorded in `evidence/clean-start.json`. It installs fresh pinned environments, builds, runs all 36 backend/evaluation checks, reruns all 192 arm/case rows and exercises all eight real HTTP scenarios. The complete check passed in 46.9 seconds with matching objective/utility results and zero benchmark errors. This is reproduction of the same authored suite, not new independent cases. Evidence and frozen fixture paths use Git byte-preservation attributes so platform line-ending conversion cannot invalidate measured manifest/CSV hashes. Source files retain LF conventions.
+
 ## Failures retained
 
 - Native Rolldown was blocked by Windows Application Control. Its official WASI fallback then failed Windows entry resolution. The working Vite 7 / official Rollup WASM fallback is pinned; no OS policy was bypassed. See FRONTEND_BUILD.md.
