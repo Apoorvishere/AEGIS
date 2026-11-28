@@ -4,6 +4,8 @@ Started 2026-11-28 15:39 UTC. All project work is under `C:/Users/nrgen/.codex/s
 
 ## Current functionality checkpoint
 
+**Defense-map refinement, 29 November 2026 (India):** official Magic scenery and eight official Home Village sprites replace the drawn map. Inspector routes, keyboard selection and mobile controls are preserved. Production build and all **20 frontend checks passed**; nine served asset hashes match their manifests, four desktop/tablet widths have distinct hit areas, and 320/390px checks have no serious/critical accessibility findings or external asset requests. The first run's tablet overlap failure and final passing run are both retained. [Scope, Definition of Done and reproduction](OFFICIAL_DEFENSE_MAP.md). This phase did not rerun backend tests or benchmarks.
+
 Four reproduced failure groups are fixed: session expiry at execution, malformed/forged Origin handling, competing Engine recovery and approval expiry immediately before dispatch. The local inspector and guided actual-effect teaching path work. Final checks: **83 backend tests, 17 frontend checks, 34 visual checks, 11 inspector checks, eight HTTP scenarios and 192 conformance runs passed**. [Closeout](FUNCTIONALITY_CLOSEOUT.md).
 
 Both classifier candidates failed promotion. V2 has17.52% fresh S-Labs recall and1.52% false positives, plus12.68% false positives on seen NotInject. It remains research-only, outside action authority. The refined PPT includes Desi Ghee and all three supplied names, actual screenshots and measured limitations. Remaining submission questions concern organizer rules.

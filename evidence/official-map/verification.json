@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-11-28T18:35:41.741469+00:00",
+  "scope": "Official Clash of Clans defense-map UI only",
+  "baseline_commit": "a8628ada165eccd5c5e25588f7ceb9109dd9601d",
+  "production_build": "passed",
+  "frontend": {
+    "startTime": "2026-11-28T18:34:40.074Z",
+    "duration": 32802.007000000005,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "official_assets": {
+    "count": 9,
+    "bytes": 1050129,
+    "served_hashes": "all matched",
+    "manifest": "assets/map-assets-manifest.json"
+  },
+  "map_widths_px": [
+    1440,
+    1100,
+    768,
+    701
+  ],
+  "mobile_widths_px": [
+    390,
+    320
+  ],
+  "keyboard": "all 8 controls",
+  "map_selection_mutation_requests": 0,
+  "map_external_requests": 0,
+  "serious_or_critical_accessibility_findings": 0,
+  "design_detector_findings": 0,
+  "backend_tests_rerun": false,
+  "benchmarks_rerun": false,
+  "source_sha256": {
+    "frontend/src/App.tsx": "52849c824ac90134a368d8e3fd01c11efd069da5040378b87c0267c19b901171",
+    "frontend/src/main.tsx": "37a3469014403dc32a371faaed1e34f8485f791d5b453125d14e782856463134",
+    "frontend/src/components/BuildingArt.tsx": "b15354607aa6e70cf9611d1f1cf90c51202c469bfc13a492ded37ed7dc089813",
+    "frontend/src/lib/citadel-art.ts": "0e58f78f16b4512df54f06bf3090d501b8cda7413a2b37ef749a567ee80ba757",
+    "frontend/src/defense-map.css": "a5b307a0c4b8c3b783e44cfd81213fb1f5fa2901a08edf637703239ed2427f10",
+    "frontend/tests/defense-map.spec.ts": "1ab2819d87192ee7de4978befe29ed731905cb75fc500ec983cf34e205fd5f2a",
+    "assets/map-assets-manifest.json": "f99268b80049e5efe8c9135374fc7a1ba4f8c2a65e4332ae180f51a252fae70f"
+  },
+  "evidence_sha256": {
+    "asset-verification.json": "8d5ee0395bb94007e7cc8a5658966d28dad1555e178c7f3211a6a5bc644674ad",
+    "build.log": "e12d18eb8b261701c4246f33470f9123ac611d85bfea19ad8a0865adc3b183e2",
+    "citadel-1440.png": "31f755028db2ecbe16d49eab69d554217e28a3dc6484f715b92f019ad449bd7f",
+    "citadel-768.png": "aab2b79be2e44765e8ba06cd8511cbf8408ce306f92eb413de7891aff8142f01",
+    "citadel-mobile-320.png": "5efe4e9d34296d6191f57d4bb0f8ec35eeae56a2c10506b6e629b25bc9dbc73f",
+    "citadel-mobile-390.png": "b16eb6c18f6b7d694312b4aead8fb3b528cb3468330101cdf9f225046699a59d",
+    "design-detector.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "frontend-test-results.json": "4233c57da2c111f3b01fdc5f6b642710939c889f30ff95a25857a2197e05164b",
+    "map-1100.png": "f4e3cedbf7ef3f4a846eac6e3d78bd9cfbd320ff7c5c5983108de85d897071bc",
+    "map-1440.png": "c5e3cf17fac50bcd71e2f96d97b924fe6fea9d96c897bdd1185067fad29fb658",
+    "map-701.png": "948dc06d0aa71e6b70c8aee511bfd94bf464ca09e640daf4fe6b96b53f835962",
+    "map-768.png": "d2094c865851b4c3857a33dde1bdaf229eaf6d9a5cdd8f30cb9ce00cf5c24801",
+    "map-layout-checks.json": "50ab6eb88cfc513c132e5c296a42406255d463fa8b73f5c376b7e137102fbab9",
+    "map-mobile-audit.json": "56387e4f2c5ae04ee13bb267b789a864aa1aa96674a2fbc9e1a5bf20a4412d3e",
+    "qa-axe.json": "ce88119451aa1deead69a65dac6ca203afcc75ab9cead4a769083b507f214e34",
+    "qa-compare-desktop.png": "480164c0c385a5da1db5ac14410ea108aeb6a9f1d97ada0dadb15e994e2a7cc8",
+    "qa-policies-mobile-reduced.png": "736b1db89df21180230358a5d285ecfa1d02308102aff45bdebeb0a1d106ed17",
+    "tests-first-attempt.log": "7fa94786ed8973b914435370003276da74fc69b7d74f8e192d622bc6288a31e8",
+    "tests.log": "37c9fcd4a5a524126c9058e08b481c7669041764a396c9cd2d5bdd56f29fc0d4"
+  },
+  "first_attempt_failure": "Archive and Vault hit areas overlapped at 1100px; corrected and regression-tested."
+}

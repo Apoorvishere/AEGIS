@@ -7,4 +7,5 @@ import '@fontsource/baloo-2/700.css';
 import { App } from './App';
 import './styles.css';
 import './revision.css';
+import './defense-map.css';
 ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);

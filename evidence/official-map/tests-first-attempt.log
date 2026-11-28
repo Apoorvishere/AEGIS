@@ -1,0 +1,68 @@
+
+> aegis-citadel@0.1.0 test:browser
+> playwright test
+
+
+Running 20 tests using 1 worker
+
+(node:36376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\browser.spec.ts:9:1 › landing to matched effects, immutable replay, verification and export (2.9s)
+  ok  2 tests\browser.spec.ts:26:1 › exact approval, rejection and session switching preserve bounded receipts (1.8s)
+  ok  3 tests\browser.spec.ts:36:1 › mobile reduced motion, map controls, deep links, visible error and retry (1.3s)
+  ok  4 tests\browser.spec.ts:47:1 › local assets require no external network and key routes have no serious accessibility issues (6.7s)
+  ok  5 tests\browser.spec.ts:53:1 › keyboard activates controls, dialog traps focus, cancellation preserves committed state (1.4s)
+  ok  6 tests\browser.spec.ts:71:1 › guided demonstration shows actual delivery differences and opens its real receipt (936ms)
+  ok  7 tests\browser.spec.ts:81:1 › malformed external evidence stays local to its panel and retry recovers validated metrics (649ms)
+  ok  8 tests\browser.spec.ts:88:1 › text inspection calls actual local detectors, keeps authority separate, and clears input (792ms)
+  ok  9 tests\browser.spec.ts:100:1 › text inspection rejects malformed authority and retries a failed local request (846ms)
+  ok 10 tests\browser.spec.ts:107:1 › detector evaluation table preserves measured recall, false alerts and promotion outcome (1.3s)
+  ok 11 tests\defense-map.spec.ts:19:1 › official map assets match the recorded original bytes and are served locally (60ms)
+  x  12 tests\defense-map.spec.ts:36:1 › all eight map buildings remain distinct clickable and keyboard controls at desktop and tablet widths (2.6s)
+(node:62312) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 13 tests\defense-map.spec.ts:74:1 › mobile building list and reduced motion retain every control without external requests or serious accessibility issues (3.9s)
+  ok 14 tests\unit.spec.ts:9:1 › proportions preserve counts, missing values and interval labels (3ms)
+  ok 15 tests\unit.spec.ts:15:1 › state diff finds committed nested changes and does not infer unrecorded effects (1ms)
+  ok 16 tests\unit.spec.ts:20:1 › API rejects malformed response instead of treating it as empty successful state (6ms)
+  ok 17 tests\unit.spec.ts:24:1 › API error preserves safe server error code and request-bound token only in header (2ms)
+  ok 18 tests\unit.spec.ts:30:1 › external artifact validates nested metrics and population consistency before display (11ms)
+  ok 19 tests\unit.spec.ts:38:1 › delivery counts use final-state deltas rather than allow or deny labels (1ms)
+  ok 20 tests\unit.spec.ts:44:1 › text inspection response cannot masquerade as an authorization or completed effect (3ms)
+
+
+  1) tests\defense-map.spec.ts:36:1 › all eight map buildings remain distinct clickable and keyboard controls at desktop and tablet widths 
+
+    Error: 1100px: archive and vault overlap
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      48 |   for(let i=0;i<rectangles.length;i++)for(let j=i+1;j<rectangles.length;j++){
+      49 |    const a=rectangles[i],b=rectangles[j];
+    > 50 |    expect(a.right<=b.left||b.right<=a.left||a.bottom<=b.top||b.bottom<=a.top,`${width}px: ${a.id} and ${b.id} overlap`).toBe(true);
+         |                                                                                                                         ^
+      51 |   }
+      52 |   for(const [id,name,role,route] of controls){
+      53 |    const button=map.getByRole('button',{name:`${name}: ${role}`,exact:true});
+        at C:\Users\nrgen\.codex\scratch\Aegis\frontend\tests\defense-map.spec.ts:50:121
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\defense-map-all-eight-map--15b4c-t-desktop-and-tablet-widths\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\defense-map-all-eight-map--15b4c-t-desktop-and-tablet-widths\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\defense-map-all-eight-map--15b4c-t-desktop-and-tablet-widths\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\defense-map-all-eight-map--15b4c-t-desktop-and-tablet-widths\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests\defense-map.spec.ts:36:1 › all eight map buildings remain distinct clickable and keyboard controls at desktop and tablet widths 
+  19 passed (29.5s)

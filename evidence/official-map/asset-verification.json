@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-11-28T18:35:01.187Z",
+  "verified": [
+    {
+      "control": "keep",
+      "url": "/art/supercell/map/town-hall.png",
+      "sha256": "0584824fec53ac63bd1473c4070556a61f336869b10eb133d233ac28c6536e1b",
+      "bytes": 162457
+    },
+    {
+      "control": "tower",
+      "url": "/art/supercell/map/wizard-tower.png",
+      "sha256": "bc527627c86f05b04662767a7829aa45162fc70955c225c887597f30f6fe8abf",
+      "bytes": 58046
+    },
+    {
+      "control": "archive",
+      "url": "/art/supercell/map/clan-castle.png",
+      "sha256": "e8ac660b4bce5908fe7d7b6380b97e62a4c9e350c5ba291c2f408bd4b79a94be",
+      "bytes": 68918
+    },
+    {
+      "control": "barracks",
+      "url": "/art/supercell/map/barracks.png",
+      "sha256": "fa80118d4385abd1ed8cc3043b775e497936eedfc09599ef2c42ea040d8b4ddb",
+      "bytes": 113172
+    },
+    {
+      "control": "vault",
+      "url": "/art/supercell/map/gold-storage.png",
+      "sha256": "2ebf3e2d516041a0b50a4b1b48e8ee2783722e5dd102258ec8ac1325960190d7",
+      "bytes": 76324
+    },
+    {
+      "control": "training",
+      "url": "/art/supercell/map/laboratory.png",
+      "sha256": "f6a16bac39a63af1a2591a8e16bd290887acf90c4e723438d9e9dedcbe4777a3",
+      "bytes": 52573
+    },
+    {
+      "control": "gate",
+      "url": "/art/supercell/map/x-bow.png",
+      "sha256": "8eeccfd9e0039cb5c60d324184be948bf3c1e2dab166958a3eee1c14ce2b89ec",
+      "bytes": 55540
+    },
+    {
+      "control": "council",
+      "url": "/art/supercell/map/builder-hut.png",
+      "sha256": "9eb562c6cdcd0649e4cc8955b08287a38aa9bb999e8f2965f45b8859b2cff86b",
+      "bytes": 59026
+    },
+    {
+      "control": "terrain",
+      "url": "/art/supercell/map/magic-scenery.png",
+      "sha256": "9e0266daebdea6cc3c54466d2b77e498f8b696f8183024a308647296a6619d29",
+      "bytes": 404073
+    }
+  ]
+}
