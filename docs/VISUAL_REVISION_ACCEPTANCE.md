@@ -46,3 +46,5 @@ node scripts/lighthouse.mjs
 ```
 
 External source download/evaluation reproduction is separately documented in [EXTERNAL_EVALUATION.md](EXTERNAL_EVALUATION.md). `scripts/revision_receipt.py` reconciles measured CSV counts, validates official asset hashes and verifies byte-identical frozen backend/fixture/benchmark files against the baseline checkpoint. Its [receipt](../evidence/visual-revision/verification.json) binds current source bytes to this revision's measured artifacts. The browser suite's generic `evidence/browser/qa-*` files are regenerated when rerun; the preserved baseline remains in Git and `evidence/visual-revision/baseline/`.
+
+The review archive is checked against every source/evidence SHA256 in that receipt. This caught Git converting nine original SVG assets' CRLF bytes during export. Asset byte preservation is now explicit in `.gitattributes`, alongside the frozen evidence/public-summary rules. The rendered asset content and measured application were unchanged; the archive now retains the exact measured bytes.
