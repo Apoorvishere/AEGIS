@@ -1,0 +1,22 @@
+{
+  "status": "VERIFIED_SOFTWARE_DRAFT_SUBMISSION",
+  "timestamp": "2026-11-28T16:26:00.195057+00:00",
+  "verified_code_checkpoint": "fca9c4fba2b1f70ae24ff0a15192c406e9311fe5",
+  "application_source_matches_verification": true,
+  "source_differences": [],
+  "backend_tests": 36,
+  "frontend_unit_checks": 4,
+  "browser_journeys": 5,
+  "http_scenarios": 8,
+  "benchmark_id": "bench-20261128T161207947884Z",
+  "benchmark_rows": 192,
+  "bench_errors": 0,
+  "pitch_sha256": "0146f5bae872a2d7dd69ba409ea127a4340693342ef1c54b15e603cebef20099",
+  "external_publication": false,
+  "remaining": [
+    "Team identity/contact fields",
+    "Organizer8vs10slides/team size/deadline/eligibility/pre-existing-code clarification",
+    "No independent live-model/external-adapter validation"
+  ],
+  "scope": "Local synthetic P0. Every effect fictional; no model calls or production guarantees."
+}

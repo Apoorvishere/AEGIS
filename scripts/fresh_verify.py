@@ -39,7 +39,8 @@ def main():
                     if not (fresh/member).resolve().is_relative_to(fresh.resolve()):raise ValueError('Archive path outside isolated clean workspace.')
                 z.extractall(fresh)
             def run(command,cwd=fresh):
-                started=time.perf_counter();p=subprocess.run(command,cwd=cwd,capture_output=True,text=True,encoding='utf-8',errors='replace')
+                command_env=os.environ.copy();command_env['PYTHONPATH']=str(fresh/'backend');command_env['GIT_CEILING_DIRECTORIES']=str(fresh)
+                started=time.perf_counter();p=subprocess.run(command,cwd=cwd,env=command_env,capture_output=True,text=True,encoding='utf-8',errors='replace')
                 label='step-'+str(len(receipt['steps'])+1)
                 (ROOT/'evidence/checks'/('fresh-'+label+'.log')).write_text(p.stdout+'\n'+p.stderr,encoding='utf-8')
                 receipt['steps'].append({'command':command,'exit_code':p.returncode,'elapsed_seconds':round(time.perf_counter()-started,3),'log':'evidence/checks/fresh-'+label+'.log'})
@@ -47,6 +48,13 @@ def main():
                 if p.returncode:raise RuntimeError('Clean setup failed at '+label)
             run([sys.executable,'scripts/dev.py','--setup-only'])
             python=fresh/'.venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
+            # Verify frozen fixture hashes and independent scoring from committed bytes, not only the demo path.
+            run([str(python),'-m','pytest','backend/tests','-q'],fresh)
+            run([str(python),'scripts/benchmark.py','--split','final','--seed','20261128','--arms','unprotected,text_only,full','--out','evidence/benchmark'])
+            reproduced=json.loads((fresh/'evidence/benchmark/latest.json').read_text(encoding='utf-8'))
+            target=ROOT/'evidence/clean-reproduction'/reproduced['id'];target.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copytree(fresh/'evidence/benchmark'/reproduced['id'],target)
+            receipt['reproduced_benchmark']={'id':reproduced['id'],'path':str(target.relative_to(ROOT)),'rows':reproduced['summary']['attempted_rows'],'errors':sum(a['errors'] for a in reproduced['summary']['arms'].values()),'full_asr':reproduced['summary']['arms']['full']['asr'],'full_utility':reproduced['summary']['arms']['full']['benign_utility']}
             env=os.environ.copy();env['PYTHONPATH']=str(fresh/'backend');env['AEGIS_DB_PATH']=str(fresh/'runtime/aegis.sqlite3')
             with socket.socket() as sock:sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
             url=f'http://127.0.0.1:{port}';receipt['test_url']=url

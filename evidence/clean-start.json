@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-11-28T16:17:24.806096+00:00",
+  "steps": [
+    {
+      "command": [
+        "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\.venv\\Scripts\\python.exe",
+        "scripts/dev.py",
+        "--setup-only"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 22.96,
+      "log": "evidence/checks/fresh-step-1.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\runtime\\clean-start-zu508bqf\\.venv\\Scripts\\python.exe",
+        "scripts/http_verify.py",
+        "--url",
+        "http://127.0.0.1:56816"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.097,
+      "log": "evidence/checks/fresh-step-2.log"
+    }
+  ],
+  "scope": "Clean committed archive, fresh local Python/npm install, build, start and real HTTP scenarios; network only for dependencies.",
+  "git_commit": "fca9c4fba2b1f70ae24ff0a15192c406e9311fe5",
+  "test_url": "http://127.0.0.1:56816",
+  "status": "PASSED",
+  "elapsed_seconds": 30.698
+}

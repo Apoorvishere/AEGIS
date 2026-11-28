@@ -27,6 +27,8 @@ npm run test:browser
 
 Browser tests expect an already running built application. Windows uses installed Microsoft Edge (`channel: msedge`); other platforms use Playwright Chromium, which must be available/installed. Test output: `evidence/browser/frontend-test-results.json`; traces on failure stay under ignored `frontend/test-results`. The suite verifies actual API flows, approval/rejection/session switching, replay and downloads, mobile/reduced-motion, visible error/retry, and no external network requests. Axe is an automated check with limited coverage, not proof of full WCAG conformance.
 
+Final suite: four unit checks plus five actual browser journeys. The additional journey exercises keyboard activation, modal focus trapping/restoration and cancellation without ticket mutation. Final Lighthouse desktop-preset runs used Chrome at 1440×900 with provided/unthrottled local CPU/network and scored 100 performance, 100 accessibility, 96 best practices on landing and Citadel. Reports include exact settings. An earlier desktop-viewport run with the default emulated user agent is retained separately; a reused-profile CDP connection failure led the harness to use a fresh profile for each audit. No field/mobile performance or complete WCAG claim follows from these scores.
+
 ## UI authority and accessibility
 
 Capability tokens stay in React memory only and are sent in `X-Aegis-Token`. A full reload intentionally loses session access. Runs belonging to other in-memory sessions stay separate; switching sessions uses that session's token. Archived replay never calls a dispatch endpoint. Approval confirmation sends the recorded request digest and the server remains authoritative.

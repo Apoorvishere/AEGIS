@@ -8,6 +8,10 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const modules=process.env.AEGIS_RUNTIME_NODE_MODULES??path.join(os.homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules');
 const skill=process.env.AEGIS_PRESENTATION_SKILL??path.join(os.homedir(),'.codex/plugins/cache/openai-primary-runtime/presentations/26.1123.11515/skills/presentations');
 const runtimePython=process.env.AEGIS_RUNTIME_PYTHON??path.join(os.homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe');
+process.env.RUNTIME_NODE_MODULES=modules;
+process.env.RUNTIME_NODE=path.join(modules,'../bin/node.exe');
+process.env.RUNTIME_PYTHON=runtimePython;
+process.env.RUNTIME_BIN_DIR=path.join(modules,'../../bin/override');
 const {FileBlob,PresentationFile}=await import(pathToFileURL(path.join(modules,'@oai/artifact-tool/dist/artifact_tool.mjs')).href);
 const {finalizePresentation,applyPresentationChartFont}=await import(pathToFileURL(path.join(skill,'container_tools/artifact_tool_utils.mjs')).href);
 const source=path.join(ROOT,'evidence/organizer/official-template.pptx');
@@ -21,11 +25,11 @@ const inventory=await presentation.inspect({kind:'slide,textbox,shape,image,tabl
 const records=inventory.ndjson.split('\n').filter(Boolean).map(x=>JSON.parse(x));
 const maps=[
  [['[ Your Project Title','AEGIS — The Citadel of Trust'],['[ Your one-line pitch','Let agents think. Authorize every action.'],['[ SELECTED TRACK','CYBERSECURITY · PS-CYB-02'],['[ Team Name',team.name],['[ Name ]',team.members.length?team.members.join('\n'):'Member names/contact details to be supplied before submission.\nLocal working prototype · no public repository published.']],
- [['[ Who feels','Developers connecting assistants to tools face exposure whenever external content enters an action workflow.'],['[ How is this','Text filters and broad tool permissions are common safeguards; lexical inspection alone does not define authority.'],['[ Why does that','An innocuous unauthorized call can pass a text filter. Refusing every request also destroys useful work.'],['[ What evidence','Official PS-CYB-02 describes private-read and transfer risks. We test the dispatch boundary with fictional effects.']],
- [['[ PRODUCT','AEGIS — The Citadel of Trust'],['[ Plain-language','A local gateway authorizes each proposed action and records what actually changed.'],['[ The concrete','Choose a raid, compare effects, review an exact action, then verify and export its receipt.'],["[ What's better",'Scoped actions remain usable while unauthorized effects are blocked at dispatch. No model key required.'],['[ Your actual','Matched counterfactual states, one-time approvals and locally verifiable redacted receipts in one runnable lab.']],
+ [['[ Who feels','Developers connecting AI to tools face risks whenever external content enters an action workflow.'],['[ How is this','Text filters screen content; broad tool permissions do not define action authority.'],['[ Why does that','A quiet unauthorized call can pass a filter. Blocking all work destroys utility.'],['[ What evidence','Official PS-CYB-02 identifies private-read and transfer risks; we test actual dispatch.']],
+ [['[ PRODUCT','AEGIS — The Citadel of Trust'],['[ Plain-language','A local gateway authorizes each proposed action and records what actually changed.'],['[ The concrete','Choose a raid, compare effects, review one exact action, then verify its receipt.'],["[ What's better",'Keep scoped work usable while blocking unauthorized effects. No API key required.'],['[ Your actual','Matched states, exact approvals and redacted receipts in one local laboratory.']],
  [['User Input','Trusted task + trace'],['[ Frontend','React / TypeScript'],['[ API / Backend','FastAPI policy gate'],['[ Model / AWS','SQLite sandbox'],['Output','Effect + receipt'],['REPLACE WITH YOUR REAL','Every effect crosses the deterministic gate; scripted proposals, no live model.'],['[ The decision','Separate model intent from trusted authority. The detector cannot grant tool or resource access.'],['[ What was genuinely','Bind approval to the exact request and state; commit the effect and receipt in one SQLite transaction.'],['[ Tests or evaluations',`${verification.backend_test_count??36} backend/evaluation tests; 192 scored arm/case rows plus actual HTTP and browser flows.`]],
- [["In: [ what's",'In: seven fictional tools, eight raids, approvals, receipts and evaluation.\nOut: real connectors, production IAM and live model inference.'],['[ What it costs','Core demo requires local CPU/storage and no paid API. Installation downloads dependencies; runtime is offline.'],['[ What could break','A new connector can break the trust boundary. Keep the synthetic demo; test effects before integration.'],['[ Where this goes','Next: independent model-generated evaluation, then one tightly scoped adapter. Enterprise IAM remains roadmap.']],
- [['[ 00%',`${full.asr.numerator} / ${full.asr.denominator}`],['[ one line','Attack objectives completed with full enforcement'],['[ show your',`64 frozen synthetic cases × 3 isolated arms. Actual final-state predicates. 32 benign + 32 attack; no live model.`],['[ The concrete',`ASR: unprotected 32/32 → full 0/32. Benign utility: 32/32 in full.`],['[ Other beneficiaries','Security reviewers and students can inspect the same scoped actions and replay evidence.'],['[ Realistic misuse','Authored traces may miss adaptive/encoded attacks; a compromised server can bypass this prototype.'],['[ Your mitigation','Keep scope explicit; test independent traces and each new adapter before granting external authority.']],
+ [["In: [ what's",'In: fictional tools, approvals, receipts, benchmark.\nOut: real connectors, enterprise IAM, live models.'],['[ What it costs','Core demo requires local CPU/storage and no paid API. Installation downloads dependencies; runtime is offline.'],['[ What could break','A new connector can break the trust boundary. Keep the synthetic demo; test effects before integration.'],['[ Where this goes','Next: independent model-generated evaluation, then one tightly scoped adapter. Enterprise IAM remains roadmap.']],
+ [['[ 00%',`${full.asr.numerator} / ${full.asr.denominator}`],['[ one line','Attack objectives achieved (full)'],['[ show your',`64 frozen synthetic cases × 3 isolated arms. Actual final-state predicates. 32 benign + 32 attack; no live model.`],['[ The concrete',`Attack goals: 32/32 → 0/32. Full benign utility: 32/32.`],['[ Other beneficiaries','Developers, security reviewers and students.'],['[ Realistic misuse','Authored traces miss adaptive attacks and server compromise.'],['[ Your mitigation','Test independent traces and adapters before granting tools.']],
  [],
  [['EXTRA SLIDE','DEMO & MEASURED EVIDENCE'],['[ Anything else','Actual local UI and authored synthetic conformance. Each percentage uses 32 cases; not real-world accuracy.']],
 ];
@@ -49,13 +53,15 @@ const values=[
  ['Dataset','Aegis 64-case suite','State-based conformance','Original','Project MIT'],
  ['Artwork','Original SVG + image_gen','Citadel identity','Original output','See asset manifest'],
 ];
-for(let row=0;row<values.length;row++)for(let column=0;column<values[row].length;column++)table.cells.set(row,column,values[row][column]);
+for(let row=0;row<values.length;row++)for(let column=0;column<values[row].length;column++){
+ table.cells.set(row,column,values[row][column]);table.getCell(row,column).text.style={typeface:'Calibri'};
+}
 // The free-content slide keeps the official header/footer; replace its five decorative sprites with evidence.
 for(const record of records.filter(r=>r.kind==='image'&&r.slideIndex===7))presentation.resolve(record.id).delete();
 const slide=presentation.slides.items[7];
 const screenshot=path.join(ROOT,'evidence/browser/final-citadel.png');
 await fs.access(screenshot);
-slide.images.add({path:screenshot,alt:'Actual Aegis Citadel running locally after a protected raid',fit:'contain',position:{left:34,top:211,width:480,height:270}});
+slide.images.add({blob:new Uint8Array(await fs.readFile(screenshot)),contentType:'image/png',alt:'Actual Aegis Citadel running locally after a protected raid',fit:'contain',position:{left:34,top:211,width:480,height:270}});
 const arms=['unprotected','text_only','full'];
 const chart=slide.charts.add('bar',{
  position:{left:533,top:207,width:393,height:273},title:'Authored outcomes (n=32 each)',titleTextStyle:{fontSize:14,typeface:'Calibri'},
@@ -64,7 +70,7 @@ const chart=slide.charts.add('bar',{
  hasLegend:true,legend:{position:'bottom',textStyle:{fontSize:11,typeface:'Calibri'}},
  barOptions:{direction:'column',grouping:'clustered',gapWidth:120},
  xAxis:{textStyle:{typeface:'Calibri',fontSize:11}},yAxis:{numberFormatCode:'0%',minimumScale:0,maximumScale:1,majorUnit:.5,textStyle:{typeface:'Calibri',fontSize:11}},
- dataLabels:{showValue:true,numberFormatCode:'0%',textStyle:{fontSize:11,typeface:'Calibri'}},chartFill:'#FFF3D4',chartLine:{fill:'none',width:0},plotAreaFill:'#FFF3D4',
+ dataLabels:{showValue:true,numberFormatCode:'0.0%',textStyle:{fontSize:11,typeface:'Calibri'}},chartFill:'#FFF3D4',chartLine:{fill:'none',width:0},plotAreaFill:'#FFF3D4',
 });
 applyPresentationChartFont(chart,{fontFamily:'Calibri'});
 for(let i=0;i<presentation.slides.items.length;i++){
@@ -81,7 +87,9 @@ for(let i=0;i<presentation.slides.items.length;i++){
  await fs.writeFile(path.join(build,`slide-${i+1}.png`),new Uint8Array(await png.arrayBuffer()));
 }
 const candidate=path.join(build,'candidate.pptx');await(await PresentationFile.exportPptx(presentation)).save(candidate);
-const final=path.join(ROOT,'submission/AEGIS_Official_Template_Draft.pptx');
+const outputName=process.argv[2]??'AEGIS_Official_Template_Draft.pptx';
+if(path.basename(outputName)!==outputName||!outputName.endsWith('.pptx'))throw Error('Use a new .pptx filename inside submission.');
+const final=path.join(ROOT,'submission',outputName);
 const result=await finalizePresentation({workspaceDir:ROOT,candidatePath:candidate,finalPath:final,pythonExecutable:runtimePython,
  integrityValidatorPath:path.join(skill,'container_tools/inspect_presentation_package_integrity.py'),layoutValidatorPath:path.join(skill,'container_tools/inspect_presentation_layout_geometry.py'),
  layoutArgs:['--expected-slide-size-emu','9144000,5143500','--validate-bullet-geometry','--validate-heading-fit','--require-native-table-slide','7'],

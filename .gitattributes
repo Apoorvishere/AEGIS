@@ -5,3 +5,6 @@
 *.pptx binary
 *.pdf binary
 *.woff2 binary
+# Frozen evidence must retain its measured byte representation (including CSV CRLF).
+evidence/** -text
+fixtures/final/** -text

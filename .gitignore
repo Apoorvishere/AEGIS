@@ -15,3 +15,5 @@ playwright-report/
 .presentation-build/
 .codex-finalizer/
 *.tsbuildinfo
+.chart-data-*/
+submission/*.zip

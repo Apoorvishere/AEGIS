@@ -1,0 +1,157 @@
+{
+  "title": "Prompt Motion: AI Motion Graphics Prompts Library",
+  "animations": [
+    {
+      "tag": "A",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "BUTTON",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "A",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "A",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "INPUT",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "BUTTON",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "INPUT",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "BUTTON",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "BUTTON",
+      "duration": "0.15s",
+      "animation": "0s"
+    },
+    {
+      "tag": "DIV",
+      "duration": "0s",
+      "animation": "44.81s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "DIV",
+      "duration": "0s",
+      "animation": "54.77s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    },
+    {
+      "tag": "IMG",
+      "duration": "0.5s",
+      "animation": "0s"
+    }
+  ],
+  "video_previews": 52,
+  "observation": "Preview library; not an application dependency. No source copied."
+}
