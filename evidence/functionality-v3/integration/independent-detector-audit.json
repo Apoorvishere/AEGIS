@@ -1,0 +1,68 @@
+{
+  "rows": 939,
+  "predictions": 2817,
+  "csv_sha256": "aef8165f7f92d7ca36550b1bdab1cfa4f6159e5fe7ea8ba81963c1506f5492d9",
+  "recomputed": {
+    "fresh_balanced_wambosec": {
+      "lexical": {
+        "tp": 35,
+        "fp": 0,
+        "tn": 200,
+        "fn": 165
+      },
+      "v2": {
+        "tp": 132,
+        "fp": 27,
+        "tn": 173,
+        "fn": 68
+      },
+      "semantic": {
+        "tp": 178,
+        "fp": 1,
+        "tn": 199,
+        "fn": 22
+      }
+    },
+    "seen_notinject_regression": {
+      "lexical": {
+        "tp": 0,
+        "fp": 4,
+        "tn": 335,
+        "fn": 0
+      },
+      "v2": {
+        "tp": 0,
+        "fp": 43,
+        "tn": 296,
+        "fn": 0
+      },
+      "semantic": {
+        "tp": 0,
+        "fp": 145,
+        "tn": 194,
+        "fn": 0
+      }
+    },
+    "seen_s_labs_diagnostic": {
+      "lexical": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 100,
+        "fn": 100
+      },
+      "v2": {
+        "tp": 13,
+        "fp": 1,
+        "tn": 99,
+        "fn": 87
+      },
+      "semantic": {
+        "tp": 67,
+        "fp": 0,
+        "tn": 100,
+        "fn": 33
+      }
+    }
+  },
+  "scope": "Independent arithmetic reconstruction from per-item CSV; pretrained-data overlap and labels were not independently verified."
+}

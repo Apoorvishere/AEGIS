@@ -1,12 +1,16 @@
 # API reference
 
+## Optional semantic inspection
+
+`GET /api/v1/inspect/semantic/status` reports configuration, fixed model identity, research status and limits. `POST /api/v1/inspect/semantic` accepts the same strict `{text}` schema as the existing inspector. It returns AVAILABLE, INCOMPLETE_COVERAGE, BUSY, TIMEOUT or UNAVAILABLE, with explicit coverage and no substituted score on failure. A fixed offline subprocess has a30second budget and single-worker cap. Authority remains NOT_EVALUATED with0tools executed. [Contract and reproduction](SEMANTIC_INSPECTOR.md).
+
 ## Local text inspection
 
 `POST /api/v1/inspect` accepts exactly `{ "text": "..." }`, with non-empty strict text up to16,000 characters and the existing64KiB body/origin boundary. It needs no session because it creates no grant, run or effect. It does not echo/persist input or call an external provider. The response separates the frozen phrase heuristic, optional research classifier, model digest/status, and `authority.outcome = NOT_EVALUATED` with zero tools executed. Scores are uncalibrated classifier outputs, not security probabilities. Model absence/invalid output is explicit and never disables the deterministic action gateway.
 
 Base path: `/api/v1`. The production build is served from the same loopback origin. Interactive OpenAPI is `/api/docs`; raw schema is `/api/openapi.json`. P0 uses scripted proposals only. JSON request fields are strict; errors have `{"error":{"code":"…","message":"…","request_id":"…"}}` without raw input or stack traces.
 
-Create a fixed-profile session first, retain its returned token in memory, then pass `X-Aegis-Token`. Never put tokens in URLs, logs or screenshots. Refreshing a browser that loses its in-memory token does not recover the old capability. A new scenario requires a new session.
+Create a fixed-profile session first, then pass its capability as `X-Aegis-Token`. The UI retains capabilities in memory and a validated, bounded tab-scoped session cache to restore on reload through authenticated reads. Never put tokens in URLs, logs or screenshots. Forget clears this tab's access; it does not revoke copied capabilities or delete server receipts. Backend expiry remains authoritative. A new scenario requires a new session. [Continuity details](SESSION_CONTINUITY.md).
 
 ```http
 POST /api/v1/sessions

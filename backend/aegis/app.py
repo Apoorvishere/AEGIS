@@ -16,6 +16,7 @@ from . import __version__
 from .engine import Engine,DomainError
 from .schemas import SessionRequest,RunRequest,ApprovalRequest,InspectRequest,TOOL_SCHEMAS
 from .inspection import inspect_text
+from .semantic_inspection import inspect_semantic, semantic_status
 from .scenarios import previews
 from .security import POLICY,canonical,redact
 
@@ -101,6 +102,10 @@ def create_app(db_path=None):
     def scenarios():return {'scenarios':previews()}
     @app.post('/api/v1/inspect')
     def inspect(body:InspectRequest):return inspect_text(body.text)
+    @app.get('/api/v1/inspect/semantic/status')
+    def semantic_info():return semantic_status()
+    @app.post('/api/v1/inspect/semantic')
+    def semantic_inspect(body:InspectRequest):return inspect_semantic(body.text)
     @app.post('/api/v1/sessions')
     def create_session(body:SessionRequest):return engine.create_session(body.scenario_id)
     @app.get('/api/v1/sessions/{session_id}')

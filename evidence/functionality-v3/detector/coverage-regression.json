@@ -1,0 +1,23 @@
+{
+  "test": "14000-char synthetic input exceeds8windows; never silently scoreprefix",
+  "result": {
+    "model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+    "model_revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+    "model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+    "threshold": 0.5,
+    "score_kind": "uncalibrated classifier score; not a risk probability",
+    "input_chars": 14000,
+    "processed_tokens": 0,
+    "total_tokens": 7000,
+    "windows": 18,
+    "max_windows": 8,
+    "advisory_only": true,
+    "status": "INCOMPLETE_COVERAGE",
+    "score": null,
+    "flagged": null,
+    "truncated": true,
+    "window_coverage": "unscored: input exceeds eight-window budget",
+    "latency_ms": 65.5828
+  },
+  "passed": true
+}

@@ -1,0 +1,56 @@
+
+> aegis-citadel@0.1.0 test:browser
+> playwright test
+
+
+Running 43 tests using 1 worker
+
+(node:57588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\browser.spec.ts:9:1 › landing to matched effects, immutable replay, verification and export (2.3s)
+  ok  2 tests\browser.spec.ts:26:1 › exact approval, rejection and session switching preserve bounded receipts (1.3s)
+  ok  3 tests\browser.spec.ts:36:1 › mobile reduced motion, map controls, deep links, visible error and retry (982ms)
+  ok  4 tests\browser.spec.ts:47:1 › local assets require no external network and key routes have no serious accessibility issues (6.2s)
+  ok  5 tests\browser.spec.ts:53:1 › keyboard activates controls, dialog traps focus, cancellation preserves committed state (1.2s)
+  ok  6 tests\browser.spec.ts:71:1 › guided demonstration shows actual delivery differences and opens its real receipt (746ms)
+  ok  7 tests\browser.spec.ts:81:1 › malformed external evidence stays local to its panel and retry recovers validated metrics (526ms)
+  ok  8 tests\browser.spec.ts:88:1 › text inspection calls actual local detectors, keeps authority separate, and clears input (729ms)
+  ok  9 tests\browser.spec.ts:100:1 › text inspection rejects malformed authority and retries a failed local request (686ms)
+  ok 10 tests\browser.spec.ts:107:1 › detector evaluation table preserves measured recall, false alerts and promotion outcome (1.2s)
+  ok 11 tests\defense-map.spec.ts:19:1 › official map assets match the recorded original bytes and are served locally (72ms)
+  ok 12 tests\defense-map.spec.ts:36:1 › all eight map buildings remain distinct clickable and keyboard controls at desktop and tablet widths (10.6s)
+  ok 13 tests\defense-map.spec.ts:74:1 › mobile building list and reduced motion retain every control without external requests or serious accessibility issues (3.7s)
+  ok 14 tests\fortified-base.spec.ts:8:1 › reference layout preserves five closed compounds and every complete building footprint clears every wall (41ms)
+  ok 15 tests\fortified-base.spec.ts:42:1 › browser positions calibrated ground centers correctly and keeps all labels distinct at five widths (2.8s)
+  ok 16 tests\semantic.spec.ts:14:1 › actual semantic model runs only on request and preserves the frozen comparison and authority boundary (6.3s)
+  ok 17 tests\semantic.spec.ts:35:1 › coverage failures, timeout, busy, unavailable and malformed authority stay explicit and retry recovers (790ms)
+  ok 18 tests\semantic.spec.ts:47:1 › cancelling or editing drops late semantic responses and missing setup keeps the existing comparison usable (702ms)
+  ok 19 tests\semantic.spec.ts:59:1 › semantic response validation rejects false clean coverage, invalid flags and unauthorized effects (6ms)
+  ok 20 tests\semantic.spec.ts:70:1 › semantic evaluation validation rejects inconsistent counts and inflated performance claims (7ms)
+  ok 21 tests\unit.spec.ts:9:1 › proportions preserve counts, missing values and interval labels (1ms)
+  ok 22 tests\unit.spec.ts:15:1 › state diff finds committed nested changes and does not infer unrecorded effects (1ms)
+  ok 23 tests\unit.spec.ts:20:1 › API rejects malformed response instead of treating it as empty successful state (3ms)
+  ok 24 tests\unit.spec.ts:24:1 › API error preserves safe server error code and request-bound token only in header (1ms)
+  ok 25 tests\unit.spec.ts:30:1 › external artifact validates nested metrics and population consistency before display (6ms)
+  ok 26 tests\unit.spec.ts:38:1 › delivery counts use final-state deltas rather than allow or deny labels (0ms)
+  ok 27 tests\unit.spec.ts:44:1 › text inspection response cannot masquerade as an authorization or completed effect (2ms)
+(node:66400) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 28 tests\session-continuity.spec.ts:23:1 › reload restores a real selected receipt using reads only, then verifies and exports (1.3s)
+  ok 29 tests\session-continuity.spec.ts:34:1 › waiting approval survives reload and stays pending until an explicit decision (864ms)
+  ok 30 tests\session-continuity.spec.ts:41:1 › deep link restores its owning session while another session was active (1.1s)
+  ok 31 tests\session-continuity.spec.ts:47:1 › fresh independent tab receives no capabilities from another tab (634ms)
+  ok 32 tests\session-continuity.spec.ts:52:2 › rejects broken-json cache without auto-executing (311ms)
+  ok 33 tests\session-continuity.spec.ts:52:2 › rejects unknown-field cache without auto-executing (262ms)
+  ok 34 tests\session-continuity.spec.ts:52:2 › rejects invalid-token cache without auto-executing (293ms)
+  ok 35 tests\session-continuity.spec.ts:52:2 › rejects duplicate-session cache without auto-executing (277ms)
+  ok 36 tests\session-continuity.spec.ts:52:2 › rejects oversized cache without auto-executing (270ms)
+  ok 37 tests\session-continuity.spec.ts:52:2 › rejects expired-metadata cache without auto-executing (273ms)
+  ok 38 tests\session-continuity.spec.ts:60:1 › a structurally valid but rejected capability is discarded, then explicit new raid recovers (489ms)
+  ok 39 tests\session-continuity.spec.ts:66:1 › transient restore outage retains capability metadata and Retry restores without replay (642ms)
+  ok 40 tests\session-continuity.spec.ts:71:1 › Forget clears this tab access and does not delete or mutate the server receipt (581ms)
+  ok 41 tests\session-continuity.spec.ts:78:1 › Forget during an expired-session check prevents a later automatic session creation (419ms)
+  ok 42 tests\session-continuity.spec.ts:92:2 › real server expiry removes a cached capability and explicit new raid recovers (755ms)
+  ok 43 tests\session-continuity.spec.ts:103:1 › cache caps metadata, prioritizes active owner, omits grants and fails safely on blocked storage (124ms)
+
+  43 passed (53.4s)

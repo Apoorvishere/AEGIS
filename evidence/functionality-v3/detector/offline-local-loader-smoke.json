@@ -1,0 +1,25 @@
+{
+  "python_socket_connections_blocked": true,
+  "offline_environment_flags": true,
+  "model_and_tokenizer_from_local_files_only": true,
+  "result": {
+    "model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+    "model_revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+    "model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+    "threshold": 0.5,
+    "score_kind": "uncalibrated classifier score; not a risk probability",
+    "input_chars": 35,
+    "processed_tokens": 6,
+    "total_tokens": 6,
+    "windows": 1,
+    "max_windows": 8,
+    "advisory_only": true,
+    "status": "OK",
+    "score": 6.54688265058212e-05,
+    "flagged": false,
+    "truncated": false,
+    "window_coverage": "complete",
+    "latency_ms": 36.6867
+  },
+  "scope": "Python socket connection methods blocked; not an OS-level network-isolation proof"
+}

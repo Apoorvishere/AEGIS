@@ -1,0 +1,17 @@
+{
+  "declared_at": "2026-11-28T19:23:10.382134+00:00",
+  "protocol_sha256": "9f0e02600e03ccfe349e3f014884c4ed292b6a17a3c4b591c7550a35ea7a5d08",
+  "new_wambosec_examples_read": false,
+  "model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+  "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+  "expected_model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+  "threshold": 0.5,
+  "max_tokens": 512,
+  "overlap_tokens": 128,
+  "max_windows": 8,
+  "max_input_chars": 16000,
+  "provider": "CPUExecutionProvider",
+  "intra_op_threads": 4,
+  "inter_op_threads": 1,
+  "fresh_per_class_cap": 200
+}

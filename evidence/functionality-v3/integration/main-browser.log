@@ -1,0 +1,11 @@
+
+Running 2 tests using 1 worker
+
+(node:39044) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\semantic.spec.ts:14:1 › actual semantic model runs only on request and preserves the frozen comparison and authority boundary (7.7s)
+(node:55532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 tests\session-continuity.spec.ts:23:1 › reload restores a real selected receipt using reads only, then verifies and exports (1.4s)
+
+  2 passed (12.4s)

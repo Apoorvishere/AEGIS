@@ -1,5 +1,7 @@
 # Local detector research artifacts
 
+The additional optional semantic model uses pinned ONNX weights, not the JSON representation below. It achieved178/200 fresh attack recall with1/200 fresh benign false flags, but145/339 seen NotInject false flags failed promotion. It remains research-only. [Semantic experiment, model/revision and reproduction](../docs/SEMANTIC_DETECTOR_EXPERIMENT.md).
+
 Both experiments failed their declared external promotion gate. They are **RESEARCH_ONLY**. No model grants capabilities or authorizes effects. Scores are uncalibrated classifier values, not risk probabilities.
 
 | Artifact | Fixed threshold | Weight SHA256 | Measured limitation |
