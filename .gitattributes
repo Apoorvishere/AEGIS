@@ -16,3 +16,7 @@ frontend/public/art/*.svg -text -whitespace
 # Hash-bound safe JSON model weights/statuses retain their evaluated bytes.
 models/*.json -text -whitespace
 backend/policy.freeze.json -text -whitespace
+
+# Preserve pinned experiment metadata and upstream model documents byte-for-byte.
+models/calibrated-semantic-v1/** -text -whitespace
+models/local-operator/** -text -whitespace

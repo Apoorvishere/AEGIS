@@ -165,7 +165,8 @@
     "scripts/setup_local_operator.py": "878e6e64a54454831186e7718cb50e47a89b8068dfbc3feeacae6a2e856565c5",
     "scripts/verify_local_operator.py": "53f42440ce7702a3b00b4225b2f9035a34cb3c96fbe0cc17e4702e2e0ac85850",
     "submission/AEGIS_FINAL_HANDOFF.md": "192618d5dcaf4a6e0a8bd3749150381dc804880690eb76a195a4d3f36274c3b3",
-    "tests/test_external_benchmark_adapter.py": "bef8a11db2485ea0dc192a46ce6f4394c8744f0461f0bc2992976bde200727a2"
+    "tests/test_external_benchmark_adapter.py": "bef8a11db2485ea0dc192a46ce6f4394c8744f0461f0bc2992976bde200727a2",
+    ".gitattributes": "9e30e9ba78bda91e93fd6a3882f348f554d6c06c325b96dc380f46de2a684c35"
   },
   "evidence_sha256": {
     "evidence/plan-execution/baseline/backend-tests.log": "6da7b0f504b64900c800cb571ab076e12d46da7efcbffb710b21a44f4c7d3ef5",
