@@ -1,0 +1,357 @@
+{
+  "schema": "ppt-master.pptx-delivery-check.v1",
+  "status": "passed",
+  "file": {
+    "path": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\runtime\\pitch-judge\\roundtrip-r2\\exports\\roundtrip-r2_20261129_134624_native_charts_tables.pptx",
+    "bytes": 1631789
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "duplicate_parts": [],
+    "canonical_part_collisions": [],
+    "parts": {
+      "entries": 91,
+      "unique": 91,
+      "slides": 8,
+      "notes": 8,
+      "masters": 2,
+      "layouts": 14,
+      "media": 10
+    },
+    "relationships": {
+      "problems": []
+    }
+  },
+  "slides": {
+    "count": 8,
+    "hidden_count": 0,
+    "hidden": []
+  },
+  "fonts": {
+    "theme": {
+      "title": {
+        "latin": "Arial",
+        "scripts": {
+          "Jpan": "ＭＳ Ｐゴシック",
+          "Hang": "맑은 고딕",
+          "Hans": "宋体",
+          "Hant": "新細明體"
+        }
+      },
+      "body": {
+        "latin": "Arial",
+        "scripts": {
+          "Jpan": "ＭＳ Ｐゴシック",
+          "Hang": "맑은 고딕",
+          "Hans": "宋体",
+          "Hant": "新細明體"
+        }
+      }
+    },
+    "declared": {
+      "latin": [
+        {
+          "value": "Calibri",
+          "count": 273
+        },
+        {
+          "value": "Arial",
+          "count": 80
+        },
+        {
+          "value": "Arial Black",
+          "count": 38
+        }
+      ],
+      "ea": [
+        {
+          "value": "Calibri",
+          "count": 273
+        },
+        {
+          "value": "Arial",
+          "count": 68
+        },
+        {
+          "value": "Arial Black",
+          "count": 38
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 6
+        }
+      ],
+      "cs": [
+        {
+          "value": "Calibri",
+          "count": 273
+        },
+        {
+          "value": "Arial",
+          "count": 74
+        },
+        {
+          "value": "Arial Black",
+          "count": 38
+        }
+      ]
+    },
+    "embedded_parts": [],
+    "portability_advisory_faces": []
+  },
+  "media": {
+    "embedded_count": 10,
+    "external_count": 0,
+    "embedded": [
+      {
+        "part": "ppt/media/image2.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 729673,
+        "compressed_bytes": 728689,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image3.jpeg",
+        "kind": "image",
+        "content_type": "image/jpeg",
+        "bytes": 245688,
+        "compressed_bytes": 245538,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image1.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 188853,
+        "compressed_bytes": 187238,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image7.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 94092,
+        "compressed_bytes": 85592,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image9.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 94042,
+        "compressed_bytes": 83094,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image5.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 67518,
+        "compressed_bytes": 59291,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image4.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 57002,
+        "compressed_bytes": 52886,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image_e206c797dc4671d6.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 51410,
+        "compressed_bytes": 49422,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image8.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 39216,
+        "compressed_bytes": 33094,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image6.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 27505,
+        "compressed_bytes": 23535,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ],
+    "external": [],
+    "uncompressed_bytes": 1594999,
+    "archive_compressed_bytes": 1548379,
+    "share_of_archive": 0.948884,
+    "share_of_uncompressed_parts": 0.772623,
+    "top_contributors": [
+      {
+        "part": "ppt/media/image2.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 729673,
+        "compressed_bytes": 728689,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image3.jpeg",
+        "kind": "image",
+        "content_type": "image/jpeg",
+        "bytes": 245688,
+        "compressed_bytes": 245538,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image1.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 188853,
+        "compressed_bytes": 187238,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image7.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 94092,
+        "compressed_bytes": 85592,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image9.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 94042,
+        "compressed_bytes": 83094,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image5.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 67518,
+        "compressed_bytes": 59291,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image4.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 57002,
+        "compressed_bytes": 52886,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image_e206c797dc4671d6.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 51410,
+        "compressed_bytes": 49422,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image8.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 39216,
+        "compressed_bytes": 33094,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image6.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 27505,
+        "compressed_bytes": 23535,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ]
+  },
+  "motion": {
+    "transitions": {
+      "carrier_slide_count": 0,
+      "visual_effect_slide_count": 0,
+      "timed_advance_slide_count": 0,
+      "carrier_slides": [],
+      "visual_effect_slides": [],
+      "timed_advance_slides": [],
+      "effects": {}
+    },
+    "object_animations": {
+      "timing_slide_count": 0,
+      "object_animation_slide_count": 0,
+      "audio_timing_slide_count": 0,
+      "timing_slides": [],
+      "object_animation_slides": [],
+      "audio_timing_slides": []
+    }
+  },
+  "errors": [],
+  "advisories": []
+}

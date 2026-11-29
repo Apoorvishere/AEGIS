@@ -20,3 +20,6 @@ backend/policy.freeze.json -text -whitespace
 # Preserve pinned experiment metadata and upstream model documents byte-for-byte.
 models/calibrated-semantic-v1/** -text -whitespace
 models/local-operator/** -text -whitespace
+
+# Preserve README asset provenance and exact capture manifests.
+docs/github/** -text -whitespace

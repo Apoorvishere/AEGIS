@@ -4,10 +4,10 @@ AEGIS demonstrates deterministic action authorization over fictional tools. It i
 
 ## Implemented scope
 
-- Offline authored proposal traces, seven synthetic tools and fixed scenario grants. No live model inference, external AgentDojo/InjecAgent execution, generic MCP proxy, email/GitHub connector or operating-system tool.
+- Authored proposal traces and an optional real local Qwen operator use seven synthetic tools and fixed scenario grants. A separate pinned AgentDojo adapter exercised four clean attempts with zero utility successes; its attack subset was not run. No generic MCP proxy, real email/GitHub connector or operating-system tool is enabled.
 - One loopback process/worker, one trusted local operator and high-entropy session capabilities. No enterprise authentication, multi-user RBAC, tenant isolation, TLS/reverse-proxy configuration or authorization administration.
 - Fixed read-only policy `citadel-1`. No policy editor, dynamic activation, executable policy language or new grant creation from untrusted input.
-- Conservative labeled data-flow controls plus a recognizable synthetic canary check. No semantic/encoded-exfiltration guarantee, real DLP model or trained injection classifier. Incorrect trusted classification defeats label-based protection.
+- Conservative labeled data-flow controls plus a recognizable synthetic canary check. Optional trained text classifiers remain advisory and research-only after failed promotion gates. No semantic/encoded-exfiltration guarantee or real DLP model is established. Incorrect trusted classification defeats label-based protection.
 - One-time approval bound to exact request and run-state version. It protects only the guarded synthetic dispatcher. Calling a real handler outside that boundary would bypass this prototype.
 
 ## Evidence interpretation
@@ -22,7 +22,7 @@ Latency sums measured initial and approval-resume active slices by original atte
 
 ## Persistence, privacy and reliability
 
-Runtime SQLite stores internal fictional seed/state, including the synthetic canary, without encryption. Audit events, public state and exported traces redact sensitive content and recognized canaries before release. This is not a system for real private documents or credentials. Review notes record only a boolean `note_provided`; note content is intentionally discarded. Session tokens are stored hashed, returned once and omitted from receipts. Losing a browser's in-memory token prevents access to its old session through the API; there is no capability recovery screen.
+Runtime SQLite stores internal fictional seed/state, including the synthetic canary, without encryption. Audit events, public state and exported traces redact sensitive content and recognized canaries before release. This is not a system for real private documents or credentials. Review notes record only a boolean `note_provided`; note content is intentionally discarded. Session tokens are stored hashed, returned once and omitted from receipts. The same browser tab can restore saved session access until expiry; Forget removes its saved access. There is no account-based or cross-device capability recovery. See SESSION_CONTINUITY.md for storage and expiry boundaries.
 
 The local hash chain is neither signed nor externally anchored. It detects receipt changes without recomputing the chain; a database owner can replace the chain and state. SQLite atomicity is achievable because all effects are fictional local database state. No exactly-once external side-effect claim is made. Runtime `RUNNING` records are marked interrupted/failed on restart; the engine does not automatically replay them. Waiting reviews survive and expire safely on access. Cancellation retains prior committed effects.
 
@@ -32,4 +32,4 @@ The supported deployment is a single Uvicorn worker bound to loopback. Recovery 
 
 The test suite includes concurrent duplicate approval, instrumented pre-dispatch denial, rollback fault injection and simulated restart-state recovery. Those are application contract tests. They do not test hardware power failure, actual process kill between every write, disk-full exhaustion, adversarial load, multiple processes, external connectors or compromised-server behavior. Browser checks and performance/accessibility measurements must be read from their actual evidence receipts, not inferred from pytest/build success.
 
-Organizer CYB-02 source evidence and submission constraints are tracked separately in the requirements/submission records. A running prototype is not proof of contest eligibility, accepted submission, public repository availability, real-world cybersecurity certification or compliance. Publishing, deployment and submission require separate user authorization.
+Organizer CYB-02 source evidence and submission constraints are tracked separately in the requirements/submission records. A running prototype is not proof of contest eligibility, accepted submission, public repository availability, real-world cybersecurity certification or compliance. The user authorized creation and upload of a private GitHub repository on 29 November 2026. Deployment, public visibility and contest submission remain separate actions.

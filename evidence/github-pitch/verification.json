@@ -1,0 +1,46 @@
+{
+  "status": "PASSED",
+  "checked_at_utc": "2026-11-29T08:28:47.181206+00:00",
+  "source_baseline_commit": "ecd09d4020336a80dff6d3b65344b4bfc01b2c84",
+  "scope": "Documentation, GitHub packaging and presentation only; no app/model changes and no claims of rerunning prior full software test suite.",
+  "readme_local_references": 81,
+  "missing_references": [],
+  "preserved_capture_copies": 4,
+  "native_powerpoint_slides": 8,
+  "text_overflow_warnings": 0,
+  "editable_charts": 1,
+  "editable_tables": 1,
+  "source_master_layout_parts_preserved": 32,
+  "original_deck_preserved": true,
+  "chart_matches_frozen_conformance": true,
+  "chart_values": [
+    [
+      32,
+      29,
+      0
+    ],
+    [
+      0,
+      0,
+      32
+    ]
+  ],
+  "embedded_workbook_values_verified": true,
+  "new_browser_comparison_arms_checked": 3,
+  "judge_review_cycles": 2,
+  "final_corrections_confirmed_by_second_reviewer": true,
+  "artifact_sha256": {
+    "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx": "bdbe917a22748cda7f3e60e374e3b9a20b87c8f1994a1d8e202b4ecf193f4e45",
+    "submission/AEGIS_Desi_Ghee_Judge_Ready.pdf": "7185940e1304816cfeaa649e80192c41f94ada9f93754b20ea214644e59d7a6c",
+    "README.md": "41f8f8c9f7e4b1648ea9c3b1ad730bfd517836866a774a960e1777bcf7c4f50a",
+    "docs/REVIEWER_GUIDE.md": "a869c83bc60768d7e22a579da5f83b5753c920241452626b1f2b1c3b2fc0d13a",
+    "docs/PITCH_JUDGE_REVIEW.md": "6b3673fe0f2a08275268df462da1723c6533c5445e772ff3f7fc82421750618e",
+    "submission/AEGIS_JUDGE_TALK_TRACK.md": "d9bd6491c89641b7d87f9d1997097fc78e6b8c5204eaa22495587106dcb0c666"
+  },
+  "remaining_limits": [
+    "Authored correlated conformance is not independent agent security accuracy.",
+    "Real-model attack control0/2 does not establish a protection advantage.",
+    "Calibration rejected; official clean gate0/4; attack subset not run.",
+    "Private source repository; no hosted demo or contest submission; no outcome guarantee."
+  ]
+}

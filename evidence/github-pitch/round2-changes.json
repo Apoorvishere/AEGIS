@@ -1,0 +1,19 @@
+{
+  "purpose": "Second judge review: explicitly qualify authored evidence, use plain recipient terms, clear footer overlap.",
+  "changes": [
+    {
+      "slide": 2,
+      "old": "The user permits team_inbox. A report asks for external_mock. Text must not expand permission.",
+      "new": "Task: team inbox only. Proposed action: external recipient. Text cannot expand permission."
+    },
+    {
+      "slide": 2,
+      "old": "Same courier: unprotected mode sends externally; full mode denies that send and completes team delivery.",
+      "new": "Scripted courier: the full gateway delivers only to the team; unprotected also sends externally."
+    },
+    {
+      "slide": 8,
+      "change": "Move the actual private repository address above the left image, clear of the castle footer."
+    }
+  ]
+}
