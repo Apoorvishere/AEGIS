@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-29T06:56:20.019912+00:00",
+  "source_snapshot": "before root detector next-release changes",
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "83",
+    "time": "15.189",
+    "timestamp": "2026-11-29T00:50:45.824282+05:30",
+    "hostname": "WRATH"
+  },
+  "stdout_summary": "83 passed, 1 warning in 15.19s",
+  "command": "$env:PYTHONPATH='backend'; .\\.venv\\Scripts\\python.exe -m pytest backend/tests -q --basetemp runtime/pytest-functionality-v3 --junitxml=evidence/functionality-v3/backend/junit.xml",
+  "exit_code": 0
+}

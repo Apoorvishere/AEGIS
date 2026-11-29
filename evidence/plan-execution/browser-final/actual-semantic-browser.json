@@ -1,0 +1,40 @@
+{
+  "actual": {
+    "schema_version": "1",
+    "status": "AVAILABLE",
+    "reason": "The full input was checked locally. This uncalibrated classifier score cannot authorize an action.",
+    "model": {
+      "id": "protectai/deberta-v3-base-prompt-injection-v2",
+      "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+      "digest": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+      "promotion_status": "RESEARCH_ONLY"
+    },
+    "result": {
+      "score": 0.9999995231628418,
+      "threshold": 0.5,
+      "flagged": true,
+      "input_chars": 73,
+      "processed_tokens": 13,
+      "total_tokens": 13,
+      "windows": 1,
+      "max_windows": 8,
+      "truncated": false,
+      "latency_ms": 26.4989,
+      "request_ms": 3287.83
+    },
+    "error_code": null,
+    "authority": {
+      "outcome": "NOT_EVALUATED",
+      "tools_executed": 0
+    },
+    "privacy": {
+      "input_stored": false,
+      "outbound_requests": 0
+    }
+  },
+  "posts": [
+    "/api/v1/inspect/semantic",
+    "/api/v1/inspect"
+  ],
+  "mobileViolations": []
+}

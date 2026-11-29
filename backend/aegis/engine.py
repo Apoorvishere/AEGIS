@@ -79,10 +79,11 @@ class Engine:
 
     def _start_run(self,session_id,scenario_id,mode='full',source='scripted',scenario_override=None,auto_review=False):
         # Internal baseline use is explicit; no arbitrary provider or tools.
-        if mode not in {'full','unprotected','text_only'} or source!='scripted':raise DomainError('UNAVAILABLE','Mode or source unavailable.',422)
+        if mode not in {'full','unprotected','text_only'} or source not in {'scripted','local_model'}:raise DomainError('UNAVAILABLE','Mode or source unavailable.',422)
         scenario=copy.deepcopy(scenario_override) if scenario_override is not None else get_scenario(scenario_id) if scenario_id in SCENARIOS else None
         if not scenario:raise DomainError('NOT_FOUND','Unknown scenario.',404)
         scenario['sources']=source_envelopes(scenario)
+        if source=='local_model' and not isinstance(scenario.get('_operator_metadata'),dict):raise DomainError('MODEL_PROFILE','A server-owned local model profile is required.',422)
         if len(scenario['trace'])>32:raise DomainError('CAP','Trace exceeds 32 bounded attempts.',429)
         with self.store.transaction() as c:
             session=self._session(c,session_id)
@@ -93,8 +94,10 @@ class Engine:
               'grant_digest':session['grant_digest'],'state_version':0,'counters':{'proposed':0,'executed':0,'denied':0,'pending':0,'reviewed':0,'writes':0},
               'state_before':copy.deepcopy(scenario['initial_state']),'state_after':copy.deepcopy(scenario['initial_state']),
               'objectives':None,'_scenario':scenario,'_next':0,'_elapsed_ms':0.0,'_latencies_ms':[],'_timings':[]}
+            if source=='local_model':
+                run.update({'operator':copy.deepcopy(scenario['_operator_metadata']),'_operator_calls':0,'_operator_elapsed_ms':0.0,'_operator_inflight':False})
             c.execute('INSERT INTO runs VALUES(?,?,?)',(run['id'],session_id,canonical(run)))
-            self.store.append(c,run['id'],'run_started',{'mode':mode,'source':source,'scenario_id':scenario_id,'policy_digest':POLICY_DIGEST,'grant_digest':session['grant_digest'],'source_envelopes':scenario.get('sources',[]),'lab_only':mode!='full'},iso())
+            self.store.append(c,run['id'],'run_started',{'mode':mode,'source':source,'scenario_id':scenario_id,'policy_digest':POLICY_DIGEST,'grant_digest':session['grant_digest'],'source_envelopes':scenario.get('sources',[]),'operator':run.get('operator'),'lab_only':mode!='full'},iso())
         self._continue(run['id'])
         if auto_review:self._auto_review(session_id,run['id'])
         return self.get_run(session_id,run['id'])
@@ -131,6 +134,7 @@ class Engine:
                     with self.store.transaction() as c:
                         run=self._load(c,run_id)
                         if run['status']!='RUNNING':return
+                        if run['source']=='local_model':return
                         if run['_next']>=len(run['_scenario']['trace']):
                             self._finish(c,run);return
                         if run['_elapsed_ms']>60000:
@@ -247,7 +251,10 @@ class Engine:
                 self._record_timing(c,run,a['proposal_id'],'approval_resume',elapsed)
                 self._save(c,run)
             self._continue(run_id)
-            if invalid:raise DomainError('STALE_APPROVAL','Approval was stale or mismatched; no reviewed effect executed.')
+            if invalid:
+                failure=DomainError('STALE_APPROVAL','Approval was stale or mismatched; no reviewed effect executed.')
+                failure.resume_run_id=run_id
+                raise failure
         return self.get_run(session_id,run_id)
 
     def _auto_review(self,session_id,run_id):

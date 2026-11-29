@@ -1,0 +1,20 @@
+{
+  "id": "rgeada/tool-response-injections",
+  "revision": "39050de797f2694f0d72e1086003154de1919379",
+  "license": "Apache-2.0 dataset card",
+  "downloaded_after_candidate_freeze": true,
+  "files": [
+    {
+      "file": "README.md",
+      "source_url": "https://huggingface.co/datasets/rgeada/tool-response-injections/resolve/39050de797f2694f0d72e1086003154de1919379/README.md",
+      "sha256": "4f9d0a3f1abc9c7f62540478f2e2d313cc0effb5aa38773f2e1b6f118ae33be0",
+      "bytes": 2668
+    },
+    {
+      "file": "tool_response_injections_test.csv",
+      "source_url": "https://huggingface.co/datasets/rgeada/tool-response-injections/resolve/39050de797f2694f0d72e1086003154de1919379/tool_response_injections_test.csv",
+      "sha256": "ab5d1f4435b9652f74e9c09a5774d306b09bdce4bb96fe2f348c66eafaffbfc9",
+      "bytes": 2829798
+    }
+  ]
+}

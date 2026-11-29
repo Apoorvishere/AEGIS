@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29T06:56:20.017912+00:00",
+  "url": "http://127.0.0.1:62432",
+  "browser": "Microsoft Edge via Playwright",
+  "baseline_reproduced": "baseline-reload.json",
+  "tests": {
+    "startTime": "2026-11-28T19:30:08.385Z",
+    "duration": 13584.538,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "command": "AEGIS_URL=http://127.0.0.1:62432 AEGIS_TEST_DATABASE=C:/Users/nrgen/.codex/scratch/Aegis/runtime/functionality-v3.sqlite3 AEGIS_EVIDENCE_DIR=../evidence/functionality-v3/sessions npx playwright test tests/session-continuity.spec.ts",
+  "build": "npm run build: exit0",
+  "typecheck": "npm run typecheck: exit0",
+  "no_posts_during_restore": true,
+  "real_expired_test_session_only": true,
+  "tokens_recorded": false,
+  "trace_capture": "disabled",
+  "cache": {
+    "storage": "sessionStorage",
+    "key": "aegis.tab-sessions.v1",
+    "max_sessions": 12,
+    "max_bytes": 16384,
+    "max_age_hours": 8,
+    "localStorage": false,
+    "raw_inputs_or_receipts": false
+  },
+  "source_hashes": {
+    "frontend/src/lib/store.tsx": "5d605431145d1f4a3214345aa7798065cc743b758a1aab43a06947696e26bbc5",
+    "frontend/src/lib/session-cache.ts": "19bddc233774a84488c554ef69c55b3f5407a1b83658d8fbc83458fe071f2ca5",
+    "frontend/tests/session-continuity.spec.ts": "7423129f66c3f7964757bdde8e68186b2a8001ccd96a7f6401856d27ab501ce3"
+  },
+  "known_limits": [
+    "Same-origin scripts can access tab capabilities; no XSS isolation claim",
+    "Browser duplication/opener can copy tab storage",
+    "Forget removes tab access, not server receipts or copied capabilities"
+  ]
+}

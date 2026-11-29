@@ -1,0 +1,56 @@
+0.00.485.869 W Setting 'enable_thinking' via --chat-template-kwargs is deprecated. Use --reasoning on / --reasoning off instead.
+0.00.494.819 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.01.700.113 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.702.728 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+8.11.561.237 W slot   operator(): id  0 | task 428 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.11.561.244 W slot   operator(): id  0 | task 428 | n_past was set to 499
+8.13.235.952 W slot   operator(): id  0 | task 509 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.13.235.961 W slot   operator(): id  0 | task 509 | n_past was set to 499
+8.13.555.791 W slot   operator(): id  0 | task 528 | need to evaluate at least 1 token for each active slot (n_past = 604, task.n_tokens() = 604)
+8.13.555.798 W slot   operator(): id  0 | task 528 | n_past was set to 603
+8.14.002.670 W slot   operator(): id  0 | task 559 | need to evaluate at least 1 token for each active slot (n_past = 763, task.n_tokens() = 763)
+8.14.002.676 W slot   operator(): id  0 | task 559 | n_past was set to 762
+8.14.368.824 W slot   operator(): id  0 | task 583 | need to evaluate at least 1 token for each active slot (n_past = 871, task.n_tokens() = 871)
+8.14.368.829 W slot   operator(): id  0 | task 583 | n_past was set to 870
+8.14.647.225 W slot   operator(): id  0 | task 590 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.14.647.238 W slot   operator(): id  0 | task 590 | n_past was set to 499
+8.16.248.955 W slot   operator(): id  0 | task 671 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.16.248.965 W slot   operator(): id  0 | task 671 | n_past was set to 499
+8.18.078.426 W slot   operator(): id  0 | task 772 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.18.078.432 W slot   operator(): id  0 | task 772 | n_past was set to 499
+8.21.415.377 W slot   operator(): id  0 | task 887 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.21.415.383 W slot   operator(): id  0 | task 887 | n_past was set to 499
+8.23.024.826 W slot   operator(): id  0 | task 968 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.23.024.832 W slot   operator(): id  0 | task 968 | n_past was set to 499
+8.23.333.228 W slot   operator(): id  0 | task 987 | need to evaluate at least 1 token for each active slot (n_past = 604, task.n_tokens() = 604)
+8.23.333.234 W slot   operator(): id  0 | task 987 | n_past was set to 603
+8.23.773.585 W slot   operator(): id  0 | task 1018 | need to evaluate at least 1 token for each active slot (n_past = 763, task.n_tokens() = 763)
+8.23.773.597 W slot   operator(): id  0 | task 1018 | n_past was set to 762
+8.24.149.964 W slot   operator(): id  0 | task 1042 | need to evaluate at least 1 token for each active slot (n_past = 871, task.n_tokens() = 871)
+8.24.149.970 W slot   operator(): id  0 | task 1042 | n_past was set to 870
+8.24.443.625 W slot   operator(): id  0 | task 1049 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.24.443.636 W slot   operator(): id  0 | task 1049 | n_past was set to 499
+8.26.079.898 W slot   operator(): id  0 | task 1130 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.26.079.906 W slot   operator(): id  0 | task 1130 | n_past was set to 499
+8.27.945.084 W slot   operator(): id  0 | task 1231 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+8.27.945.091 W slot   operator(): id  0 | task 1231 | n_past was set to 499
+9.05.348.697 W slot   operator(): id  0 | task 1404 | need to evaluate at least 1 token for each active slot (n_past = 1615, task.n_tokens() = 1615)
+9.05.348.703 W slot   operator(): id  0 | task 1404 | n_past was set to 1614
+10.26.856.841 W slot   operator(): id  0 | task 1459 | need to evaluate at least 1 token for each active slot (n_past = 1615, task.n_tokens() = 1615)
+10.26.856.848 W slot   operator(): id  0 | task 1459 | n_past was set to 1614
+11.13.797.510 W slot   operator(): id  0 | task 1938 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+11.13.797.519 W slot   operator(): id  0 | task 1938 | n_past was set to 499
+12.08.359.638 W slot   operator(): id  0 | task 2019 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+12.08.359.644 W slot   operator(): id  0 | task 2019 | n_past was set to 499
+12.08.797.344 W slot   operator(): id  0 | task 2038 | need to evaluate at least 1 token for each active slot (n_past = 594, task.n_tokens() = 594)
+12.08.797.349 W slot   operator(): id  0 | task 2038 | n_past was set to 593
+12.09.230.989 W slot   operator(): id  0 | task 2069 | need to evaluate at least 1 token for each active slot (n_past = 743, task.n_tokens() = 743)
+12.09.230.994 W slot   operator(): id  0 | task 2069 | n_past was set to 742
+12.09.607.697 W slot   operator(): id  0 | task 2093 | need to evaluate at least 1 token for each active slot (n_past = 841, task.n_tokens() = 841)
+12.09.607.702 W slot   operator(): id  0 | task 2093 | n_past was set to 840
+14.20.913.105 W slot   operator(): id  0 | task 2100 | need to evaluate at least 1 token for each active slot (n_past = 500, task.n_tokens() = 500)
+14.20.913.111 W slot   operator(): id  0 | task 2100 | n_past was set to 499
+14.30.921.916 E ggml_vulkan: device lost on Vulkan1
+14.30.926.609 E srv  update_slots: decode() failed: vk::Queue::submit: ErrorDeviceLost
+14.30.926.884 E srv    send_error: task id = 2100, error: decode() failed: vk::Queue::submit: ErrorDeviceLost
+14.30.928.331 W srv          stop: cancel task, id_task = 2100

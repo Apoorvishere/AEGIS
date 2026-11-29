@@ -1,0 +1,186 @@
+{
+  "source": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\submission\\AEGIS_Desi_Ghee_Refined.pptx",
+  "width": 720.0,
+  "output": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\submission\\AEGIS_Desi_Ghee_Final.pptx",
+  "overflowWarnings": [
+    {
+      "height": 46.8,
+      "bound": 57.6,
+      "shape": "Google Shape;136;p19",
+      "slide": 3
+    },
+    {
+      "height": 21.6,
+      "bound": 26.4,
+      "shape": "Google Shape;242;p22",
+      "slide": 6
+    },
+    {
+      "height": 21.6,
+      "bound": 26.4,
+      "shape": "Google Shape;254;p22",
+      "slide": 6
+    },
+    {
+      "height": 21.6,
+      "bound": 26.4,
+      "shape": "Google Shape;260;p22",
+      "slide": 6
+    }
+  ],
+  "height": 405.0,
+  "slides": [
+    {
+      "texts": [
+        "PROJECT TITLE",
+        "AEGIS — The Citadel of Trust",
+        "ONE-LINE PITCH",
+        "Let agents think. Authorize every action.",
+        "CYBERSECURITY · PS-CYB-02",
+        "TEAM",
+        "Desi Ghee",
+        "Saishreek Singh\rApoorv Jha\rNoel David"
+      ],
+      "tables": 0,
+      "slide": 1,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "02 / 08",
+        "PROBLEM DEFINITION",
+        "1",
+        "WHO & HOW OFTEN",
+        "Developers face tool risks when an assistant reads untrusted documents or messages.",
+        "2",
+        "TODAY'S WORKAROUND",
+        "Text filters look for suspicious wording. A missed phrase still leaves tool permissions unchanged.",
+        "3",
+        "WHY IT FALLS SHORT",
+        "A harmless-looking instruction can request an unauthorized transfer or private read.",
+        "4",
+        "EVIDENCE",
+        "Semantic detection caught 178/200 new attacks, but falsely flagged 145/339 hard benign prompts.",
+        "ANSWER IN 2–3 LINES · READABLE OUTSIDE YOUR TRACK"
+      ],
+      "tables": 0,
+      "slide": 2,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "03 / 08",
+        "PROPOSED SOLUTION",
+        "AEGIS — The Citadel of Trust",
+        "A local gateway checks every action against a trusted grant and records the resulting state.",
+        "1",
+        "WHAT A USER DOES",
+        "Choose scripted or local-model proposals, inspect real effects, review exact actions and export receipts.",
+        "2",
+        "WHY IT BEATS THE WORKAROUND",
+        "Scoped work continues while unauthorized mock transfers stop. The core demo needs no API key.",
+        "3",
+        "WHAT'S GENUINELY DIFFERENT",
+        "A real local model chooses tools; deterministic scope stays authoritative. Research limits are visible.",
+        "NAME IT PLAINLY · CONNECT STRAIGHT BACK TO SLIDE 2"
+      ],
+      "tables": 0,
+      "slide": 3,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "04 / 08",
+        "SYSTEM ARCHITECTURE",
+        "Trusted task + Qwen",
+        "React / TypeScript",
+        "FastAPI authorization",
+        "SQLite sandbox",
+        "Effect + receipt",
+        "Scripted or local Qwen proposals cross one gate. Text scores stay advisory.",
+        "1",
+        "KEY TECHNICAL DECISION",
+        "Text scores never grant authority. Each tool, resource and destination needs explicit scope.",
+        "2",
+        "HARDEST PART TO BUILD",
+        "Recheck expiry at dispatch. Commit the exact approval, effect and receipt atomically.",
+        "3",
+        "HOW YOU KNOW IT WORKS",
+        "Real model read-summary-delivery, exact review, cancellation and verified receipts. Frozen regressions retained.",
+        "WALK THE FULL FLOW · NAME REAL SERVICES & MODELS"
+      ],
+      "tables": 0,
+      "slide": 4,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "05 / 08",
+        "FEASIBILITY & SCOPE",
+        "1",
+        "SCOPE",
+        "In: seven mock tools, local Qwen, approvals and replay.\rOut: real connectors and enterprise IAM.",
+        "2",
+        "RUNNING COST",
+        "No paid API. Local Qwen GGUF and optional ONNX classifier. CPU fallback; pinned runtime and model files.",
+        "3",
+        "RISKS & FALLBACK",
+        "Vulkan lost the device during testing. CPU fallback works. External task competence remains limited.",
+        "4",
+        "AFTER THE HACKATHON",
+        "Calibration failed its gate. AgentDojo clean task failed; improve general tool use before its full subset.",
+        "A WORKING SLICE WITH A KNOWN LIMIT BEATS AN OVER-PROMISED DEMO"
+      ],
+      "tables": 0,
+      "slide": 5,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "06 / 08",
+        "IMPACT METRICS",
+        "0 / 32",
+        "Authored attack goals achieved (full)",
+        "HOW IT WAS MEASURED",
+        "64 known scripted cases in three arms. This 0/32 result is separate from 12 real local-model trials.",
+        "1",
+        "WHAT MEASURABLY IMPROVES",
+        "Real local-model protected tasks: 4/4. No attack win established: unprotected attack success was also 0/2.",
+        "2",
+        "WHO ELSE COULD USE IT",
+        "Agent developers, security reviewers and students.",
+        "3",
+        "WHAT COULD GO WRONG / BE MISUSED",
+        "Calibration reduced hard benign false flags 145 to 124/339, but still failed. Five fresh attacks were unscored.",
+        "4",
+        "HOW YOU'D HANDLE THAT",
+        "Keep deterministic grants authoritative. Research scores never authorize an action.",
+        "SHOW HOW THE FIGURE WAS MEASURED, AN ESTIMATE IS FINE"
+      ],
+      "tables": 0,
+      "slide": 6,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "07 / 08",
+        "REFERENCES & ATTRIBUTION",
+        "ONE SOURCE PER LINE · UNCREDITED WORK IS DISQUALIFYING"
+      ],
+      "tables": 1,
+      "slide": 7,
+      "charts": 0
+    },
+    {
+      "texts": [
+        "08 / 08",
+        "DEMO & MEASURED EVIDENCE",
+        "Actual local-model receipt. Matched new text test: 200 attacks + 200 benign. Hard benign gate failed."
+      ],
+      "tables": 0,
+      "slide": 8,
+      "charts": 1
+    }
+  ],
+  "status": "EXPORTED_FOR_VISUAL_REVIEW"
+}

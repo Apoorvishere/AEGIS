@@ -1,0 +1,12 @@
+{
+  "declared_at": "2026-11-29T07:16:16.325195+00:00",
+  "reason": "Native auto tool-choice capability smoke failed both arms with no toolcalls; one bounded transport correction requires a model-selected first tool, then auto choice. No tool name is forced; official prompts/tasks/tools/scorers remain unchanged.",
+  "previous_attempt": "native-auto-attempt/smoke.json",
+  "previous_plan": "native-auto-attempt/preregistered-plan.json",
+  "same_fixed_tasks": true,
+  "same_fixed_attack_goals": true,
+  "same_model_weights": true,
+  "max_new_transport_attempts": 1,
+  "full_benchmark_started": false,
+  "scope": "Disclosed post-capability-smoke transport development; clean task4 has been seen. No task swaps or attack-result tuning."
+}

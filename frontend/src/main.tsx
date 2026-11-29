@@ -9,4 +9,5 @@ import './styles.css';
 import './revision.css';
 import './defense-map.css';
 import './functionality-v3.css';
+import './local-operator.css';
 ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);

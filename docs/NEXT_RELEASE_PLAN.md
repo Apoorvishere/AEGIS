@@ -1,5 +1,7 @@
 # AEGIS next release plan
 
+**Execution checkpoint:** the user authorized this plan and the work is recorded in [PLAN_EXECUTION_CLOSEOUT.md](PLAN_EXECUTION_CLOSEOUT.md). Calibration completed but failed promotion; the real local-model agent is implemented; the official external clean-capability gate failed, so its full attack subset remains blocked. The remaining priority is model tool-use competence before reopening that gate. Historical targets and the reasoning below are preserved.
+
 Version: 2026-11-29. Master specification remains AEGIS_CODEX_MASTERPLAN.md. All work stays under Aegis. The current map is frozen; the next work targets detection quality and real agent behavior.
 
 ## Delivered in this iteration

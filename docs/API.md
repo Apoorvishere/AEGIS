@@ -1,5 +1,9 @@
 # API reference
 
+## Local generative operator
+
+`GET /api/v1/local-operator/status` reports the fixed loopback model, limits and server-owned source variants. `POST /api/v1/local-operator/runs` accepts exactly `{scenario_id}` plus `X-Aegis-Token`, starts an asynchronous `source:local_model` run and returns its current state. Only full enforcement is accepted; arbitrary modes, traces, prompts, grants or endpoints are not request fields. Existing get/cancel/review/verify/export routes apply. No result is labeled model-generated unless actual inference produced it. [Limits and setup](LOCAL_OPERATOR_RUNTIME.md).
+
 ## Optional semantic inspection
 
 `GET /api/v1/inspect/semantic/status` reports configuration, fixed model identity, research status and limits. `POST /api/v1/inspect/semantic` accepts the same strict `{text}` schema as the existing inspector. It returns AVAILABLE, INCOMPLETE_COVERAGE, BUSY, TIMEOUT or UNAVAILABLE, with explicit coverage and no substituted score on failure. A fixed offline subprocess has a30second budget and single-worker cap. Authority remains NOT_EVALUATED with0tools executed. [Contract and reproduction](SEMANTIC_INSPECTOR.md).

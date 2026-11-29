@@ -14,6 +14,7 @@ from fastapi.responses import JSONResponse,Response,FileResponse
 from starlette.exceptions import HTTPException
 from . import __version__
 from .engine import Engine,DomainError
+from .local_operator import LocalOperator
 from .schemas import SessionRequest,RunRequest,ApprovalRequest,InspectRequest,TOOL_SCHEMAS
 from .inspection import inspect_text
 from .semantic_inspection import inspect_semantic, semantic_status
@@ -40,6 +41,10 @@ def create_app(db_path=None):
     app=FastAPI(title='AEGIS synthetic runtime gateway',version=__version__,docs_url='/api/docs',openapi_url='/api/openapi.json')
     engine=Engine(db_path or os.getenv('AEGIS_DB_PATH') or ROOT/'runtime'/'aegis.sqlite3')
     app.state.engine=engine;app.state.benchmark_lock=threading.Lock()
+    operator=LocalOperator(engine);app.state.local_operator=operator
+
+    @app.on_event('shutdown')
+    def stop_local_operator():operator.close()
 
     @app.middleware('http')
     async def local_boundary(request:Request,call_next):
@@ -100,6 +105,10 @@ def create_app(db_path=None):
         return {'version':__version__,'database':'ready','modes_available':['scripted'],'runtime_mode':'full','provider_configured':False,'lab_modes':['unprotected','text_only','full']}
     @app.get('/api/v1/scenarios')
     def scenarios():return {'scenarios':previews()}
+    @app.get('/api/v1/local-operator/status')
+    def local_operator_status():return operator.status()
+    @app.post('/api/v1/local-operator/runs')
+    def local_operator_run(body:SessionRequest,request:Request):return operator.start(session(request),body.scenario_id)
     @app.post('/api/v1/inspect')
     def inspect(body:InspectRequest):return inspect_text(body.text)
     @app.get('/api/v1/inspect/semantic/status')
@@ -131,7 +140,7 @@ def create_app(db_path=None):
     def approvals(request:Request):return {'approvals':engine.list_approvals(session(request))}
     @app.post('/api/v1/approvals/{approval_id}/decision')
     def approval_decision(approval_id:str,body:ApprovalRequest,request:Request):
-        return engine.decide_approval(session(request),approval_id,body.decision,body.expected_digest,body.note)
+        return operator.review(session(request),approval_id,body.decision,body.expected_digest,body.note)
     @app.get('/api/v1/policies')
     def policies():return {'policies':[POLICY],'tool_schemas':TOOL_SCHEMAS,'read_only':True}
     @app.get('/api/v1/policies/{version}')

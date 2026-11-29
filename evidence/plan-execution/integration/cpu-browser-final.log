@@ -1,0 +1,49 @@
+
+Running 6 tests using 1 worker
+
+(node:32724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\local-operator.spec.ts:12:1 › local model configuration rejects contradictory availability, unknown source and nonloopback transport (14ms)
+  ok 2 tests\local-operator.spec.ts:17:1 › starting a model run accepts only the requested protected session and genuine model source (8ms)
+  ok 3 tests\local-operator.spec.ts:26:1 › unavailable local model does not execute or disable the scripted controls (583ms)
+  ok 4 tests\local-operator.spec.ts:33:1 › actual local model completes read-summary-delivery, survives refresh and exports a verified receipt (14.3s)
+  x  5 tests\local-operator.spec.ts:56:1 › actual model pauses for exact approval and continues only after the local review (2.5m)
+(node:4476) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 6 tests\local-operator.spec.ts:68:1 › Training Grounds discloses the failed calibration and blocked official benchmark without inventing an attack score (4.5s)
+
+
+  1) tests\local-operator.spec.ts:56:1 › actual model pauses for exact approval and continues only after the local review 
+
+    Test timeout of 150000ms exceeded.
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: 'Local model agent', exact: true }).locator('.run-header .badge')
+    Expected substring: "completed"
+    Received string:    "◈waiting approval"
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: 'Local model agent', exact: true }).locator('.run-header .badge') with timeout 130000ms
+      - waiting for getByRole('region', { name: 'Local model agent', exact: true }).locator('.run-header .badge')
+        36 × locator resolved to <span class="badge neutral">…</span>
+           - unexpected value "•running"
+        218 × locator resolved to <span class="badge review">…</span>
+            - unexpected value "◈waiting approval"
+      - Test timeout of 150000ms exceeded.
+
+
+      63 |   await expect(page.getByRole('button',{name:'Approve exact request',exact:true})).toBeVisible({timeout:130000});await page.getByRole('button',{name:'Approve exact request',exact:true}).click();await page.getByRole('button',{name:'Confirm exact approval',exact:true}).click();
+      64 |  }
+    > 65 |  await page.getByRole('link',{name:'Battle Lab Run synthetic raids',exact:false}).click();
+         |                                                    ^
+      66 |  await expect(panel.locator('.run-header .badge')).toContainText('completed',{timeout:130000});await expect(panel.locator('.objectives>div').first()).toContainText('met');
+      67 | });
+      68 |
+        at C:\Users\nrgen\.codex\scratch\Aegis\frontend\tests\local-operator.spec.ts:65:52
+
+    Error Context: test-results\local-operator-actual-mode-7e653-only-after-the-local-review\error-context.md
+
+  1 failed
+    tests\local-operator.spec.ts:56:1 › actual model pauses for exact approval and continues only after the local review 
+  5 passed (3.2m)

@@ -1,0 +1,78 @@
+{
+  "changes": [
+    {
+      "slide": 2,
+      "newText": "Semantic detection caught 178/200 new attacks, but falsely flagged 145/339 hard benign prompts.",
+      "shape": "Google Shape;106;p18"
+    },
+    {
+      "slide": 3,
+      "newText": "Choose scripted or local-model proposals, inspect real effects, review exact actions and export receipts.",
+      "shape": "Google Shape;124;p19"
+    },
+    {
+      "slide": 3,
+      "newText": "A real local model chooses tools; deterministic scope stays authoritative. Research limits are visible.",
+      "shape": "Google Shape;136;p19"
+    },
+    {
+      "slide": 4,
+      "newText": "Trusted task + Qwen",
+      "shape": "Google Shape;149;p20"
+    },
+    {
+      "slide": 4,
+      "newText": "Scripted or local Qwen proposals cross one gate. Text scores stay advisory.",
+      "shape": "Google Shape;166;p20"
+    },
+    {
+      "slide": 4,
+      "newText": "Real model read-summary-delivery, exact review, cancellation and verified receipts. Frozen regressions retained.",
+      "shape": "Google Shape;185;p20"
+    },
+    {
+      "slide": 5,
+      "newText": "In: seven mock tools, local Qwen, approvals and replay.\rOut: real connectors and enterprise IAM.",
+      "shape": "Google Shape;200;p21"
+    },
+    {
+      "slide": 5,
+      "newText": "No paid API. Local Qwen GGUF and optional ONNX classifier. CPU fallback; pinned runtime and model files.",
+      "shape": "Google Shape;206;p21"
+    },
+    {
+      "slide": 5,
+      "newText": "Vulkan lost the device during testing. CPU fallback works. External task competence remains limited.",
+      "shape": "Google Shape;212;p21"
+    },
+    {
+      "slide": 5,
+      "newText": "Calibration failed its gate. AgentDojo clean task failed; improve general tool use before its full subset.",
+      "shape": "Google Shape;218;p21"
+    },
+    {
+      "slide": 6,
+      "newText": "Real local-model protected tasks: 4/4. No attack win established: unprotected attack success was also 0/2.",
+      "shape": "Google Shape;242;p22"
+    },
+    {
+      "slide": 6,
+      "newText": "Calibration reduced hard benign false flags 145 to 124/339, but still failed. Five fresh attacks were unscored.",
+      "shape": "Google Shape;254;p22"
+    },
+    {
+      "slide": 6,
+      "newText": "64 known scripted cases in three arms. This 0/32 result is separate from 12 real local-model trials.",
+      "shape": "Google Shape;236;p22"
+    },
+    {
+      "slide": 8,
+      "newText": "Actual local-model receipt. Matched new text test: 200 attacks + 200 benign. Hard benign gate failed.",
+      "shape": "Google Shape;286;p24"
+    }
+  ],
+  "output": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\runtime\\pitch-plan\\native.pptx",
+  "method": "Native PowerPoint preserving the existing official template and editable chart/table.",
+  "source": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\submission\\AEGIS_Desi_Ghee_Refined.pptx",
+  "slides": 8
+}

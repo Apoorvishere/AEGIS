@@ -99,7 +99,7 @@ export function StoreProvider({children}:{children:ReactNode}){
  const selectRun=useCallback((id:string)=>{const run=runs.find(r=>r.id===id);if(run&&currentSessions.current.some(s=>s.id===run.session_id))setSelectedId(id);},[runs]);
  const refreshRuns=useCallback(async()=>{if(!activeSession)return;const epoch=generation.current,response=await api.runs(activeSession);if(epoch!==generation.current)return;setRuns(prev=>[...response.runs,...prev.filter(r=>r.session_id!==activeSession.id)]);},[activeSession]);
  useEffect(()=>{
-  if(!selectedRun||!activeSession||selectedRun.status!=='WAITING_APPROVAL')return;
+  if(!selectedRun||!activeSession||!(selectedRun.status==='WAITING_APPROVAL'||selectedRun.source==='local_model'&&selectedRun.status==='RUNNING'))return;
   let closed=false;const epoch=generation.current,tick=setInterval(()=>{api.run(activeSession,selectedRun.id).then(r=>{if(!closed&&epoch===generation.current)setRuns(prev=>prev.map(x=>x.id===r.id?r:x));}).catch(()=>{if(!closed&&epoch===generation.current)setNotice('Could not refresh the pending approval. Open Council to retry.');});},1500);
   return()=>{closed=true;clearInterval(tick);};
  },[selectedRun?.id,selectedRun?.status,activeSession]);

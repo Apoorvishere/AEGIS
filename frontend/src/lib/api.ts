@@ -16,6 +16,7 @@ export const inspectionSchema=z.object({
  privacy:z.object({input_stored:z.literal(false),outbound_requests:z.literal(0)}).strict(),recommendation:z.string(),
 }).strict();
 export type Inspection=z.infer<typeof inspectionSchema>;
+export {run as runSchema};
 
 export class ApiError extends Error { constructor(public code: string, message: string, public status: number) { super(message); } }
 export async function request<T>(path: string, options: RequestInit = {}, token?: string, schema?: z.ZodType): Promise<T> {
