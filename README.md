@@ -18,8 +18,8 @@ AEGIS is a **local synthetic laboratory**, not a production security product. It
 **Requirements:** Python 3.12 or uv; Node.js 22.19+ and npm. The recorded release checks were performed on Windows.
 
 ```powershell
-git clone https://github.com/Apoorvishere/AEGIS-project.git
-cd AEGIS-project
+git clone https://github.com/Apoorvishere/AEGIS.git
+cd AEGIS
 python scripts/dev.py --setup
 ```
 
@@ -29,7 +29,7 @@ For a guided first run, open **Battle Lab**, select **The quiet courier**, and c
 
 ## How it works
 
-<p align="center"><img src="docs/identity/action-path.svg" alt="A proposal crosses schema and policy checks, may require exact approval, and reaches fictional tools only if allowed; decisions and effects produce a receipt." width="100%" /></p>
+<p align="center"><img src="docs/identity/action-flow.gif" alt="Animated sequence: propose, authorize, review, execute and record a receipt." width="100%" /></p>
 
 1. **Scope:** the server creates a session and a grant for a fixed scenario.
 2. **Propose:** a scripted trace or optional local model proposes a typed tool call.
