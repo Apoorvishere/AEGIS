@@ -13,6 +13,17 @@ An AI agent can read a document and decide what to do next. But a document can c
 
 AEGIS is a **local synthetic laboratory**, not a production security product. Its documents, tickets, vault and inboxes are fictional. Its policy decisions, approvals, SQLite effects and receipts are real local behavior; no real message is sent and no external connector is invoked.
 
+## See the laboratory
+
+The interface brings a proposed action, its policy decision and the resulting evidence together. These are captures of the application, with fictional data.
+
+<p align="center">
+  <img src="docs/github/screenshots/01_landing.png" alt="AEGIS landing page and entry to the Battle Lab" width="49%" />
+  <img src="docs/github/screenshots/03_comparison.png" alt="Battle Lab comparison of three authorization approaches" width="49%" />
+</p>
+
+Start with **The quiet courier** to see the same authored action sequence run through three separate policy arms. The [reviewer guide](docs/REVIEWER_GUIDE.md) explains the setup, outcomes and limits.
+
 ## Start here
 
 **Requirements:** Python 3.12 or uv; Node.js 22.19+ and npm. The recorded release checks were performed on Windows.
