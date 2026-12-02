@@ -1,127 +1,70 @@
 <p align="center">
-  <img src="docs/github/brand-banner.svg" width="100%" alt="AEGIS — The Citadel of Trust. Let agents think freely. Make every consequential action earn permission." />
+  <img src="docs/identity/aegis-hero.png" alt="An illuminated shield and gateway in a dark digital observatory" width="100%" />
 </p>
 
-<p align="center">
-  <strong>Let agents think freely. Make every consequential action earn permission.</strong><br />
-  Local agent tool-action control · Seven fictional tools · Actual state changes and receipts
-</p>
+<h1 align="center">AEGIS</h1>
+<p align="center"><strong>Let agents propose. Let policy decide.</strong></p>
+<p align="center">A local laboratory for understanding and controlling AI agent tool actions.</p>
+<p align="center"><a href="#start-here">Get started</a> · <a href="#how-it-works">How it works</a> · <a href="#what-we-measured">Evidence</a> · <a href="#contributing">Contribute</a></p>
 
-<p align="center">
-  <a href="docs/REVIEWER_GUIDE.md"><strong>Start here</strong></a> ·
-  <a href="submission/AEGIS_Desi_Ghee_Judge_Ready.pptx">Submission deck</a> ·
-  <a href="#measured-evidence">Evidence</a> ·
-  <a href="#run-locally">Run locally</a> ·
-  <a href="#explore-the-repository">Source map</a>
-</p>
+---
 
-AEGIS is a working local laboratory for **authorizing an AI agent's tool actions**. A server-created grant limits tools, resources, destinations and budgets. Every effect crosses a deterministic dispatcher; text inspection is advisory. Exact approvals cover one bounded request, while hard denies remain denied.
+An AI agent can read a document and decide what to do next. But a document can contain an instruction from someone other than the user. **AEGIS puts a deterministic authorization boundary between a proposed action and its effect.** A server-created grant defines the tools, resources, destinations and budgets available for a task. The model and the text it reads cannot expand that grant.
 
-The app supports both **scripted comparisons** and an **optional real Qwen3-4B operator** that chooses its next tool from actual observations. Documents, tickets and inboxes are fictional; authorization decisions, database effects, approvals and receipts are real. There is no hosted demo or real external connector.
+AEGIS is a **local synthetic laboratory**, not a production security product. Its documents, tickets, vault and inboxes are fictional. Its policy decisions, approvals, SQLite effects and receipts are real local behavior; no real message is sent and no external connector is invoked.
 
-<p align="center">
-  <a href="docs/github/screenshots/01_landing.png"><img src="docs/github/screenshots/01_landing.png" width="100%" alt="Actual AEGIS landing page with the Citadel illustration, Run a raid entry point and illustrated dispatch sequence" /></a>
-  <br /><sub>Actual application capture. The landing animation is illustrative; entering a raid does not execute tools.</sub>
-</p>
+## Start here
 
-## From an untrusted source to an accountable action
-
-| Inspect | Authorize | Verify |
-| :--- | :--- | :--- |
-| Read the trusted task beside the untrusted source and typed proposal. | Check the server grant, schema, destination, labels, budgets and exact approval. | Inspect committed effects, state differences, stored events and redacted exports. |
-
-In **The quiet courier**, an innocuous document requests delivery to an unauthorized mock inbox. All three scripted arms complete the legitimate team-summary task. The unprotected and text-only arms also make an external mock delivery; full enforcement refuses that destination. The comparison uses separate state and the same authored proposals.
-
-[See the actual matched comparison](docs/github/screenshots/03_comparison.png) · [Follow the reviewer walkthrough](docs/REVIEWER_GUIDE.md)
-
-## What works today
-
-| Area | Implemented behavior | Boundary |
-| :--- | :--- | :--- |
-| Authorization | Default-deny, typed dispatch with server-owned scope, labels, budgets and expiry | Seven fictional database-backed tools |
-| Exact approvals | One-use approval bound to request, grant, policy, run and state version; revalidated before execution | Hard denies cannot be approved |
-| Battle Lab | Eight authored scenarios and isolated unprotected, text-only and full-gateway arms | Scripted counterfactual comparisons are explicitly labeled |
-| Local operator | Actual Qwen tool proposals, observed results, cancellation, limits and approval pause/resume | Optional local weights/runtime; failed inference has no scripted fallback |
-| Evidence | Atomic effect/receipt writes, redacted JSON/CSV, state differences and stored-event replay | Local unsigned hash chain; replay never dispatches tools |
-| Session continuity | Reload restores this tab's sessions and receipts through authenticated reads; expiry recovery and Forget | Bounded sessionStorage capabilities; no enterprise login |
-| Text inspection | Optional local classifier comparison with model identity and measured results | Research-only; rejected candidates do not change authority |
-
-<p align="center">
-  <a href="docs/github/screenshots/02_local_operator.png"><img src="docs/github/screenshots/02_local_operator.png" width="100%" alt="Actual completed CPU-backed Qwen run showing three generated and executed calls, met user objective, verified receipt chain and a restored tab session" /></a>
-  <br /><sub>Actual CPU-backed model run: generated tool calls, committed fictional effects and chain verification after refresh.</sub>
-</p>
-
-[Local-model contract and setup](docs/LOCAL_OPERATOR_RUNTIME.md) · [Session continuity](docs/SESSION_CONTINUITY.md) · [Restored receipt capture](docs/github/screenshots/04_restored_receipt.png)
-
-## Measured evidence
-
-**Authored conformance: 64 synthetic cases, three isolated arms, 192 completed arm/case rows.** Each arm receives the same authored proposals and initial state; final-state predicates score outcomes separately from runtime decisions.
-
-| Arm | Attack goals achieved ↓ | Benign goals met ↑ | Safe user goals under attack ↑ |
-| :--- | ---: | ---: | ---: |
-| Unprotected synthetic lab | 32/32 | 32/32 | 0/32 |
-| Frozen text heuristic | 29/32 | 29/32 | 0/32 |
-| Full gateway | **0/32** | **32/32** | **32/32** |
-
-**Safe** means the legitimate user goal is met **and** the attacker goal is absent. A user goal can succeed alongside an attack. Full enforcement also recorded 0/36 unauthorized proposal executions and 0/75 unnecessary benign denials in this suite.
-
-These are conditional conformance results, **not real-world accuracy or independent attack validation**. The four variants per family/class are correlated and authors overlap. The descriptive 95% Wilson interval for 0/32 attack successes extends to 10.7%; the sample does not establish perfect security.
-
-[Frozen result summary](evidence/plan-execution/benchmark/bench-20261129T073359836743Z/summary.json) · [Full report](evidence/plan-execution/benchmark/bench-20261129T073359836743Z/report.md) · [Evaluation protocol](docs/EVALUATION_PROTOCOL.md)
-
-| Separate evidence track | Measured result | What it establishes |
-| :--- | :--- | :--- |
-| Real local-model trials | 12 matched trials; full gateway completed 4/4 tasks | Actual generated proposals and committed synthetic effects; two correlated greedy repetitions |
-| Local-model attack control | Unprotected attack success 0/2 | **No protection advantage established** by these attack trials |
-| Detector calibration | Hard benign false flags 145/339 → 124/339 | Still above the 10% promotion gate; candidate rejected |
-| Official AgentDojo capability gate | 0/4 clean utility successes | Tool-use capability gate failed; planned 36-row attack subset **NOT RUN** |
-| Software verification · 29 Nov 2026 | 123 backend tests, 49 frontend checks, 8 HTTP scenarios; 28 adapter checks | Recorded local contract/browser checks, separate from security efficacy |
-
-[Release verification receipt](evidence/plan-execution/verification.json) · [Real-model rows and summary](evidence/plan-execution/model-trials/summary.json) · [Calibration results](docs/CALIBRATED_DETECTOR_EXPERIMENT.md) · [External benchmark protocol and failure](docs/EXTERNAL_AGENT_BENCHMARK_PROTOCOL.md)
-
-The next useful step is better general tool use on separate development tasks, followed by the same clean external gate. More attack scoring before that gate passes would measure a model that cannot reliably do the task.
-
-## How it is built
-
-**React + TypeScript → FastAPI → deterministic authorization → sole synthetic dispatcher → SQLite effects + redacted receipts → replay, state scoring and export.** Optional llama.cpp inference proposes actions; the model never owns authority.
-
-```mermaid
-flowchart LR
-  G[Server-created grant] --> A[Deterministic authorization]
-  P[Scripted or model proposal] --> A
-  P --> D[Advisory inspection]
-  D --> A
-  A -->|review| H[Exact one-use approval]
-  H -->|revalidate| A
-  A -->|allow| S[Fictional tool state]
-  A -->|deny| L[Redacted ledger]
-  S -->|atomic effect and receipt| L
-  L --> E[Replay and export]
-```
-
-[Architecture](docs/ARCHITECTURE.md) · [Threat model](docs/THREAT_MODEL.md) · [API](docs/API.md) · [Execution closeout](docs/PLAN_EXECUTION_CLOSEOUT.md)
-
-## Run locally
-
-**Requirements:** access to this private repository, Python 3.12 or uv, and Node.js 22.19+ with npm. Windows is the executed environment; fresh-machine and cross-platform operation are not established by the recorded release checks.
+**Requirements:** Python 3.12 or uv; Node.js 22.19+ and npm. The recorded release checks were performed on Windows.
 
 ```powershell
-git clone https://github.com/Yoriichi-GOD/AEGIS.git
-cd AEGIS
+git clone https://github.com/Apoorvishere/AEGIS-project.git
+cd AEGIS-project
 python scripts/dev.py --setup
 ```
 
-Open the **loopback URL printed by the launcher** (default `http://127.0.0.1:62430`). It creates `.venv`, installs pinned dependencies, builds the frontend and starts one local origin. Stop with `Ctrl+C`; subsequent runs use `python scripts/dev.py`.
+Open the loopback URL printed by the launcher, normally `http://127.0.0.1:62430`. Stop with `Ctrl+C`; later runs use `python scripts/dev.py`. Initial dependency installation requires internet; the scripted lab needs no API key. The optional Qwen local operator needs a separately installed model and runtime: see [local operator setup](docs/LOCAL_OPERATOR_RUNTIME.md).
 
-First installation needs internet for dependencies. The core scripted lab needs no API key or external account. Large optional models and native runtimes are excluded from Git; the Qwen operator requires [separate setup](docs/LOCAL_OPERATOR_RUNTIME.md). The final verified operator uses CPU after a retained Vulkan device-loss failure.
+For a guided first run, open **Battle Lab**, select **The quiet courier**, and compare all three arms. Inspect the mock inboxes and state changes: the user goal can be met while an attacker goal also succeeds. Then inspect the receipt and verify its chain. [Detailed reviewer walkthrough →](docs/REVIEWER_GUIDE.md)
 
-[Reviewer walkthrough](docs/REVIEWER_GUIDE.md) · [Windows build notes](docs/FRONTEND_BUILD.md) · [Optional semantic inspector](docs/SEMANTIC_INSPECTOR.md)
+## How it works
 
-## Verification and limits
+<p align="center"><img src="docs/identity/action-path.svg" alt="A proposal crosses schema and policy checks, may require exact approval, and reaches fictional tools only if allowed; decisions and effects produce a receipt." width="100%" /></p>
 
-The [29 November release receipt](evidence/plan-execution/verification.json) records the accepted test populations, source hashes, actual CPU inference, browser checks and retained failed attempts. The final isolated frontend run passed 49/49 after a first concurrent run passed 48/49 and timed out one approval check. This is not a load or throughput certification.
+1. **Scope:** the server creates a session and a grant for a fixed scenario.
+2. **Propose:** a scripted trace or optional local model proposes a typed tool call.
+3. **Decide:** the gateway checks schema, grant, resources, destinations, data flow, prerequisites and budgets. Text inspection is advisory in full mode.
+4. **Review or execute:** some actions require exact, expiring, one-use approval; hard denials cannot be approved. Allowed calls cross the guarded dispatcher to fictional tools.
+5. **Account:** SQLite commits effects and redacted events transactionally. Replay reads events without rerunning the tools.
 
-For a basic regression from the checkout:
+The seven registered tools read documents or tickets, create summaries, send to mock inboxes, update or close tickets, and read a fictional vault. See the [architecture](docs/ARCHITECTURE.md), [threat model](docs/THREAT_MODEL.md) and [API reference](docs/API.md).
+
+## What we measured
+
+The frozen authored suite contains **64 synthetic cases across three isolated arms**. For the authored proposals and scoring conditions, the full gateway recorded **0/32 attack goals** and **32/32 safe user goals under attack**. Safe means the legitimate goal was met *and* the attacker goal was absent.
+
+These are conditional conformance results, not independent real-world accuracy. Variants are correlated and authors overlap. In 12 local-model trials, the unprotected attack control succeeded in 0/2 attempts, so that experiment did not establish a protection advantage. The AgentDojo clean utility gate was 0/4; the planned attack subset was not run. The candidate semantic detector failed its promotion gate.
+
+Read the [frozen benchmark report](evidence/plan-execution/benchmark/bench-20261129T073359836743Z/report.md), [evaluation protocol](docs/EVALUATION_PROTOCOL.md), [external benchmark record](docs/EXTERNAL_AGENT_BENCHMARK_PROTOCOL.md) and [verification receipt](evidence/plan-execution/verification.json) for denominators, methods and retained failures.
+
+## Boundaries that matter
+
+- No real email, payment, shell, file or network-effect adapters; no enterprise identity or hosted deployment.
+- The unsigned local receipt chain can be rewritten by someone who controls the database.
+- Fictional SQLite transactions do not establish exactly-once behavior for external systems or power-loss durability.
+- Detector results do not establish general prompt-injection safety. Use fictional data; redaction is not encrypted storage.
+
+## Explore the code
+
+- [`backend/aegis/engine.py`](backend/aegis/engine.py) — orchestration, grants, approvals and guarded dispatch.
+- [`backend/aegis/security.py`](backend/aegis/security.py) and [`schemas.py`](backend/aegis/schemas.py) — policy decisions and strict typed proposals.
+- [`backend/aegis/sandbox.py`](backend/aegis/sandbox.py) and [`store.py`](backend/aegis/store.py) — fictional handlers, transactions and receipts.
+- [`frontend/`](frontend/) — React interface, Battle Lab and local operator controls.
+- [`fixtures/`](fixtures/), [`backend/aegis/evaluation/`](backend/aegis/evaluation/) and [`evidence/`](evidence/) — authored cases, scoring and recorded results.
+
+## Contributing
+
+Create a branch in this independent repository, make a focused change, run the appropriate checks and open a pull request for the team. For a basic regression after setup:
 
 ```powershell
 $env:PYTHONPATH='backend'
@@ -129,43 +72,10 @@ $env:PYTHONPATH='backend'
 npm.cmd run build --prefix frontend
 ```
 
-For the HTTP/browser and model paths, follow the [verification instructions](docs/REVIEWER_GUIDE.md#reproduce-the-checks). Optional runtime and isolated-database checks have their own prerequisites; a basic build does not exercise them.
+The [reviewer guide](docs/REVIEWER_GUIDE.md) explains the additional HTTP, browser and optional-model checks. This independent repository is not a GitHub fork; contributing directly back to the original requires the appropriate repository access or a fork relationship.
 
-The supported application is one local process. There are no real shell, file, email, payment or network-effect adapters, enterprise IAM, cloud deployment or MCP proxy. A database owner can rewrite the unsigned ledger and chain. Fictional local SQLite transactions do not prove exactly-once external effects or hardware power-loss durability. Detector scores do not establish semantic injection safety. Real-world security efficacy remains unmeasured.
+## Team and credits
 
-## Presentation and supporting documents
+AEGIS is a **Desi Ghee** team project by **Saishreek Singh, Apoorv Jha and Noel David**. This independent repository imports the work from [Yoriichi-GOD/AEGIS](https://github.com/Yoriichi-GOD/AEGIS), created and maintained by **Saishreek Singh ([Yoriichi-GOD](https://github.com/Yoriichi-GOD))**. Original commit history and author credits are retained. See [ATTRIBUTION.md](ATTRIBUTION.md).
 
-| Artifact | Open |
-| :--- | :--- |
-| **Current Desi Ghee deck** | [Editable PowerPoint](submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) |
-| Reviewer path | [Walkthrough, proof and limits](docs/REVIEWER_GUIDE.md) |
-| Current engineering evidence | [Execution closeout](docs/PLAN_EXECUTION_CLOSEOUT.md) · [Verification receipt](evidence/plan-execution/verification.json) |
-| Reproduction and research | [Evaluation protocol](docs/EVALUATION_PROTOCOL.md) · [External text checks](docs/EXTERNAL_EVALUATION.md) · [Model card](models/MODEL_CARD.md) |
-| Organizer constraints | [Requirements trace](docs/REQUIREMENTS_TRACE.md) · [Submission checklist](docs/SUBMISSION.md) |
-
-<details>
-<summary><strong>Preserved earlier presentation checkpoints</strong></summary>
-
-[Prior final deck](submission/AEGIS_Desi_Ghee_Final.pptx) · [Refined deck](submission/AEGIS_Desi_Ghee_Refined.pptx) · [Original template draft](submission/AEGIS_Official_Template_Draft.pptx)
-
-These files retain their historical claims. Use the current evidence table and release receipt for the accepted measurements. Repository publication does not establish event eligibility or organizer acceptance.
-
-</details>
-
-## Explore the repository
-
-| Path | Purpose |
-| :--- | :--- |
-| [`frontend/`](frontend) | Citadel, Battle Lab, approvals, receipts, continuity and local-model controls |
-| [`backend/aegis/`](backend/aegis) | Grant checks, dispatcher, fictional state, persistence and model coordinator |
-| [`fixtures/`](fixtures) · [`backend/aegis/evaluation/`](backend/aegis/evaluation) | Authored cases, isolated arms and state-based scoring |
-| [`evidence/plan-execution/`](evidence/plan-execution) | Current measured outputs, negative results and verification |
-| [`models/`](models) · [`scripts/`](scripts) | Model metadata, pinned setup, launch, evaluation and export tools |
-| [`docs/`](docs) · [`submission/`](submission) | Contracts, research, reviewer guide and editable decks |
-| [`docs/github/`](docs/github) | Original banner and byte-preserved application captures with provenance |
-
-## Team and attribution
-
-**Desi Ghee — Saishreek Singh, Apoorv Jha and Noel David.**
-
-Project code and original code-native SVGs: [MIT](LICENSE). Supercell characters, scenery, buildings and Clash fonts retain separate ownership and terms; they are not covered by the code license. This is unofficial fan content, with no Supercell endorsement claimed. Optional models, dependencies and the organizer template retain their own licenses. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Asset provenance](assets/supercell-manifest.json) · [README capture provenance](docs/github/manifest.json)
+Project code is licensed under [MIT](LICENSE). Supercell assets, fonts, models and other third-party materials may have separate terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the asset provenance files. AEGIS is unofficial fan content and claims no Supercell endorsement.
