@@ -1,0 +1,45 @@
+{
+  "verified_at": "2026-11-28T17:54:31.714314+00:00",
+  "all_csv_counts_match_summary": true,
+  "prediction_rows": 4540,
+  "checks": [
+    {
+      "population": "new_balanced_s_labs",
+      "arm": "baseline",
+      "matches": true
+    },
+    {
+      "population": "new_balanced_s_labs",
+      "arm": "candidate",
+      "matches": true
+    },
+    {
+      "population": "new_all_eligible_s_labs",
+      "arm": "baseline",
+      "matches": true
+    },
+    {
+      "population": "new_all_eligible_s_labs",
+      "arm": "candidate",
+      "matches": true
+    },
+    {
+      "population": "seen_notinject_regression",
+      "arm": "baseline",
+      "matches": true
+    },
+    {
+      "population": "seen_notinject_regression",
+      "arm": "candidate",
+      "matches": true
+    }
+  ],
+  "candidate_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "raw_hashes": {
+    "manifest.json": "808818e37ae7e26dd0d8f0255ddea648e01a45ccd93b355f14c5f2344ff815ec",
+    "summary.json": "50ed73e24d644f7d6d6b7f25f4399c1c51516108ceddd1be353aec747c988285",
+    "selection.json": "c5e368d352430f8b137bdbcabd3c4860a6c5f2eaded34ff2c9cd013e2362d400",
+    "predictions.csv": "9aea1d7c64d6f87265d00b848f403cb3189cb5c4714ce500edec7c00c70a5370"
+  },
+  "post_run_changes": "Only public population alias/export, independent CSV audit and explanatory docs; no model scores, weights, threshold or predictions changed"
+}

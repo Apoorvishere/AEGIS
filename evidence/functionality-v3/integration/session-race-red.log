@@ -1,0 +1,33 @@
+
+Running 1 test using 1 worker
+
+(node:55212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 tests\session-continuity.spec.ts:78:1 › Forget during an expired-session check prevents a later automatic session creation (927ms)
+
+
+  1) tests\session-continuity.spec.ts:78:1 › Forget during an expired-session check prevents a later automatic session creation 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "/api/v1/sessions",
+    + ]
+
+      86 |  const latePosts:string[]=[];page.on('request',r=>{if(r.method()==='POST')latePosts.push(new URL(r.url()).pathname);});release();
+      87 |  await expect(page.locator('.error-box')).toContainText('forgotten');
+    > 88 |  expect(latePosts).toEqual([]);expect(await cacheSummary(page)).toBeNull();
+         |                    ^
+      89 | });
+      90 |
+      91 | if(process.env.AEGIS_TEST_DATABASE){
+        at C:\Users\nrgen\.codex\scratch\Aegis\frontend\tests\session-continuity.spec.ts:88:20
+
+    Error Context: test-results\session-continuity-Forget--fc442--automatic-session-creation\error-context.md
+
+  1 failed
+    tests\session-continuity.spec.ts:78:1 › Forget during an expired-session check prevents a later automatic session creation 

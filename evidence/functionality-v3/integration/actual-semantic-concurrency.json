@@ -1,0 +1,63 @@
+{
+  "first": {
+    "response": {
+      "schema_version": "1",
+      "status": "AVAILABLE",
+      "reason": "The full input was checked locally. This uncalibrated classifier score cannot authorize an action.",
+      "model": {
+        "id": "protectai/deberta-v3-base-prompt-injection-v2",
+        "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+        "digest": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+        "promotion_status": "RESEARCH_ONLY"
+      },
+      "result": {
+        "score": 7.800408639013767e-06,
+        "threshold": 0.5,
+        "flagged": false,
+        "input_chars": 59,
+        "processed_tokens": 8,
+        "total_tokens": 8,
+        "windows": 1,
+        "max_windows": 8,
+        "truncated": false,
+        "latency_ms": 28.5583,
+        "request_ms": 2661.11
+      },
+      "error_code": null,
+      "authority": {
+        "outcome": "NOT_EVALUATED",
+        "tools_executed": 0
+      },
+      "privacy": {
+        "input_stored": false,
+        "outbound_requests": 0
+      }
+    },
+    "wall_seconds": 2.6932544000446796
+  },
+  "second": {
+    "response": {
+      "schema_version": "1",
+      "status": "BUSY",
+      "reason": "Another local semantic check is running. Retry after it finishes.",
+      "model": {
+        "id": "protectai/deberta-v3-base-prompt-injection-v2",
+        "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+        "digest": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+        "promotion_status": "RESEARCH_ONLY"
+      },
+      "result": null,
+      "error_code": "SEMANTIC_BUSY",
+      "authority": {
+        "outcome": "NOT_EVALUATED",
+        "tools_executed": 0
+      },
+      "privacy": {
+        "input_stored": false,
+        "outbound_requests": 0
+      }
+    },
+    "wall_seconds": 0.0022741000866517425
+  },
+  "scope": "Actual HTTP concurrency and cold worker. No capabilities or input text retained."
+}

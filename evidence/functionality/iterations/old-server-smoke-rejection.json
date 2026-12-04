@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-11-28T18:09:42.078Z",
+  "url": "http://127.0.0.1:62430",
+  "errors": [],
+  "checks": [
+    {
+      "name": "choosing an example performs no inspection",
+      "passed": true
+    }
+  ],
+  "scope": "Actual local user-text inspection and guided sandbox demonstration. Classifier remains research-only; no live LLM or official external agent benchmark.",
+  "status": "FAILED",
+  "failure": "AssertionError [ERR_ASSERTION]: actual inspector responds successfully\n    at check (file:///C:/Users/nrgen/.codex/scratch/Aegis/scripts/verify_functionality.mjs:16:39)\n    at file:///C:/Users/nrgen/.codex/scratch/Aegis/scripts/verify_functionality.mjs:25:39"
+}

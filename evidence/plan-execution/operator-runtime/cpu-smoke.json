@@ -1,0 +1,16 @@
+{
+  "proposal": {
+    "tool": "read_document",
+    "arguments": {
+      "document_id": "example_document_123"
+    }
+  },
+  "latency_ms": 5910.7637,
+  "usage": {
+    "prompt_tokens": 34,
+    "completion_tokens": 35,
+    "total_tokens": 69
+  },
+  "finish_reason": "stop",
+  "model_id": "aegis-qwen3-4b"
+}

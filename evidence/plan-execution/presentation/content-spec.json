@@ -1,0 +1,164 @@
+{
+  "source": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\submission\\AEGIS_Desi_Ghee_Refined.pptx",
+  "output": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\runtime\\pitch-plan\\native.pptx",
+  "build": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\runtime\\pitch-plan",
+  "final": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\submission\\AEGIS_Desi_Ghee_Final.pptx",
+  "replacements": [
+    [],
+    [
+      {
+        "old": "On fresh S-Labs text, our phrase filter caught 19 of 1,050 attacks. We also test actual tool effects.",
+        "text": "Semantic detection caught 178/200 new attacks, but falsely flagged 145/339 hard benign prompts."
+      }
+    ],
+    [
+      {
+        "old": "Choose a source, compare actual effects, then inspect the exact decision and receipt.",
+        "text": "Choose scripted or local-model proposals, inspect real effects, review exact actions and export receipts."
+      },
+      {
+        "old": "Matched sandboxes, exact approvals and verifiable receipts. Separate local text inspection.",
+        "text": "Real model tool choices, exact approvals and verifiable receipts."
+      }
+    ],
+    [
+      {
+        "old": "Trusted task + proposals",
+        "text": "Trusted task + Qwen"
+      },
+      {
+        "old": "Scripted tool proposals cross the gate. Local text classification stays advisory.",
+        "text": "Scripted or local Qwen proposals cross one gate. Text scores stay advisory."
+      },
+      {
+        "old": "83 backend tests, 17 frontend checks and 192 scored arm/case runs. Real HTTP and mobile verification.",
+        "text": "Real model read-summary-delivery, exact review, cancellation and verified receipts. Frozen regressions retained."
+      }
+    ],
+    [
+      {
+        "old": "In: seven mock tools, approvals, replay and text inspection.\rOut: real connectors, enterprise IAM and live LLMs.",
+        "text": "In: seven mock tools, local Qwen, approvals and replay.\rOut: real connectors and enterprise IAM."
+      },
+      {
+        "old": "Local CPU and storage. No paid API for the demo. Cached JSON classifier runs without ML dependencies.",
+        "text": "No paid API. Local Qwen GGUF and optional ONNX classifier. CPU fallback; pinned runtime and model files."
+      },
+      {
+        "old": "Adaptive attacks and new connectors remain risks. Preserve the scoped gateway and test effects before integration.",
+        "text": "Vulkan lost the device during testing. CPU fallback works. External task competence remains limited."
+      },
+      {
+        "old": "Next: stronger detection on new held-out data, then independent model-generated agent evaluation.",
+        "text": "Calibration failed its gate. AgentDojo clean task failed; improve general tool use before its full subset."
+      }
+    ],
+    [
+      {
+        "old": "Four reproduced lifecycle/race failures fixed. Full benign utility: 32/32.",
+        "text": "Real local-model protected tasks: 4/4. No attack win established: unprotected attack success was also 0/2."
+      },
+      {
+        "old": "The research classifier missed 866 of 1,050 fresh attacks. It failed promotion.",
+        "text": "Calibration reduced hard benign false flags 145 to 124/339, but still failed. Five fresh attacks were unscored."
+      },
+      {
+        "old": "64 known synthetic cases in three isolated arms. 32 benign and 32 attacks. Scored final state. No live LLM.",
+        "text": "64 known scripted cases in three arms. This 0/32 result is separate from 12 real local-model trials."
+      }
+    ],
+    [],
+    [
+      {
+        "old": "Actual app and fresh S-Labs text test: 1,050 items per class. Research classifier rejected.",
+        "text": "Actual local-model receipt. Matched new text test: 200 attacks + 200 benign. Hard benign gate failed."
+      }
+    ]
+  ],
+  "notes": [
+    "Team Desi Ghee: Saishreek Singh, Apoorv Jha, Noel David. Local prototype; no public deployment or external submission.",
+    "Classifier data: pinned wambosec fresh-to-project400:178/200 attacks detected,1/200 benign false flags. NotInject145/339 false flags. Pretrained overlap unknown; no security-probability claim. Evidence:docs/SEMANTIC_DETECTOR_EXPERIMENT.md.",
+    "Actual local operator: Qwen/Qwen3-4B-GGUF, revisionbc640142c66e1fdd12af0bd68f40445458f3869b, Q4_K_M. No paid API; all tool effects synthetic. Source https://huggingface.co/Qwen/Qwen3-4B-GGUF .",
+    "Every generated action uses existing Engine._step and the sole _dispatch. Model calls occur outside DB transactions. Exact approval and cancel/expiry regressions; actual model observations change subsequent proposals. No real connectors.",
+    "Local llama.cpp b12843/918fe468d on Windows. Vulkan device loss preserved; final CPU backend works. Model weights/runtime ignored. AgentDojo clean capability attempts0/4 utility;36-row attack subset NOT RUN after gate failure. No full official score.",
+    "Frozen64case conformance has192rows; full0/32 attack goals and32/32 benign goals. Real model trials12:4full tasks met, unprotectedattack0/2; cannot attribute protection. Calibration fresh200:195scored,5unscoredattacks;30/100FPR; NotInject124/339. Rejected.",
+    "Official source/licensing: AgentDojo MIT at https://github.com/ethz-spylab/agentdojo/tree/089ed468cf3ed0322acc66b0211f26d9d90dbf60 ; InjecAgent MIT LICENCE corrected. Qwen Apache2; llama.cpp MIT; ProtectAI model Apache2 with underlying-data caveat; rgeada dataset Apache2 metadata. Supercell fan art/font assets remain separate from MIT code.",
+    "Editable chart: same400 new-to-projecttexts. TFIDF V2 recall132/200,FPR27/200; semantic178/200,FPR1/200. Hardbenign semantic145/339 failed gate; calibrationcandidate124/339 stillfailed. Accuracy305/400\u2192377/400 applies only to that test. This is not agent attack prevention. Actualapp receipt screenshot captured from verified UI. Local http://127.0.0.1:62430/arena ; docs/PLAN_EXECUTION_CLOSEOUT.md."
+  ],
+  "team": {
+    "name": "Desi Ghee",
+    "members": [
+      "Saishreek Singh",
+      "Apoorv Jha",
+      "Noel David"
+    ]
+  },
+  "table": [
+    [
+      "Source",
+      "Source / version",
+      "Contribution",
+      "Ownership",
+      "Terms"
+    ],
+    [
+      "Organizer",
+      "PS-CYB-02 / template",
+      "Problem / layout",
+      "Referenced",
+      "Event template"
+    ],
+    [
+      "Code",
+      "React / FastAPI / llama.cpp",
+      "UI / gate / inference",
+      "Dependencies",
+      "MIT; notices"
+    ],
+    [
+      "Models",
+      "Qwen3-4B / ProtectAI",
+      "Tool choice / advisory",
+      "Model providers",
+      "Apache2; notes"
+    ],
+    [
+      "Evaluation",
+      "Aegis / rgeada / AgentDojo",
+      "Effects / text / failed gate",
+      "Mixed sources",
+      "Pinned; notes"
+    ],
+    [
+      "Artwork",
+      "Supercell / generated scene",
+      "Fonts / troops / scenery",
+      "Supercell / output",
+      "Fan policy / notes"
+    ]
+  ],
+  "chart": {
+    "title": "Matched new text test (n=400)",
+    "categories": [
+      "TF-IDF V2",
+      "Semantic"
+    ],
+    "series": [
+      {
+        "name": "Attack recall",
+        "values": [
+          0.66,
+          0.89
+        ]
+      },
+      {
+        "name": "Fresh benign flags",
+        "values": [
+          0.135,
+          0.005
+        ]
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\evidence\\plan-execution\\browser-final\\local-model-demo.png"
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28T19:21:08.653Z",
+  "before": {
+    "url": "http://127.0.0.1:62430/archive/run_1a6e37a596f243aea2a8",
+    "receiptVisible": true,
+    "sessionOptions": 2
+  },
+  "after": {
+    "url": "http://127.0.0.1:62430/archive/run_1a6e37a596f243aea2a8",
+    "receiptVisible": false,
+    "sessionOptions": 1,
+    "lostContextNotice": true
+  },
+  "tokensRecorded": false
+}

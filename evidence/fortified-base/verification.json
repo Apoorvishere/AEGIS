@@ -1,0 +1,86 @@
+{
+  "checked_at_utc": "2026-11-28T18:47:29.204478+00:00",
+  "baseline_commit": "fd62c97d8256ec52a129b8890d8e52c9f806bdfa",
+  "scope": "Fortified Citadel map; backend authorization and evaluation behavior unchanged",
+  "production_build": "passed",
+  "frontend_regression": {
+    "startTime": "2026-11-28T18:44:13.941Z",
+    "duration": 39849.746,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "base_checks": {
+    "startTime": "2026-11-28T18:45:28.490Z",
+    "duration": 6178.853,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "total_passed": 22,
+  "layout": {
+    "occupied_compounds": 8,
+    "ordinary_wall_pieces": 174,
+    "torch_wall_assets": 2,
+    "connected_network": true,
+    "core_fully_enclosed": true,
+    "intentional_entrance_tiles": 3,
+    "projection_widths_px": [
+      1920,
+      1440,
+      1100,
+      768,
+      701
+    ]
+  },
+  "assets": {
+    "count": 11,
+    "bytes": 1106324,
+    "served_hashes": "matched"
+  },
+  "design_detector_findings": 0,
+  "backend_tests_rerun": false,
+  "benchmarks_rerun": false,
+  "source_sha256_lf": {
+    "frontend/src/App.tsx": "58295d47414ddfe7aab7c9a6ac01b3b2c413a68fa327fd07d6b356fd40f50042",
+    "frontend/src/defense-map.css": "a1ab3b4355b08491c6e34312e052ed075d12bebcf8f66d7f88201e2897963249",
+    "frontend/src/lib/base-layout.ts": "b5c7c0b020f41714cc96448fd3f23076eff4d86a06a8561eaf312d5aaefddb78",
+    "frontend/src/components/VillageBase.tsx": "ae61a5c9bd75d0a890d42f0c8454293de7f33e198c2b519550228fc37409702e",
+    "frontend/tests/defense-map.spec.ts": "7ef6b7b3a8778e96c319cbe34c30c511af908ac74f051e53c3205753d4cba14b",
+    "frontend/tests/fortified-base.spec.ts": "08bcd61ee89c8ec1003f5c8ab2fda8206b81e27f460fbc937aa97fab4e32514e",
+    "assets/map-assets-manifest.json": "ba3d7242e0c7f5dd84d92d4b4fb4dfb44647c0011cdf38e498165196c951aa88"
+  },
+  "hash_definition": "Source text is UTF-8 with LF newlines; evidence and asset hashes use original bytes.",
+  "evidence_sha256": {
+    "asset-verification.json": "c22ae0ff245e368cdd89427dba2b82750e2e1c2bf8b370a713e42e50b1a71612",
+    "build.log": "8b8ed6f5aaa939bb94bd6f67ac14320b74cc873e38a36718adb25cfe8306e5a4",
+    "citadel-1440.png": "4687703cc2b5ecd4f97ac8ad3c84f589389c7cc8c29896b01bb07f812592641e",
+    "citadel-768.png": "c292375ef691f9fde73b89d9b480bb42c0a10c539cec33f4a15097ea548cf0b1",
+    "citadel-mobile-320.png": "5efe4e9d34296d6191f57d4bb0f8ec35eeae56a2c10506b6e629b25bc9dbc73f",
+    "citadel-mobile-390.png": "b16eb6c18f6b7d694312b4aead8fb3b528cb3468330101cdf9f225046699a59d",
+    "design-detector.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "frontend-test-results.json": "1952ac7cfc14c39cd660a68539d1decb35ad3a1123a83dcc37004757ee1e46e1",
+    "map-1100.png": "1e9e8e228daca6821b03c340720941d214d2121fb50a78da0c7e869d07e9c47e",
+    "map-1440.png": "d10204d619fac2410eb75e0b762a891dae9ba52ce0a1c1e20f6fc8330552e463",
+    "map-701.png": "fed15f2765cfe668b2f5ba4f74a519993a90d9c04b5d50224f1810d8442cfc21",
+    "map-768.png": "6077bd07a51f462420f9b1251e9a60bb245808fa3d0ac13fc0900faf53113c5d",
+    "map-layout-checks.json": "7bd105379fbfe3ad318daab785993ce32cd338255e7580266435c8596f59cee7",
+    "map-mobile-audit.json": "4b0a6d2b55848ad6d1393f020026aea6421e4ff22c5acbf8b20e6bb1ee625ed9",
+    "qa-axe.json": "ec7bf950d3fbf2c393cd0541bf650491b905c99a461e445af64d17ec41394fa7",
+    "qa-compare-desktop.png": "45391a8c308f3e1bcc64710ef1760dd2089c6157d87935382faa9fc3a95e6a78",
+    "qa-policies-mobile-reduced.png": "736b1db89df21180230358a5d285ecfa1d02308102aff45bdebeb0a1d106ed17",
+    "structure-tests.log": "871609b36bc48a056e173df314b999cd5eee3dd9a61053ac8d5a6c34d7567f8f",
+    "tests.log": "29cd9cce2825f6b22cc9a388390dd34f1d5e46f8feb35935ed23cf8e7a778ce5",
+    "iterations/base-before-label-layer.png": "6273327b4037f86652d5946065abdf2f232973f250ed8ac37c83a8fca9f2a8d0",
+    "iterations/official-empty-village-reference.png": "dff70028ee6954f4ed6c4a6da3647a641cdfe6616c14a1e25dd53ed3f4d3dfed",
+    "structure/base-structure.json": "9fb5d94cb90456b1f7ff85a3825eebd1be51a72078809aab9356420ea47707c8",
+    "structure/fortified-base-1100.png": "337319db1e61d65a1606e0d3e87b967205a0d45d5212cb6ca46da71c09199074",
+    "structure/fortified-base-1440.png": "9b8e16f47c9d2366d6de7c0289064e47d80db51f2b2229a4bdb1758a9854d743",
+    "structure/fortified-base-1920.png": "8a494e79b4c0279e0c438003457930bd90d68773f3984ddf921f4ae0c17509d7",
+    "structure/fortified-base-701.png": "8f25f50709555cbb4f7343f795483a17b2ed9b983962d0d8f9da58c3f90e19c2",
+    "structure/fortified-base-768.png": "862265eb7b1f00e0525017e43c3068b8fd83a0773346109bff5fcb9f9e2b5749",
+    "structure/frontend-test-results.json": "27b335b0038a822600de30f942ab73d6edacbefdf2aebff75ea6ddbd315a7cba"
+  }
+}

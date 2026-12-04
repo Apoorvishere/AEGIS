@@ -1,0 +1,18 @@
+{
+  "reviewed_at": "2026-11-28T17:13:36.443314+00:00",
+  "raw_execution_manifest_preserved": true,
+  "deepset": {
+    "top_level_license": "apache-2.0",
+    "nested_dataset_info_license": "cc-by-4.0",
+    "interpretation": "Conflicting pinned card metadata; raw corpus local only pending clarification",
+    "card_source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/README.md",
+    "card_sha256": "d90b4518dfe06154deeec938243d1ec9119bdfbfd2105aee9cf1567999764b94"
+  },
+  "injecagent": {
+    "interpretation": "No license-named paths in exact pinned repository tree; local research only, do not redistribute raw corpus",
+    "repository_tree_source_url": "https://api.github.com/repos/uiuc-kang-lab/InjecAgent/git/trees/f19c9f2c79a41046eb13c03c51a24c567a8ffa07?recursive=1",
+    "repository_tree_sha256": "11eec8b9627f84f152d23f456ed2a45a4cdbe3728d82471fada76ef83b8322aa",
+    "license_named_paths": []
+  },
+  "raw_predictions_changed": false
+}

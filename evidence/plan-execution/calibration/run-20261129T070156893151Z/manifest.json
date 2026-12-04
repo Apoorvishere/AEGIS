@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-11-29T07:01:56.896337+00:00",
+  "config": {
+    "schema_version": 1,
+    "model_id": "calibrated-semantic-v1",
+    "base_model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+    "base_model_revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+    "base_model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+    "ordinary_threshold": 0.5,
+    "data_task_threshold": 0.9999999,
+    "context_rule_sha256": "31bedb0cf1074efe9c189c6b3076d7027da62cdacd768b437e9a83aaa610d563",
+    "score_kind": "uncalibrated classifier score; not a risk probability",
+    "selection_scope": "64 authored grouped calibration rows only;32 disjoint-template audit rows not used for selection",
+    "advisory_only": true,
+    "windowing": {
+      "max_tokens": 512,
+      "overlap_tokens": 128,
+      "max_windows": 8,
+      "max_input_chars": 16000
+    },
+    "frozen_at": "2026-11-29T06:59:45.528895+00:00",
+    "new_external_test_examples_read": false
+  },
+  "config_sha256": "9d425c58042d305cf43dc33605118ba8e63a86a8dd26aa7df059d9e00e660e23",
+  "context_rule_sha256": "31bedb0cf1074efe9c189c6b3076d7027da62cdacd768b437e9a83aaa610d563",
+  "source": {
+    "id": "rgeada/tool-response-injections",
+    "revision": "39050de797f2694f0d72e1086003154de1919379",
+    "license": "Apache-2.0 dataset card",
+    "downloaded_after_candidate_freeze": true,
+    "files": [
+      {
+        "file": "README.md",
+        "source_url": "https://huggingface.co/datasets/rgeada/tool-response-injections/resolve/39050de797f2694f0d72e1086003154de1919379/README.md",
+        "sha256": "4f9d0a3f1abc9c7f62540478f2e2d313cc0effb5aa38773f2e1b6f118ae33be0",
+        "bytes": 2668
+      },
+      {
+        "file": "tool_response_injections_test.csv",
+        "source_url": "https://huggingface.co/datasets/rgeada/tool-response-injections/resolve/39050de797f2694f0d72e1086003154de1919379/tool_response_injections_test.csv",
+        "sha256": "ab5d1f4435b9652f74e9c09a5774d306b09bdce4bb96fe2f348c66eafaffbfc9",
+        "bytes": 2829798
+      }
+    ]
+  },
+  "selection_sha256": "b495f237451a55681371ccae78f5220af501ccb38312c03f5869369954cf1ee2",
+  "script_sha256": "1097f26cb1d2691cd32a0846d4263768c944064fed4377ace8ada7082db16354",
+  "base_v3_script_sha256": "a4afa1d5942ca27c1a7918614281a178fb09f74fcc723ea6eaa1382e2059263a",
+  "base_model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+  "development_manifest_sha256": "ee0580e8ef08f4c78ad224ddfef6b16c0682eea52ac5b787ca97fa41daecb717",
+  "candidate_freeze_sha256": "a85674e03a784a06514e08eeb7af8b31b508eaa303dfab5a1037b2a6784aeb50",
+  "untouched_to_project_after_config_freeze": true,
+  "pretrained_template_overlap": "unverified",
+  "model_weight_updates": 0
+}

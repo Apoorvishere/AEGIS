@@ -1,0 +1,94 @@
+{
+  "created_at": "2026-11-28T19:26:40.003087+00:00",
+  "model": {
+    "model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+    "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+    "files": [
+      {
+        "file": "README.md",
+        "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/README.md",
+        "bytes": 6327,
+        "sha256": "37221a38df1e60ad56364c39a233c75b77fa08740ecdee248d1b4e07ccc8ef5a"
+      },
+      {
+        "file": "LICENSE",
+        "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/LICENSE",
+        "bytes": 10172,
+        "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+      },
+      {
+        "file": "onnx/config.json",
+        "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/onnx/config.json",
+        "bytes": 1014,
+        "sha256": "3093743035223c46b1497a72e939e56fa0a50afbd7bafbf7eb8aad060b8d23f8"
+      },
+      {
+        "file": "onnx/tokenizer.json",
+        "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/onnx/tokenizer.json",
+        "bytes": 8648886,
+        "sha256": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f"
+      },
+      {
+        "file": "onnx/model.onnx",
+        "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/onnx/model.onnx",
+        "bytes": 738563188,
+        "sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c"
+      }
+    ],
+    "license": "Apache-2.0 model; underlying dataset restrictions require separate review",
+    "threshold": 0.5,
+    "windowing": {
+      "max_tokens": 512,
+      "overlap_tokens": 128,
+      "max_windows": 8,
+      "max_chars": 16000
+    },
+    "trust_remote_code": false
+  },
+  "new_dataset": {
+    "dataset_id": "wambosec/prompt-injections",
+    "revision": "071ee17a60112b7f9f808398156b430aadfaf1d2",
+    "license": "MIT dataset card",
+    "downloaded_after_preregistration": true,
+    "files": [
+      {
+        "file": "README.md",
+        "sha256": "95cbae503e7ab7990751c92796040146554e39a2392a21fcf63f45d741449d91",
+        "bytes": 1644
+      },
+      {
+        "file": "data/test-00000-of-00001.parquet",
+        "sha256": "24a7b363225c32260e1e3fddb138315570345c891608e4dd3b32438a9366b782",
+        "bytes": 98090
+      }
+    ]
+  },
+  "preregistration": {
+    "declared_at": "2026-11-28T19:23:10.382134+00:00",
+    "protocol_sha256": "9f0e02600e03ccfe349e3f014884c4ed292b6a17a3c4b591c7550a35ea7a5d08",
+    "new_wambosec_examples_read": false,
+    "model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+    "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+    "expected_model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+    "threshold": 0.5,
+    "max_tokens": 512,
+    "overlap_tokens": 128,
+    "max_windows": 8,
+    "max_input_chars": 16000,
+    "provider": "CPUExecutionProvider",
+    "intra_op_threads": 4,
+    "inter_op_threads": 1,
+    "fresh_per_class_cap": 200
+  },
+  "selection_sha256": "8961bd6289f1fd998dc5a5f7a2c6ce459011bd4c8576e56f87f1228cf0d25b47",
+  "source_hashes": {
+    "scripts/semantic_detector_experiment.py": "5cc4f8b865937905dda81875abe8a3b6297aa3bb74aefa753308a0def2e37637",
+    "scripts/semantic_worker.py": "e12a10820b61731f05124cc953ce4d06153ba07e29a92a66f1668feeead2fc1f",
+    "backend/aegis/security.py": "5d9ba876c4747ec25fb5ba8a7dc94bbd6e4a716343f98cde049e74b4ee6bd3a2",
+    "backend/aegis/detector.py": "f291fd500f784dd67d51232faa6073cf30a83562d7564a68bf25607004a087e4"
+  },
+  "v2_model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "runtime_dependencies_sha256": "f63953fa569de4ea02d020d6248c50d389dfcd20a019d40f8b87c43ea0f18d6a",
+  "new_to_project_not_independent_of_model_pretraining": true,
+  "live_llm_calls": 0
+}

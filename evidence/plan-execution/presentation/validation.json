@@ -1,0 +1,33 @@
+{
+  "status": "PASSED",
+  "slides": 8,
+  "native_chart": true,
+  "chart_values": [
+    [
+      0.66,
+      0.89
+    ],
+    [
+      0.135,
+      0.005
+    ]
+  ],
+  "embedded_workbook": {
+    "A1": "Category",
+    "B1": "Attack recall",
+    "C1": "Category",
+    "D1": "Fresh benign flags",
+    "A2": "TF-IDF V2",
+    "B2": "0.66",
+    "C2": "TF-IDF V2",
+    "D2": "0.135",
+    "A3": "Semantic",
+    "B3": "0.89",
+    "C3": "Semantic",
+    "D3": "0.005"
+  },
+  "team_fields_complete": true,
+  "overflow_warnings": 0,
+  "pptx_sha256": "ff364ec8d9fabdc64b277b57a37d5cb2fd8dc3d763f3f1d41f096fcf0404885f",
+  "method": "NativePowerPoint8slideexport+package/chart/workbook/textchecks"
+}

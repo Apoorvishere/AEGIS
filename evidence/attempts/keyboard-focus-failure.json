@@ -1,0 +1,193 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--grep",
+      "keyboard activates"
+    ],
+    "configFile": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\playwright.config.ts",
+    "rootDir": "C:/Users/nrgen/.codex/scratch/Aegis/frontend/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/nrgen/.codex/scratch/Aegis/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/nrgen/.codex/scratch/Aegis/frontend/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests",
+        "snapshotDir": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:62430",
+          "browserName": "chromium",
+          "channel": "msedge",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../evidence/browser/frontend-test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "browser.spec.ts",
+      "file": "browser.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "keyboard activates controls, dialog traps focus, cancellation preserves committed state",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 9241,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Approve exact request', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('button', { name: 'Approve exact request', exact: true }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Approve exact request', exact: true })\u001b[22m\n\u001b[2m    18 × locator resolved to <button class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\u001b[2m    - locator resolved to <button disabled class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m    - unexpected value \"inactive\"\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m    - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Approve exact request', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('button', { name: 'Approve exact request', exact: true }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Approve exact request', exact: true })\u001b[22m\n\u001b[2m    18 × locator resolved to <button class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\u001b[2m    - locator resolved to <button disabled class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m    - unexpected value \"inactive\"\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m    - unexpected value \"inactive\"\u001b[22m\n\n    at C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests\\browser.spec.ts:61:96",
+                    "location": {
+                      "file": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests\\browser.spec.ts",
+                      "column": 96,
+                      "line": 61
+                    },
+                    "snippet": " \u001b[90m 59 |\u001b[39m  \u001b[36mconst\u001b[39m dialog\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'dialog'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 60 |\u001b[39m  \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[32m'Go back'\u001b[39m\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Tab'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[32m'Close dialog'\u001b[39m\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 61 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(approve)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 62 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[32m'Battle Lab Run synthetic raids'\u001b[39m\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mfalse\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 63 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[32m'Cancel future proposals'\u001b[39m\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.run-header .badge'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'cancelled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 64 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'tab'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[32m'State changes'\u001b[39m\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.state-diff'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[32m'resolved'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests\\browser.spec.ts",
+                        "column": 96,
+                        "line": 61
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Approve exact request', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  8000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('button', { name: 'Approve exact request', exact: true }) with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Approve exact request', exact: true })\u001b[22m\n\u001b[2m    18 × locator resolved to <button class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\u001b[2m    - locator resolved to <button disabled class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m    - unexpected value \"inactive\"\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"primary\">Approve exact request</button>\u001b[22m\n\u001b[2m    - unexpected value \"inactive\"\u001b[22m\n\n\n  59 |  const dialog=page.getByRole('dialog');await expect(dialog).toBeVisible();\n  60 |  await dialog.getByRole('button',{name:'Go back',exact:true}).focus();await page.keyboard.press('Tab');await expect(dialog.getByRole('button',{name:'Close dialog',exact:true})).toBeFocused();\n> 61 |  await page.keyboard.press('Escape');await expect(dialog).toHaveCount(0);await expect(approve).toBeFocused();\n     |                                                                                                ^\n  62 |  await page.getByRole('link',{name:'Battle Lab Run synthetic raids',exact:false}).click();\n  63 |  await page.getByRole('button',{name:'Cancel future proposals',exact:true}).click();await expect(page.locator('.run-header .badge')).toContainText('cancelled');\n  64 |  await page.getByRole('tab',{name:'State changes',exact:true}).click();await expect(page.locator('.state-diff')).not.toContainText('resolved');\n    at C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests\\browser.spec.ts:61:96"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T16:13:40.441Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\test-results\\browser-keyboard-activates-554cc-n-preserves-committed-state\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\test-results\\browser-keyboard-activates-554cc-n-preserves-committed-state\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\test-results\\browser-keyboard-activates-554cc-n-preserves-committed-state\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\nrgen\\.codex\\scratch\\Aegis\\frontend\\tests\\browser.spec.ts",
+                    "column": 96,
+                    "line": 61
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fbeac1b2decfba2c3acd-277a599eeca603cb3ebb",
+          "file": "browser.spec.ts",
+          "line": 49,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T16:13:39.406Z",
+    "duration": 10943.107,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

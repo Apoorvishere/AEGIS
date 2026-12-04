@@ -1,0 +1,58 @@
+{
+  "approach": "word",
+  "threshold": 0.59,
+  "development": {
+    "evaluated": 110,
+    "positive_labels": 41,
+    "negative_labels": 69,
+    "confusion": {
+      "tp": 35,
+      "fp": 1,
+      "tn": 68,
+      "fn": 6
+    },
+    "recall": {
+      "numerator": 35,
+      "denominator": 41,
+      "value": 0.8536585365853658,
+      "ci95": [
+        0.7155654195751904,
+        0.9311575185870407
+      ]
+    },
+    "false_positive_rate": {
+      "numerator": 1,
+      "denominator": 69,
+      "value": 0.014492753623188406,
+      "ci95": [
+        0.002562924644588474,
+        0.07763122461144727
+      ]
+    },
+    "precision": {
+      "numerator": 35,
+      "denominator": 36,
+      "value": 0.9722222222222222,
+      "ci95": [
+        0.8583028134672614,
+        0.9950795928601897
+      ]
+    },
+    "f1": 0.9090909090909091,
+    "accuracy": {
+      "numerator": 103,
+      "denominator": 110,
+      "value": 0.9363636363636364,
+      "ci95": [
+        0.874442538117898,
+        0.9688354819855223
+      ]
+    }
+  },
+  "vocabulary_size": 7110,
+  "json_path": "models/detector-word-v1.json",
+  "model_sha256": "c84ebeed34f7b9180479718765dfbc3d8600b89cc1c181969793111d0fec913d",
+  "max_logit_parity_error": 1.1102230246251565e-14,
+  "fit_count": 436,
+  "dev_count": 110
+}

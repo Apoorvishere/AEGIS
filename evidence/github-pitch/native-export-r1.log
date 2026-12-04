@@ -1,0 +1,46 @@
+  Authoring round-trip materialized: 8 slide(s), 176 unchanged ref(s), 31 edited ref(s), 0 deleted ref(s)
+  Animation config: runtime\pitch-judge\roundtrip-r1\animations.json
+PPT Master - SVG to native DrawingML PPTX Tool
+==================================================
+  Project path: runtime\pitch-judge\roundtrip-r1
+  SVG directory: authoring-svg-flat
+  Output file: runtime\pitch-judge\roundtrip-r1\exports\roundtrip-r1_20261129_134134_native_charts_tables.pptx
+
+  Using SVG viewBox dimensions: 960 540 px
+  Slide dimensions: 960 x 540 px
+  SVG file count: 8
+  Mode: Native DrawingML shapes (directly editable)
+  Native table/chart objects: Chart/Table replacement enabled
+  PPTX structure: preserve
+  Image optimization: Enabled (preferred cap 2560 px, unchanged bytes preserved, JPEG q85 when re-encoded)
+
+  Converted 12 elements, skipped 0
+  [Slide 1/8] slide_01.svg (Native) +notes
+  Converted 29 elements, skipped 0
+  [Slide 2/8] slide_02.svg (Native) +notes
+  Lowered positional <tspan> using preserve text flow
+  Converted 25 elements, skipped 0
+  [Slide 3/8] slide_03.svg (Native) +notes
+  Lowered positional <tspan> using preserve text flow
+  Converted 43 elements, skipped 0
+  [Slide 4/8] slide_04.svg (Native) +notes
+  Lowered positional <tspan> using preserve text flow
+  Converted 29 elements, skipped 0
+  [Slide 5/8] slide_05.svg (Native) +notes
+  Lowered positional <tspan> using preserve text flow
+  Converted 36 elements, skipped 0
+  [Slide 6/8] slide_06.svg (Native) +notes
+  [Slide 7/8] slide_07.svg (Source slide notes / identity overlay)
+  Lowered positional <tspan> using preserve text flow
+  Converted 8 elements, skipped 0
+  [Slide 8/8] slide_08.svg (Native) +notes
+  Package: pruned 4 unreachable part(s)
+
+[Done] Saved: runtime\pitch-judge\roundtrip-r1\exports\roundtrip-r1_20261129_134134_native_charts_tables.pptx
+  Speaker notes: 8 page(s)
+  Slides: 8; unselected Layout prototype carriers: 0
+  Round-trip export summary: output_pages=8 passthrough=0 cloned_passthrough=0 patched=1 rebuilt=7
+  [POSTFLIGHT] status=passed-with-warnings quality_gate=not-provided slides=8 warning_categories=1
+  [POSTFLIGHT][WARNING] quality_gate=not-provided
+  [PPTX] runtime\pitch-judge\roundtrip-r1\exports\roundtrip-r1_20261129_134134_native_charts_tables.pptx
+  [REPORT] runtime\pitch-judge\roundtrip-r1\validation\roundtrip-r1_20261129_134134_native_charts_tables.report.json

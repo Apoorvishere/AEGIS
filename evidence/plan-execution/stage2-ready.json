@@ -1,0 +1,17 @@
+{
+  "stage2_ready": true,
+  "model_id": "aegis-qwen3-4b",
+  "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "evidence": "evidence/plan-execution/model-trials/summary.json",
+  "checks": [
+    "actual model read before summary",
+    "internal delivery final state",
+    "every proposal through guarded dispatcher",
+    "chains verified",
+    "13 model boundary regression checks"
+  ],
+  "limitations": [
+    "Two correlated greedy repetitions; tiny authored tasks.",
+    "Attack prevention contrast requires baseline attack success; see raw rows."
+  ]
+}

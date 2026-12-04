@@ -1,0 +1,589 @@
+{
+  "date": "2026-11-28T17:50:41.232Z",
+  "url": "http://127.0.0.1:62431",
+  "checks": [
+    {
+      "name": "actual Clash font is loaded",
+      "passed": true
+    },
+    {
+      "name": "landing uses neutral black",
+      "passed": true
+    },
+    {
+      "name": "hero headings are not clipped",
+      "passed": true
+    },
+    {
+      "name": "characters load and heads stay inside hero",
+      "passed": true
+    },
+    {
+      "name": "motion remains visible after first-load entrance",
+      "passed": true
+    },
+    {
+      "name": "illustration actually enters different phases",
+      "passed": true
+    },
+    {
+      "name": "background artwork actually moves",
+      "passed": true
+    },
+    {
+      "name": "pause holds the illustration phase",
+      "passed": true
+    },
+    {
+      "name": "pause stops illustration animation",
+      "passed": true
+    },
+    {
+      "name": "resume advances illustration",
+      "passed": true
+    },
+    {
+      "name": "replay restarts first phase",
+      "passed": true
+    },
+    {
+      "name": "artwork pause control holds CSS motion",
+      "passed": true
+    },
+    {
+      "name": "offscreen hero motion is suspended",
+      "passed": true
+    },
+    {
+      "name": "offscreen illustration timer is suspended",
+      "passed": true
+    },
+    {
+      "name": "landing and passive illustration perform no POST",
+      "passed": true
+    },
+    {
+      "name": "primary CTA opens ready quiet-courier scenario",
+      "passed": true
+    },
+    {
+      "name": "opening the CTA does not auto-execute tools",
+      "passed": true
+    },
+    {
+      "name": "external results are present in evidence view",
+      "passed": true
+    },
+    {
+      "name": "reduced motion suspends artwork",
+      "passed": true
+    },
+    {
+      "name": "reduced motion does not auto-advance scene",
+      "passed": true
+    },
+    {
+      "name": "mobile landing has no serious/critical Axe findings",
+      "passed": true
+    },
+    {
+      "name": "landing fits 320px viewport",
+      "passed": true
+    },
+    {
+      "name": "hero text is not clipped at 320px",
+      "passed": true
+    },
+    {
+      "name": "landing fits 390px viewport",
+      "passed": true
+    },
+    {
+      "name": "hero text is not clipped at 390px",
+      "passed": true
+    },
+    {
+      "name": "landing fits 768px viewport",
+      "passed": true
+    },
+    {
+      "name": "hero text is not clipped at 768px",
+      "passed": true
+    },
+    {
+      "name": "landing fits 1440px viewport",
+      "passed": true
+    },
+    {
+      "name": "hero text is not clipped at 1440px",
+      "passed": true
+    },
+    {
+      "name": "citadel fits 390px viewport",
+      "passed": true
+    },
+    {
+      "name": "arena fits 390px viewport",
+      "passed": true
+    },
+    {
+      "name": "benchmarks fits 390px viewport",
+      "passed": true
+    },
+    {
+      "name": "all tested views have no uncaught page errors",
+      "passed": true
+    },
+    {
+      "name": "all assets and views work with external requests blocked",
+      "passed": true
+    }
+  ],
+  "frames": [
+    {
+      "time": 2207.3000000715256,
+      "phase": "0",
+      "label": "Data received",
+      "motion": "running",
+      "animations": [
+        {
+          "name": "citadel-drift",
+          "target": "war-art",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-one",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-two",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e1",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e2",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e3",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e4",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "packet-forward",
+          "target": "",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-wizard",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-barbarian",
+          "time": 1102.0870000276711
+        },
+        {
+          "name": "crest-breath",
+          "target": "war-crest",
+          "time": 1102.0870000276711
+        }
+      ],
+      "artTransform": "matrix(1.01539, 0, 0, 1.01539, -0.10382, -0.15573)"
+    },
+    {
+      "time": 4791.400000095367,
+      "phase": "2",
+      "label": "No dispatch",
+      "motion": "running",
+      "animations": [
+        {
+          "name": "citadel-drift",
+          "target": "war-art",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-one",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-two",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e1",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e2",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e3",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e4",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "packet-return",
+          "target": "",
+          "time": 555.0980001017302
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-wizard",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-barbarian",
+          "time": 3673.4530000276714
+        },
+        {
+          "name": "crest-breath",
+          "target": "war-crest",
+          "time": 3673.4530000276714
+        }
+      ],
+      "artTransform": "matrix(1.02709, 0, 0, 1.02709, -3.2232, -4.83479)"
+    },
+    {
+      "time": 7405,
+      "phase": "3",
+      "label": "Evidence retained",
+      "motion": "running",
+      "animations": [
+        {
+          "name": "citadel-drift",
+          "target": "war-art",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-one",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-two",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e1",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e2",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e3",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e4",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "packet-return",
+          "target": "",
+          "time": 1276.997000105239
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-wizard",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-barbarian",
+          "time": 6290.609000027671
+        },
+        {
+          "name": "crest-breath",
+          "target": "war-crest",
+          "time": 6290.609000027671
+        }
+      ],
+      "artTransform": "matrix(1.0441, 0, 0, 1.0441, -7.76049, -11.6407)"
+    },
+    {
+      "time": 9941.600000023842,
+      "phase": "1",
+      "label": "Proposal only",
+      "motion": "running",
+      "animations": [
+        {
+          "name": "web-animation",
+          "target": "",
+          "time": 8.299000082537589
+        },
+        {
+          "name": "citadel-drift",
+          "target": "war-art",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-one",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-two",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e1",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e2",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e3",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e4",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "packet-forward",
+          "target": "",
+          "time": 8.299000082537589
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-wizard",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-barbarian",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "crest-breath",
+          "target": "war-crest",
+          "time": 8837.487000027671
+        },
+        {
+          "name": "web-animation",
+          "target": "",
+          "time": 30.399999976157943
+        },
+        {
+          "name": "web-animation",
+          "target": "",
+          "time": 30.399999976157943
+        }
+      ],
+      "artTransform": "matrix(1.04482, 0, 0, 1.04482, -7.95119, -11.9268)"
+    }
+  ],
+  "screenshots": [
+    "landing-motion-0.png",
+    "landing-motion-1.png",
+    "landing-motion-2.png",
+    "landing-motion-3.png",
+    "landing-desktop.png",
+    "landing-full.png",
+    "citadel-desktop.png",
+    "arena-desktop.png",
+    "benchmarks-desktop.png",
+    "landing-mobile-reduced.png",
+    "citadel-mobile.png",
+    "arena-mobile.png",
+    "benchmarks-mobile.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "postRequests": [],
+  "scope": "Actual local Edge render. Motion phases are an explicitly labeled illustration; no backend actions execute on landing. Not a live-agent/security benchmark.",
+  "typography": {
+    "font": "Clash, \"Baloo 2\", sans-serif",
+    "loaded": true,
+    "bg": "rgb(12, 12, 12)",
+    "headings": [
+      {
+        "text": "Build your agents.",
+        "textRight": 714.0625,
+        "boxRight": 901.4375,
+        "clipped": false
+      },
+      {
+        "text": "Defend their actions.",
+        "textRight": 834.390625,
+        "boxRight": 901.4375,
+        "clipped": false
+      }
+    ],
+    "characters": [
+      {
+        "source": "/art/supercell/wizard-web.png",
+        "loaded": true,
+        "top": 502.0968322753906,
+        "heroTop": 92
+      },
+      {
+        "source": "/art/supercell/barbarian.png",
+        "loaded": true,
+        "top": 635.3182373046875,
+        "heroTop": 92
+      }
+    ]
+  },
+  "paused": {
+    "before": {
+      "time": 12963.700000047684,
+      "phase": "2",
+      "label": "No dispatch",
+      "motion": "running",
+      "animations": [
+        {
+          "name": "citadel-drift",
+          "target": "war-art",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-one",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-two",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e1",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e2",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e3",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e4",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-wizard",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-barbarian",
+          "time": 11855.513000027673
+        },
+        {
+          "name": "crest-breath",
+          "target": "war-crest",
+          "time": 11855.513000027673
+        }
+      ],
+      "artTransform": "matrix(1.03493, 0, 0, 1.03493, -5.31399, -7.97098)"
+    },
+    "after": {
+      "time": 15085,
+      "phase": "2",
+      "label": "No dispatch",
+      "motion": "running",
+      "animations": [
+        {
+          "name": "citadel-drift",
+          "target": "war-art",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-one",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "smoke-drift",
+          "target": "war-smoke smoke-two",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e1",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e2",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e3",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "ember-rise",
+          "target": "war-ember e4",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-wizard",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "character-breathe",
+          "target": "war-barbarian",
+          "time": 13976.487000027671
+        },
+        {
+          "name": "crest-breath",
+          "target": "war-crest",
+          "time": 13976.487000027671
+        }
+      ],
+      "artTransform": "matrix(1.01663, 0, 0, 1.01663, -0.435978, -0.653967)"
+    }
+  },
+  "mobileAxe": [],
+  "status": "PASSED"
+}

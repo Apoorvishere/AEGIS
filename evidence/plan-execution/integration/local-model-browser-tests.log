@@ -1,0 +1,8 @@
+
+Running 6 tests using 1 worker
+
+(node:14976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\local-operator.spec.ts:12:1 › local model configuration rejects contradictory availability, unknown source and nonloopback transport (11ms)
+  ok 2 tests\local-operator.spec.ts:17:1 › starting a model run accepts only the requested protected session and genuine model source (7ms)
+  ok 3 tests\local-operator.spec.ts:26:1 › unavailable local model does not execute or disable the scripted controls (509ms)

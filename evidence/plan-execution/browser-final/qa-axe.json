@@ -1,0 +1,18 @@
+{
+  "url": "http://127.0.0.1:62433/benchmarks",
+  "date": "2026-11-29T07:36:29.924Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "violations": {
+    "/": [],
+    "/citadel": [],
+    "/arena": [],
+    "/policies": [],
+    "/approvals": [],
+    "/archive": [],
+    "/benchmarks": []
+  },
+  "externalRequests": []
+}
