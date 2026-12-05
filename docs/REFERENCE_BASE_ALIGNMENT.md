@@ -8,7 +8,7 @@ The new arrangement follows the wall topology in [BaseForCoC's TH10 Holy Farm la
 
 The Clan Castle and Town Hall now share the core. The Castle uses a three-tile foundation and the Town Hall four, with image widths derived from their measured ground spans. Each PNG has a calibrated ground-center anchor in its original source pixels. Walls, building centers, foundation polygons and selection outlines use those anchors on the same tile plane. Utilities occupy perimeter positions; three unlabeled official cannons fill the outer defensive pockets and add no actions.
 
-The old Castle's ground-center error is estimated at 27.27 native vertical pixels, putting its scaled foundation about 1.08 tiles beyond the rear wall. This is a geometric estimate from manually chosen image landmarks, not an automated 3D measurement. Inputs and reconstruction are preserved in [the diagnosis](../evidence/reference-base/alignment-diagnosis.json).
+The old Castle's ground-center error is estimated at 27.27 native vertical pixels, putting its scaled foundation about 1.08 tiles beyond the rear wall. This is a geometric estimate from manually chosen image landmarks, not an automated 3D measurement. Inputs and reconstruction are preserved in [the diagnosis](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/reference-base/alignment-diagnosis.json).
 
 ## Acceptance
 

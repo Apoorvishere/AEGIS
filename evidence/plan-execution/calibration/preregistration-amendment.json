@@ -1,9 +1,0 @@
-{
-  "declared_at": "2026-11-29T06:57:53.307016+00:00",
-  "supersedes_protocol_sha256": "b9685ecaaae2864f6cf6ae9513f1803d66e566d0b359107c9f449997e6e97adf",
-  "protocol_sha256": "3f51a3407871ce0e3f98db17226d1ec5e05c319956cf7d42d949d268558e5100",
-  "change": "Keep ordinary threshold0.50 fixed; calibrate ONLYdata_task threshold",
-  "reason": "Isolate context hypothesis and preserve ordinary V3 recall",
-  "development_predictions_run": false,
-  "fresh_test_examples_read": false
-}

@@ -1,9 +1,0 @@
-{
-  "timestamp": "2026-11-28T16:12:07.976210+00:00",
-  "steps": [],
-  "scope": "Clean committed archive, fresh local Python/npm install, build, start and real HTTP scenarios; network only for dependencies.",
-  "git_commit": "e7e3a7d73b3104bd2b9eee6426da74152563a685",
-  "status": "FAILED",
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\nrgen\\\\.codex\\\\scratch\\\\Aegis\\\\evidence\\\\checks\\\\fresh-step-1.log'",
-  "elapsed_seconds": 32.025
-}

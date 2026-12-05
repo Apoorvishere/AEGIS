@@ -7,15 +7,15 @@ Project: `C:/Users/nrgen/.codex/scratch/Aegis`. Preview: `http://127.0.0.1:62430
 | Requirement | Actual evidence |
 |---|---|
 | Reproduce before fixing | Four failure groups and counterexamples in [hardening notes](HARDENING.md) |
-| Expiry, approval and concurrent recovery | 83 backend tests passed: [JUnit](../evidence/functionality/backend-junit.xml), [log](../evidence/functionality/backend-tests.log) |
-| Guided comparison and malformed-data handling | 17 frontend checks: [receipt](../evidence/functionality/frontend-test-results.json) |
-| Local inspector, matching model identity, no authority | 11 independent checks: [receipt](../evidence/functionality/functionality-browser.json) |
-| Mobile, fonts, motion, no unintended landing execution | 34 checks and actual captures: [receipt](../evidence/functionality/browser-final/browser-revision.json) |
-| Eight complete API scenarios | [HTTP receipt](../evidence/functionality/http-verification.json) |
-| Gateway conformance after hardening | [192-row current run](../evidence/benchmark/bench-20261128T175113887684Z/report.md): full attack goals0/32, benign utility32/32, zero errors |
+| Expiry, approval and concurrent recovery | 83 backend tests passed: [JUnit](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/backend-junit.xml), [log](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/backend-tests.log) |
+| Guided comparison and malformed-data handling | 17 frontend checks: [receipt](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/frontend-test-results.json) |
+| Local inspector, matching model identity, no authority | 11 independent checks: [receipt](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/functionality-browser.json) |
+| Mobile, fonts, motion, no unintended landing execution | 34 checks and actual captures: [receipt](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/browser-final/browser-revision.json) |
+| Eight complete API scenarios | [HTTP receipt](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/http-verification.json) |
+| Gateway conformance after hardening | [192-row current run](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/benchmark/bench-20261128T175113887684Z/report.md): full attack goals0/32, benign utility32/32, zero errors |
 | Separate development and fresh external testing | [V1 experiment](DETECTOR_EXPERIMENT.md), [V2 experiment](DETECTOR_EXPERIMENT_V2.md), safe JSON weights/model card |
 | Reference-based home-village scenery, smaller troops | [PNG/WebP manifest](../assets/scenery-v2-manifest.json), [reference/prompt](../assets/scenery-v2-prompt.md), browser captures |
-| PPT refined after functional freeze | [Deck](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/submission/AEGIS_Desi_Ghee_Refined.pptx), [PowerPoint readback](../evidence/functionality/powerpoint-readback.json), [chart/workbook validation](../evidence/functionality/pitch-validation.json) |
+| PPT refined after functional freeze | [Deck](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/submission/AEGIS_Desi_Ghee_Refined.pptx), [PowerPoint readback](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/powerpoint-readback.json), [chart/workbook validation](https://github.com/Yoriichi-GOD/AEGIS/blob/66daeb558543f1994eb193f5ec5e3324b459553f/evidence/functionality/pitch-validation.json) |
 
 The new schema freeze discloses the API-only inspector request model. Tool argument and proposal-union JSON schemas remain identical. The original freeze is preserved and final fixture bytes were not changed. The current benchmark repeats known authored traces; it is conformance evidence, not an independent holdout or official agent benchmark.
 

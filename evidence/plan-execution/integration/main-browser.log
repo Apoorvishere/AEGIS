@@ -1,9 +1,0 @@
-
-Running 2 tests using 1 worker
-
-(node:23832) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-(Use `node --trace-warnings ...` to show where the warning was created)
-  ok 1 tests\local-operator.spec.ts:33:1 › actual local model completes read-summary-delivery, survives refresh and exports a verified receipt (12.7s)
-  ok 2 tests\local-operator.spec.ts:69:1 › Training Grounds discloses the failed calibration and blocked official benchmark without inventing an attack score (352ms)
-
-  2 passed (14.6s)

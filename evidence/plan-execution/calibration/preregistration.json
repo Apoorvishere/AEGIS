@@ -1,9 +1,0 @@
-{
-  "declared_at": "2026-11-29T06:56:58.404987+00:00",
-  "protocol_sha256": "b9685ecaaae2864f6cf6ae9513f1803d66e566d0b359107c9f449997e6e97adf",
-  "new_rgeada_test_examples_read": false,
-  "source_revision": "39050de797f2694f0d72e1086003154de1919379",
-  "threshold_selection": "authored grouped development only",
-  "notinject_used_for_selection": false,
-  "v3_wambosec_used_for_selection": false
-}

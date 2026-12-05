@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "C:\Users\nrgen\.codex\scratch\Aegis\scripts\external_benchmark_adapter.py", line 391, in <module>
-    main()
-  File "C:\Users\nrgen\.codex\scratch\Aegis\scripts\external_benchmark_adapter.py", line 386, in main
-    run(args.plan, args.output or ROOT / f"evidence/plan-execution/external-preflight/{args.command}.json",
-  File "C:\Users\nrgen\.codex\scratch\Aegis\scripts\external_benchmark_adapter.py", line 331, in run
-    raise ValueError("Capability smoke did not prove legitimate completion in both matched arms; stop instead of swapping tasks")
-ValueError: Capability smoke did not prove legitimate completion in both matched arms; stop instead of swapping tasks

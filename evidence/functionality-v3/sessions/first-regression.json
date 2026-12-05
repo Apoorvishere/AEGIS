@@ -1,7 +1,0 @@
-{
-  "first_run": "13/14 passed",
-  "failure": "Selecting a deep-linked receipt auto-activated its owner over a manual session switch",
-  "fix": "selectRun preserves the manually active session; initial cache restore resolves deep-link owner before render",
-  "final_run": "15/15 passed",
-  "tokens_recorded": false
-}
